@@ -1,4 +1,3 @@
-# DP_PBAC
 # Consent-Aware PBAC and Differential Privacy on Hyperledger Besu
 
 Research artifact for an end-to-end healthcare data-sharing workflow combining dynamic consent, blockchain-based Policy-Based Access Control (PBAC), and a trusted off-chain Differential Privacy (DP) engine.

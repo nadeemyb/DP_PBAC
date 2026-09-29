@@ -1,0 +1,40 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Local configuration
+.env
+network/.env
+*.local
+
+# Generated deployment/runtime state
+runtime/*
+!runtime/.gitkeep
+!runtime/README.md
+artifacts/*.tmp
+
+# New raw experiment outputs (the curated paper subset is under results/full_runs)
+results/dynamic/
+results/_failed/
+results/_recovery_evidence/
+results/campaigns/
+results/setup/
+results/**/keys/
+results/**/transactions_journal.jsonl
+results/**/transactions_partial.csv
+results/**/failures_journal.jsonl
+results/**/patient_dp_audit_LOCAL_ONLY.json
+results/**/cpu_usage.csv
+
+# Temporary and OS/editor files
+tmp/
+*.log.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
