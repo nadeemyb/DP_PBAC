@@ -1,0 +1,154 @@
+{
+  "contract": "0x1932c48b2bF8102Ba33B4A6B545C32236e342f34",
+  "source_sha256": "3da1ef50cad7008980a10635103795a15ae8ae533ea3f0bf9c4e6ffa4bc3a766",
+  "rpc": "127.0.0.1:18545",
+  "client": "besu/v25.10.0/linux-x86_64/openjdk-java-21",
+  "runtime_bytes": 12010,
+  "checks": [
+    {
+      "check": "ticket required",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "exact minimum: too high",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "incorrect epsilon 447439",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "incorrect epsilon 447437",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "all 25 member epsilon/delta charges",
+      "result": "PASS"
+    },
+    {
+      "check": "exact Gaussian cap",
+      "result": "PASS"
+    },
+    {
+      "check": "duplicate reserve",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "atomic failed retry preserves balances",
+      "result": "PASS"
+    },
+    {
+      "check": "wrong empty ciphertext",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "committed state and authorized recipient",
+      "result": "PASS"
+    },
+    {
+      "check": "duplicate finalize",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "finalize did not charge twice",
+      "result": "PASS"
+    },
+    {
+      "check": "postcommit revocation denies disclosure",
+      "result": "PASS",
+      "kind": "eth_call"
+    },
+    {
+      "check": "abort nonrefundable and member stays locked",
+      "result": "PASS"
+    },
+    {
+      "check": "aborted finalize",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "aborted reactivation",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "insolvent last member atomic rejection",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "no partial charges on 24 solvent members",
+      "result": "PASS"
+    },
+    {
+      "check": "small",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "duplicates",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "unsorted",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "request mismatch",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "pure mechanism must have zero delta",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "pause blocks new reservation",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "cannot top up spent allowance",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "epsilon sums across E1-E3",
+      "result": "PASS"
+    },
+    {
+      "check": "delta reaches cap including aborted reservations",
+      "result": "PASS"
+    },
+    {
+      "check": "cannot create fourth accounting epoch",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "researcher cannot request Treatment aggregate",
+      "result": "PASS",
+      "kind": "actual_reverted_transaction"
+    },
+    {
+      "check": "clinician Treatment request accepted",
+      "result": "PASS"
+    },
+    {
+      "check": "no legacy/raw release ABI",
+      "result": "PASS"
+    }
+  ],
+  "scope": "Incremental; not all G01-G46; no smoke"
+}

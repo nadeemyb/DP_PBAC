@@ -1,0 +1,7 @@
+{
+  "checks_passed": 31,
+  "transactions": 252,
+  "contract": "0x1932c48b2bF8102Ba33B4A6B545C32236e342f34",
+  "runtime_bytes": 12010,
+  "scope": "incremental only"
+}

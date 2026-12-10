@@ -1,0 +1,235 @@
+{
+  "note": "31 chain checks +7 local checks are NOT38 of46 cases. PARTIAL never closes a case. G33 preservation/runtime/gas verified after runner.",
+  "cases": [
+    {
+      "id": "G01",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G02",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G03",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G04",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G05",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G06",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G07",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G08",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G09",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G10",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G11",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G12",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G13",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G14",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G15",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G16",
+      "status": "PASS",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G17",
+      "status": "PASS",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G18",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G19",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G20",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G21",
+      "status": "PASS",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G22",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G23",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G24",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G25",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G26",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G27",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G28",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G29",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G30",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G31",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G32",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G33",
+      "status": "PASS",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G34",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G35",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G36",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G37",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G38",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G39",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G40",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G41",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G42",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G43",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G44",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    },
+    {
+      "id": "G45",
+      "status": "NOT RUN",
+      "evidence": null
+    },
+    {
+      "id": "G46",
+      "status": "PARTIAL",
+      "evidence": "incremental_results.json; incremental_receipts.json; journal_tests.log as applicable"
+    }
+  ]
+}

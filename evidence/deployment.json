@@ -1,0 +1,20 @@
+{
+  "address": "0x1932c48b2bF8102Ba33B4A6B545C32236e342f34",
+  "tx": {
+    "hash": "39fe2ed2291ad11e6b5c48fb883a62883bd91d9b98510980c4528588935c6117",
+    "status": 1,
+    "gas": 2710539,
+    "block": 15213
+  },
+  "rpc": "127.0.0.1:18545",
+  "client": "besu/v25.10.0/linux-x86_64/openjdk-java-21",
+  "chain": 1337,
+  "validators": [
+    "0x27a97c9aaf04f18f3014c32e036dd0ac76da5f18",
+    "0x93917cadbace5dfce132b991732c6cda9bcc5b8a",
+    "0x98c1334496614aed49d2e81526d089f7264fed9c",
+    "0xce412f988377e31f4d0ff12d74df73b51c42d0ca"
+  ],
+  "genesis_hash": "0x4460ee36a2ef6af16989bd3249fa296d9ee1a5b04579b0f8baf04cb55e5c127f",
+  "runtime_code_sha256": "46cf01cd55e8f0bfc823d14b197caa785b5d935724d3c2db07ce12a5d0062f9f"
+}
