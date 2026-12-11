@@ -1,5 +1,7 @@
 # Isolated corrected group-reservation implementation
 
+Current verified acceptance evidence: [G01–G46 report](evidence/remaining15_20261211/VERIFIED_G01_G46.md),46 PASS with explicit continuation/history provenance; [15 gap closures](PARTIAL_CASE_CLOSURE.md). Compilation artifact for this source is evidence/remaining15_20261211/compiled.json (solc0.8.19 viaIR optimizer200;13735 runtime bytes). The corrected integration uses real encrypted IPFS publication, signed-challenge local HTTPS disclosure and a crash-safe one-time computation marker. Private journals/keys are excluded from Git. See [reproduction instructions](REPRODUCIBILITY.md). The historical first-increment description below is retained for context and is superseded by IMPLEMENTATION_STATUS.md and the verified reports.
+
 Owner authorized implementation11 December2026. This separate Git repository preserves the original project sources and historical results. Active branch codex/group-reservation. Never deploy to workshop8545. Test deployment uses isolated QBFT127.0.0.1:18545, chain1337, Besu25.10.0 verified by runner before submission. No network reset/restart.
 
 Source: contracts/CABDPGroup.sol. New standalone aggregate-only contract reuses original epsilon scoring/arithmetic, not source-record APIs. Solidity0.8.19, optimized200runs, viaIR. Compiler output and runtime size are in evidence/compiled.json. No performance comparisons are claimed.

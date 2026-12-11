@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\smoke150.py", line 64, in <module>
+    for r in records:assert c.functions.epsilon(r['id']).call()==r['epsilon']
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+

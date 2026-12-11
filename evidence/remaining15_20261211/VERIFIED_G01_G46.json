@@ -503,7 +503,14 @@
         "restart after-marker-receipt",
         "no draw after-marker-receipt"
       ],
-      "supplementary_evidence": "focused_retry/results.json"
+      "supplementary_evidence": "focused_retry/results.json",
+      "additional_marker_assertions": [
+        "finalize without computation marker reverts and rolls publication commitment back",
+        "unauthorized actor cannot start computation",
+        "exactly one computation start succeeds",
+        "abort does not clear marker, refund budget or reactivate computation"
+      ],
+      "additional_marker_evidence": "marker_regression/results.json"
     },
     "G39": {
       "status": "PASS",

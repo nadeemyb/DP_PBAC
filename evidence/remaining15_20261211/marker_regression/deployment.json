@@ -1,0 +1,15 @@
+{
+  "contract": "0x90c69B4D812D981FD9d32535feDe2691e08d6619",
+  "transaction": {
+    "hash": "6db7e120510fd4018f917bd3450c5c01f31ebd5fc8ca03e599efe685c0d6b0fa",
+    "block": 19291,
+    "status": 0,
+    "gas": 103651,
+    "phase": "setup"
+  },
+  "client": "besu/v25.10.0/linux-x86_64/openjdk-java-21",
+  "genesis": "4460ee36a2ef6af16989bd3249fa296d9ee1a5b04579b0f8baf04cb55e5c127f",
+  "runtime_sha256": "282b52b5e74ad7f8e28949ee7d0a34600c8d4d791a762ea5639be1a0bad06cfc",
+  "kind": "CABDPBudgetHarness",
+  "runtime_bytes": 13927
+}

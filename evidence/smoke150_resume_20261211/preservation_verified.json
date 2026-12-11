@@ -1,0 +1,88 @@
+{
+  "files": {
+    "contracts\\HealthcareConsentDP_Dynamic.sol": true,
+    "contracts\\HealthcareConsentDP_Final.sol": true,
+    "artifacts\\HealthcareConsentDP_Dynamic.json": true,
+    "artifacts\\HealthcareConsentDP_Final.abi.json": true,
+    "artifacts\\HealthcareConsentDP_Final.json": true,
+    "data\\consent1000.csv": true,
+    "data\\diabetes.csv": true,
+    "data\\e2consent1000.csv": true,
+    "data\\e3consent1000.csv": true,
+    "data\\README.md": true
+  },
+  "containers": {
+    "/rpcnode": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    },
+    "/validator1": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    },
+    "/validator2": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    },
+    "/validator3": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    },
+    "/validator4": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    },
+    "/cabdp-qbft-20261209-rpcnode": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    },
+    "/cabdp-qbft-20261209-validator1": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    },
+    "/cabdp-qbft-20261209-validator2": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    },
+    "/cabdp-qbft-20261209-validator3": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    },
+    "/cabdp-qbft-20261209-validator4": {
+      "same_id": true,
+      "same_start": true,
+      "same_restart": true,
+      "same_image": true,
+      "same_mounts": true
+    }
+  },
+  "PASS": true,
+  "note": "Mount order canonicalized; test blocks appended only; neither network reset."
+}

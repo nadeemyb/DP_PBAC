@@ -2,7 +2,7 @@
 
 Supersedes the historical checkpoint below. Production source now includes an irreversible beginComputation marker, closing a total-journal-loss redraw hazard. Compilation PASS with solc0.8.19 viaIR optimizer200. Executed requirement assessment:46 PASS,0 PARTIAL,0 FAIL,0 NOT RUN, plus7 journal unit tests. Exact assertions/history are in evidence/remaining15_20261211/VERIFIED_G01_G46.md and .json. All15 inherited gaps and additions are itemized in PARTIAL_CASE_CLOSURE.md. Earlier failures remain preserved; this is combined evidence, not one uninterrupted fresh full-suite run.
 
-Both networks'10 original validator/RPC container identities/start times/restart counts/images/mounts unchanged;10 original source/artifact/data hashes verified. No reset or benchmark rerun. Reviewer/manuscript points remain open pending integration. The150-patient smoke is gated by the verified report and source hash; not yet run at this checkpoint.
+Both networks'10 original validator/RPC container identities/start times/restart counts/images/mounts unchanged;10 original source/artifact/data hashes verified. No reset or benchmark rerun. Reviewer/manuscript points remain open pending integration. The150-patient smoke subsequently passed:13 releases, groups4/5/4,1129 successful transactions, no transaction reverts. All150 members participated each epoch; delta0.00003, epsilon0.373431–1.359173. See evidence/smoke150_resume_20261211/SMOKE_REPORT.md for preserved failures/continuation. Four additional actual-transaction computation-marker regressions passed; see evidence/remaining15_20261211/marker_regression/results.json.
 
 # Historical first increment (retained)
 

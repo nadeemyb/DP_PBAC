@@ -1,0 +1,18 @@
+{
+  "status": "FAIL",
+  "patients": 150,
+  "stages": [],
+  "errors": [
+    "Traceback (most recent call last):\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\implementation_20261211\\tests\\smoke150.py\", line 64, in <module>\n    for r in records:assert c.functions.epsilon(r['id']).call()==r['epsilon']\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  ],
+  "adjacency": "bounded replace-one Glucose mean in [0,200], fixed public-policy cohort",
+  "noise": "SystemRandom.gauss; sigma=ceil(200e6/n)/1e6 * sqrt(2 ln(1.25/delta))/epsilon",
+  "delta_per_reservation": 1e-05,
+  "cumulative_delta_cap": 3e-05,
+  "limitations": [
+    "Trusted off-chain input selection/noise/key storage",
+    "Transport attestation is not proof of viewing",
+    "No comparative performance claim",
+    "Original policy durations rebased onto live chain time; policy score verified against fixed reference"
+  ]
+}

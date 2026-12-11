@@ -1,0 +1,451 @@
+{
+  "baseline_date": "2026-12-10",
+  "rows": [
+    {
+      "id": "R3-01",
+      "issue": "Quantitative abstract",
+      "status": "Not addressed",
+      "evidence": "Original manuscript abstract",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Add verified numerical outcomes"
+    },
+    {
+      "id": "R3-02",
+      "issue": "Functional integration versus improvements",
+      "status": "Partially addressed",
+      "evidence": "Original manuscript; purpose-first output",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Narrow and integrate claims"
+    },
+    {
+      "id": "R3-03",
+      "issue": "Precise algorithmic novelty",
+      "status": "Partially addressed",
+      "evidence": "P1 proposal; purpose-first comparison",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Define contribution after implementation"
+    },
+    {
+      "id": "R3-04",
+      "issue": "Established adaptive allocation baseline",
+      "status": "Not addressed",
+      "evidence": "No completed external adaptive baseline found",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Implement fair baseline or justify omission"
+    },
+    {
+      "id": "R3-05",
+      "issue": "Repeated/overlapping cohort composition",
+      "status": "Partially addressed",
+      "evidence": "revision/cabdp_validation/validate_original_output.txt; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R3-06",
+      "issue": "Gaussian epsilon/delta accounting",
+      "status": "Partially addressed",
+      "evidence": "revision/p1_checks/gaussian_accounting_check_output.txt; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R3-07",
+      "issue": "Repeated-query attack",
+      "status": "Partially addressed",
+      "evidence": "revision/cabdp_validation/validate_original_output.txt",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate estimator results and caveats"
+    },
+    {
+      "id": "R3-08",
+      "issue": "Fixed membership assumptions",
+      "status": "Partially addressed",
+      "evidence": "Original manuscript limits; purpose-first script",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Specify fixed/public neighboring context"
+    },
+    {
+      "id": "R3-09",
+      "issue": "Trusted off-chain execution justification",
+      "status": "Partially addressed",
+      "evidence": "DP engine and proposal; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R3-10",
+      "issue": "Heterogeneous related-work comparisons",
+      "status": "Partially addressed",
+      "evidence": "Original manuscript Tables16-17",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Avoid unsupported ranking"
+    },
+    {
+      "id": "R3-11",
+      "issue": "Blockchain-only consent baseline",
+      "status": "Not addressed",
+      "evidence": "No completed matched experiment found",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Implement or explain omission"
+    },
+    {
+      "id": "R3-12",
+      "issue": "Fixed-epsilon baseline",
+      "status": "Partially addressed",
+      "evidence": "revision/step4_purpose/step4_utility.csv",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate policy-limit-qualified comparison"
+    },
+    {
+      "id": "R3-13",
+      "issue": "Component ablation",
+      "status": "Partially addressed",
+      "evidence": "November factor ablation; grouping variants",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Isolate consent/PBAC/allocation or delimit scope"
+    },
+    {
+      "id": "R3-14",
+      "issue": "Suggested Chebyshev DDoS citation",
+      "status": "Not addressed",
+      "evidence": "Reviewer PDF; planning notes only",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Write relevance-based response"
+    },
+    {
+      "id": "R3-15",
+      "issue": "Suggested Chebyshev side-channel citation",
+      "status": "Not addressed",
+      "evidence": "Reviewer PDF; planning notes only",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Write relevance-based response"
+    },
+    {
+      "id": "R3-16",
+      "issue": "Suggested FANET review citation",
+      "status": "Not addressed",
+      "evidence": "Reviewer PDF; planning notes only",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Write relevance-based response"
+    },
+    {
+      "id": "R3-17",
+      "issue": "Suggested LSWBVM citation",
+      "status": "Not addressed",
+      "evidence": "Reviewer PDF; planning notes only",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Write relevance-based response"
+    },
+    {
+      "id": "R3-18",
+      "issue": "Suggested L-CPPA citation",
+      "status": "Not addressed",
+      "evidence": "Reviewer PDF; planning notes only",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Write relevance-based response"
+    },
+    {
+      "id": "R3-19",
+      "issue": "Benchmark representativeness",
+      "status": "Partially addressed",
+      "evidence": "Original manuscript limits",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Distinguish fixed-dataset evidence from generalization"
+    },
+    {
+      "id": "R3-20",
+      "issue": "Clinical usefulness/error thresholds",
+      "status": "Not addressed",
+      "evidence": "No validated clinical acceptability evidence",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Justify clinically or state unestablished"
+    },
+    {
+      "id": "R3-21",
+      "issue": "Larger workloads/scalability",
+      "status": "Not addressed",
+      "evidence": "Original N1000 only in audited scope",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Approved workload sweep or narrower claim"
+    },
+    {
+      "id": "R3-22",
+      "issue": "Concurrent requests",
+      "status": "Partially addressed",
+      "evidence": "Historical workers128",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Test revised concurrent workload"
+    },
+    {
+      "id": "R3-23",
+      "issue": "Distributed deployments",
+      "status": "Not addressed",
+      "evidence": "Single-host deployments only",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Multi-host evidence or explicit limitation"
+    },
+    {
+      "id": "R3-24",
+      "issue": "Scientific language/terminology",
+      "status": "Not addressed",
+      "evidence": "Reviewer phrases remain in original Section7",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Manuscript-wide edit"
+    },
+    {
+      "id": "R3-25",
+      "issue": "Gaussian utility explanation",
+      "status": "Partially addressed",
+      "evidence": "Original manuscript; Gaussian checks",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Quantitative explanation and calibration caveats"
+    },
+    {
+      "id": "R3-26",
+      "issue": "Consensus performance explanation",
+      "status": "Partially addressed",
+      "evidence": "Historical comparison and manuscript6.3",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Reconcile environment and historical/new labels"
+    },
+    {
+      "id": "R3-27",
+      "issue": "Bounded AVISPA scope",
+      "status": "Partially addressed",
+      "evidence": "Original manuscript; old models",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Limit claims to modeled protocol"
+    },
+    {
+      "id": "R3-28",
+      "issue": "Multi-institution scenarios",
+      "status": "Not addressed",
+      "evidence": "No completed study found",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Evaluate or limit claims"
+    },
+    {
+      "id": "R3-29",
+      "issue": "Heterogeneous datasets",
+      "status": "Not addressed",
+      "evidence": "Glucose benchmark only",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Add data/attributes or limit claims"
+    },
+    {
+      "id": "R3-30",
+      "issue": "Concurrent revocation",
+      "status": "Not addressed",
+      "evidence": "Original negative paths only",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Revised race/revocation tests"
+    },
+    {
+      "id": "R3-31",
+      "issue": "Metadata leakage",
+      "status": "Partially addressed",
+      "evidence": "Original limits; proposal",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Threat analysis and residual leakage"
+    },
+    {
+      "id": "R4-01",
+      "issue": "Research gap and difference",
+      "status": "Partially addressed",
+      "evidence": "Original introduction; purpose-first comparison",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Rewrite precise novelty"
+    },
+    {
+      "id": "R4-02",
+      "issue": "Unified DCMS/PBAC/DP workflow",
+      "status": "Partially addressed",
+      "evidence": "Original algorithms and code; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-03",
+      "issue": "Technology choices",
+      "status": "Partially addressed",
+      "evidence": "Original sections2.1/5.3",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Explain tradeoffs and correct versions"
+    },
+    {
+      "id": "R4-04",
+      "issue": "Consent to epsilon and range",
+      "status": "Partially addressed",
+      "evidence": "Original3.3; epsilon tests; ablation",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Justify policy range and integrate"
+    },
+    {
+      "id": "R4-05",
+      "issue": "Geometric versus alternative means",
+      "status": "Partially addressed",
+      "evidence": "Original rationale; ablation of existing rule",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Justify or compare alternatives"
+    },
+    {
+      "id": "R4-06",
+      "issue": "Score origins and healthcare validity",
+      "status": "Partially addressed",
+      "evidence": "Table4 and factor ablation",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "State assumptions; validate or limit"
+    },
+    {
+      "id": "R4-07",
+      "issue": "Denied consent before DP",
+      "status": "Partially addressed",
+      "evidence": "Original authorization; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-08",
+      "issue": "Authorization versus privacy",
+      "status": "Partially addressed",
+      "evidence": "Original2.2; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-09",
+      "issue": "25-record Glucose rationale",
+      "status": "Partially addressed",
+      "evidence": "Original benchmark; new groups25-47",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Explain target/actual size and limits"
+    },
+    {
+      "id": "R4-10",
+      "issue": "Bounds/sensitivity effects",
+      "status": "Partially addressed",
+      "evidence": "Original equations; actual-size offline calculation; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-11",
+      "issue": "Three mechanisms rationale/guarantees",
+      "status": "Partially addressed",
+      "evidence": "Original2.5; dp_engine.py",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate composition and final scope"
+    },
+    {
+      "id": "R4-12",
+      "issue": "Gaussian calibration delta1e-5",
+      "status": "Partially addressed",
+      "evidence": "Saved Gaussian checks; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-13",
+      "issue": "Exponential utility and1001 candidates",
+      "status": "Partially addressed",
+      "evidence": "Engine; candidate tests",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Justify resolution"
+    },
+    {
+      "id": "R4-14",
+      "issue": "E1-E3 definitions/effects",
+      "status": "Partially addressed",
+      "evidence": "Data; dynamic runner; outputs; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-15",
+      "issue": "MAE/RMSE/clipping and Laplace utility",
+      "status": "Partially addressed",
+      "evidence": "Table11 reproduction and purpose outputs",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate and explain"
+    },
+    {
+      "id": "R4-16",
+      "issue": "E2 Laplace versus Exponential RMSE significance",
+      "status": "Not addressed",
+      "evidence": "Descriptive values only; existing tests compare method MAE",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Dedicated repeated mechanism-RMSE inference"
+    },
+    {
+      "id": "R4-17",
+      "issue": "Consensus setup/TPS/p95/gas/CPU",
+      "status": "Partially addressed",
+      "evidence": "Historical comparison and manifests",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Correct environment table; separate new workload"
+    },
+    {
+      "id": "R4-18",
+      "issue": "Deployment implications/varying loads",
+      "status": "Partially addressed",
+      "evidence": "Original discussion",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Restrict extrapolation or add evidence"
+    },
+    {
+      "id": "R4-19",
+      "issue": "Cumulative budgets/repeated requests",
+      "status": "Partially addressed",
+      "evidence": "Original defect; offline analysis; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-20",
+      "issue": "IPFS privacy/integrity",
+      "status": "Partially addressed",
+      "evidence": "Original encryption/hash pipeline; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-21",
+      "issue": "Trusted engine compromise",
+      "status": "Partially addressed",
+      "evidence": "Original limitations; proposal; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-22",
+      "issue": "Repeated queries/collusion/inference",
+      "status": "Partially addressed",
+      "evidence": "Saved attack; replay proposal; revision/implementation_20261211/evidence/remaining15_20261211/VERIFIED_G01_G46.md; revision/implementation_20261211/evidence/smoke150_resume_20261211/SMOKE_REPORT.md",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate verified enforcement/integration evidence into manuscript and response; retain fixed/public-cohort, trusted-engine and generalizability limits"
+    },
+    {
+      "id": "R4-23",
+      "issue": "Generalizability limitations",
+      "status": "Partially addressed",
+      "evidence": "Original limitations; fixed-dataset trials",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Integrate limits of new evidence"
+    },
+    {
+      "id": "R4-24",
+      "issue": "Further realistic/diverse/larger/random/adversarial studies",
+      "status": "Partially addressed",
+      "evidence": "Random trials/attack; original future work",
+      "manuscript_revision": "Not incorporated / no revised manuscript verified",
+      "remaining": "Precise completed-versus-future response"
+    }
+  ],
+  "counts": {
+    "Fully addressed": 0,
+    "Not addressed": 16,
+    "Partially addressed": 39
+  },
+  "latest_execution_update": "2026-12-11:46 accepted cases,7 journal tests,4 additional marker assertions;150-record integrated smoke13 releases1129 successful transactions; manuscript incorporation not verified"
+}

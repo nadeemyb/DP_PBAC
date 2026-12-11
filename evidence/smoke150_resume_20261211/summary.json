@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "contract": "0xAe1342377A5b2917BcaE78d0Bf0033768D0aF6DA",
+  "client": "besu/v25.10.0/linux-x86_64/openjdk-java-21",
+  "genesis": "4460ee36a2ef6af16989bd3249fa296d9ee1a5b04579b0f8baf04cb55e5c127f",
+  "runtime_bytes": 13735,
+  "transactions": 1129,
+  "unexpected_reverts": 0,
+  "counts": {
+    "acceptedCount": 13,
+    "committedCount": 13,
+    "abortedCount": 0,
+    "expiredCount": 0,
+    "deliveryAttestedCount": 13
+  },
+  "stages": [
+    {
+      "epoch": 1,
+      "groups": 4,
+      "sizes": [
+        37,
+        41,
+        34,
+        38
+      ],
+      "participating": 150,
+      "excluded": [],
+      "cumulative_epsilon_range": [
+        0.173431,
+        0.302257
+      ],
+      "cumulative_delta_range": [
+        1e-05,
+        1e-05
+      ]
+    },
+    {
+      "epoch": 2,
+      "groups": 5,
+      "sizes": [
+        25,
+        25,
+        35,
+        25,
+        40
+      ],
+      "participating": 150,
+      "excluded": [],
+      "cumulative_epsilon_range": [
+        0.273431,
+        1.245379
+      ],
+      "cumulative_delta_range": [
+        2e-05,
+        2e-05
+      ]
+    },
+    {
+      "epoch": 3,
+      "groups": 4,
+      "sizes": [
+        41,
+        38,
+        25,
+        46
+      ],
+      "participating": 150,
+      "excluded": [],
+      "cumulative_epsilon_range": [
+        0.373431,
+        1.359173
+      ],
+      "cumulative_delta_range": [
+        3e-05,
+        3e-05
+      ]
+    }
+  ],
+  "previous_attempt": "../smoke150_20261211/results.json",
+  "input_enum_correction": "Adapter High=2 Medium=1 Low=0; prior inverted mapping caught by epsilon cross-check before any reservation/sample",
+  "gate_commit": "3c380d2",
+  "continuation": {
+    "parent": "smoke150_retry_20261211",
+    "reason": "reversed memberUsed(epoch,patient) assertion arguments after first delivered group",
+    "existing_releases_not_resampled": 1,
+    "new_clinician": "Original unused ephemeral clinician signing key unavailable; new authorized clinician used only for future Treatment requests"
+  },
+  "original_deployment": "../smoke150_retry_20261211/chain/deployment.json",
+  "gas_used_total": 243409967
+}

@@ -6,7 +6,7 @@ from web3.middleware import ExtraDataToPOAMiddleware
 
 ROOT=Path(__file__).resolve().parents[1];PROJECT=ROOT.parents[1]
 class Chain:
-    def __init__(self,evidence,compiled,kind='CABDPGroup'):
+    def __init__(self,evidence,compiled,kind='CABDPGroup',existing=None,prior_receipts=None):
         self.e=Path(evidence);self.e.mkdir(parents=True,exist_ok=False)
         self.w=Web3(Web3.HTTPProvider('http://127.0.0.1:18545',request_kwargs={'timeout':30}))
         self.w.middleware_onion.inject(ExtraDataToPOAMiddleware,layer=0)
@@ -27,8 +27,13 @@ class Chain:
         self.a=self.w.eth.account.from_key(key);self.nonces={};self.receipts=[];self.phase='setup'
         art=json.loads(Path(compiled).read_text(encoding='utf-8-sig'));self.v=next(v for k,v in art['contracts'].items() if k.endswith(':'+kind))
         assert len(self.v['bin-runtime'])//2<=24576
-        rc=self.tx(self.w.eth.contract(abi=self.v['abi'],bytecode='0x'+self.v['bin']).constructor())
-        self.c=self.w.eth.contract(address=rc.contractAddress,abi=self.v['abi'])
+        if existing:
+            self.c=self.w.eth.contract(address=existing,abi=self.v['abi'])
+            self.receipts=list(prior_receipts or [])
+            assert self.c.functions.controller().call()==self.a.address
+        else:
+            rc=self.tx(self.w.eth.contract(abi=self.v['abi'],bytecode='0x'+self.v['bin']).constructor())
+            self.c=self.w.eth.contract(address=rc.contractAddress,abi=self.v['abi'])
         (self.e/'deployment.json').write_text(json.dumps({'contract':self.c.address,'transaction':self.receipts[-1],'client':self.w.client_version,'genesis':self.w.eth.get_block(0).hash.hex(),'runtime_sha256':hashlib.sha256(self.w.eth.get_code(self.c.address)).hexdigest(),'kind':kind,'runtime_bytes':len(self.v['bin-runtime'])//2},indent=2))
     def nonce(self,actor):
         if actor.address not in self.nonces:self.nonces[actor.address]=self.w.eth.get_transaction_count(actor.address,'pending')

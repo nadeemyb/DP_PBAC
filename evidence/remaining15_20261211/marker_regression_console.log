@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "case": "G38",
+  "assertions": [
+    "finalize without computation marker reverts and rolls publication commitment back",
+    "unauthorized actor cannot start computation",
+    "exactly one computation start succeeds",
+    "abort does not clear marker, refund budget or reactivate computation"
+  ],
+  "fixture": "Test-only inherited cap harness; production source has no spend-seeding API"
+}

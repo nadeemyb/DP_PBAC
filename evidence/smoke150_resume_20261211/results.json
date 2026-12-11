@@ -1,0 +1,3012 @@
+{
+  "status": "PASS",
+  "patients": 150,
+  "stages": [
+    {
+      "epoch": 1,
+      "source": "consent1000.csv",
+      "source_sha256": "3d07fd4f184142f21f2923d8f2d1e0ec99f7c71c883e05d3fc39c08a31b32b2d",
+      "group_count": 4,
+      "excluded": [],
+      "groups": [
+        {
+          "reservation": "59e13392b96306b83a06f3c2b96324850a5947e344360841b94862cac96d69ba",
+          "purpose": "Analysis",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            3,
+            15,
+            16,
+            17,
+            20,
+            21,
+            23,
+            24,
+            26,
+            29,
+            32,
+            34,
+            35,
+            40,
+            44,
+            52,
+            62,
+            63,
+            69,
+            81,
+            82,
+            86,
+            87,
+            89,
+            95,
+            98,
+            99,
+            106,
+            112,
+            119,
+            122,
+            128,
+            135,
+            137,
+            145,
+            147,
+            150
+          ],
+          "size": 37,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 5.405406,
+          "sigma": 86.64196175876405,
+          "cid": "QmdACauuAAFH2ZLFmf1i3THFrZQGXnXkbi5uVGKb8Cu2ou",
+          "ciphertext_sha256": "8aecd5845c73d31bc519af073cd78bb6af28cbcd9770f34359b867435ef5c672",
+          "reserve_receipt": "c8c438018f7687d066eb952a8cb66b01af54193363d2778af5952ce4203049a1",
+          "commit_receipt": "370b9a054445b9dba580daa7a48b81218f5da1289100b9532eff6130420920f1",
+          "delivery_receipt": "c2a2d9c83611d75e84ad5b2e5e728332e4bb488ac24c378217b6155565e49168",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "2a07ac2d145405afd8559cb641e15596c5750277fda83a484f0eaeb276a96ec5",
+          "purpose": "Both",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            11,
+            12,
+            13,
+            25,
+            30,
+            31,
+            33,
+            36,
+            37,
+            42,
+            43,
+            45,
+            50,
+            51,
+            53,
+            55,
+            58,
+            65,
+            68,
+            72,
+            79,
+            88,
+            90,
+            94,
+            103,
+            107,
+            109,
+            111,
+            113,
+            114,
+            118,
+            120,
+            121,
+            123,
+            125,
+            131,
+            133,
+            136,
+            138,
+            140,
+            149
+          ],
+          "size": 41,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 4.878049,
+          "sigma": 116.97286411822884,
+          "cid": "QmUnfLKJ8M56om4jEQy4roWFyDE2n4ycW7K1FpZb53KBKa",
+          "ciphertext_sha256": "930b997f7766845d03d24bf5a6259aae373cafba3a28b575e040c5218f9b9cd6",
+          "reserve_receipt": "937b59ebdb3107df214cbf0c3d114f43fefc738413dab075f7f2534fc07c913e",
+          "commit_receipt": "9b55b34b88b1bea5b9b5abe6aa53e083e8783b4799464ecf24c82b8d922f2511",
+          "delivery_receipt": "86a894454b484f0e8100c6b85970321f8fc64443186657415ffedb633f9a6c00",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "a0738267038a23eec1d68ef50612513c133463f1b3d29b1bf6e61f80b33edaa7",
+          "purpose": "Research",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            10,
+            14,
+            18,
+            19,
+            22,
+            28,
+            38,
+            39,
+            41,
+            46,
+            47,
+            56,
+            57,
+            59,
+            60,
+            66,
+            67,
+            77,
+            83,
+            85,
+            93,
+            101,
+            102,
+            108,
+            115,
+            126,
+            130,
+            148
+          ],
+          "size": 34,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 5.882353,
+          "sigma": 164.32387964609902,
+          "cid": "QmcYhTRLFgva2twQYxDfktTC7q9oa1Uj8QL8m38aqSEvnp",
+          "ciphertext_sha256": "d28122e6581f73bf475bce99b0a93c4f16cc93737bf3fec212bc7d922d634cd7",
+          "reserve_receipt": "8018a0c881bd7243f224218230d483ef2e41719c8c253996ba81fcde98b60e00",
+          "commit_receipt": "eddc6f501403725e24115e670db1bcef0b15eacc624a5bc73d967f18988441d1",
+          "delivery_receipt": "d5c2bc2e2924d9dbf7f843c685b219d403f83a6361b2cf13b7e69fbb43c20c97",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "446c326d9ab3de6ade2fb222bca5ef5060a1a88c6c390725c2cf7709cded00fe",
+          "purpose": "Treatment",
+          "requester": "0x69B384dfc1EaCF0aebdcdBC01aBDC84D4180b322",
+          "members": [
+            8,
+            9,
+            27,
+            48,
+            49,
+            54,
+            61,
+            64,
+            70,
+            71,
+            73,
+            74,
+            75,
+            76,
+            78,
+            80,
+            84,
+            91,
+            92,
+            96,
+            97,
+            100,
+            104,
+            105,
+            110,
+            116,
+            117,
+            124,
+            127,
+            129,
+            132,
+            134,
+            139,
+            141,
+            142,
+            143,
+            144,
+            146
+          ],
+          "size": 38,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 5.263158,
+          "sigma": 96.13077166450012,
+          "cid": "QmYM6brAc2fBidN21fQQCYmWD4GoV1cjzZjmuTnQRUH43y",
+          "ciphertext_sha256": "5bd0163b22429ee911f0b01a4cf5f325c6744804c447c20c806ecfdd9e403a87",
+          "reserve_receipt": "4545d00266d3a851b90510d282b11ed85db0b14026088184497664087d472b23",
+          "commit_receipt": "1b0119f68e5ba30bf17ddac83ba7beefcfa5ee80b93eab02e6463898cf3a4282",
+          "delivery_receipt": "840636822a0f8eb74482dbb8dfa0a10fef41288c04deb1cf4eaf6d976937b8d8",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        }
+      ],
+      "per_patient_accounting": [
+        {
+          "patient": 1,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 2,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 3,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 4,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 5,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 6,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 7,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 8,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 9,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 10,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 11,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 12,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 13,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 14,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 15,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 16,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 17,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 18,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 19,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 20,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 21,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 22,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 23,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 24,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 25,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 26,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 27,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 28,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 29,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 30,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 31,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 32,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 33,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 34,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 35,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 36,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 37,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 38,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 39,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 40,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 41,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 42,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 43,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 44,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 45,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 46,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 47,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 48,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 49,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 50,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 51,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 52,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 53,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 54,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 55,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 56,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 57,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 58,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 59,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 60,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 61,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 62,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 63,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 64,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 65,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 66,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 67,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 68,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 69,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 70,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 71,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 72,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 73,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 74,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 75,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 76,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 77,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 78,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 79,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 80,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 81,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 82,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 83,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 84,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 85,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 86,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 87,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 88,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 89,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 90,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 91,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 92,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 93,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 94,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 95,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 96,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 97,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 98,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 99,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 100,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 101,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 102,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 103,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 104,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 105,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 106,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 107,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 108,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 109,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 110,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 111,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 112,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 113,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 114,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 115,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 116,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 117,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 118,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 119,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 120,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 121,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 122,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 123,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 124,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 125,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 126,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 127,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 128,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 129,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 130,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 131,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 132,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 133,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 134,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 135,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 136,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 137,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 138,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 139,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 140,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 141,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 142,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 143,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 144,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 145,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 146,
+          "epsilon_scaled": 265253,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 147,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 148,
+          "epsilon_scaled": 173431,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 149,
+          "epsilon_scaled": 202040,
+          "delta_scaled": 10000000000000
+        },
+        {
+          "patient": 150,
+          "epsilon_scaled": 302257,
+          "delta_scaled": 10000000000000
+        }
+      ]
+    },
+    {
+      "epoch": 2,
+      "source": "e2consent1000.csv",
+      "source_sha256": "5e4a3b43e3377b851f0c15177ef8b2040ab81264b81c83d4ed5e119a9cde7442",
+      "group_count": 5,
+      "excluded": [],
+      "groups": [
+        {
+          "reservation": "b7eda39c42ed69dbbf39e05f680c105df9c7bd2fafdf5064675149c89a570249",
+          "purpose": "Research",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            2,
+            5,
+            11,
+            14,
+            18,
+            19,
+            23,
+            31,
+            32,
+            33,
+            36,
+            37,
+            38,
+            40,
+            42,
+            43,
+            44,
+            49,
+            55,
+            56,
+            57,
+            64,
+            68,
+            69,
+            70
+          ],
+          "size": 25,
+          "epsilon_scaled": 100000,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 8.0,
+          "sigma": 387.5844210084311,
+          "cid": "QmRt2fsXKRxWL8JyDCktyYxwenfKpJJWYR1pJH4DCPmzaP",
+          "ciphertext_sha256": "573c27132a3c611d718e85139b5cca9c061d7e92691a2f2f4630026a5453c92e",
+          "reserve_receipt": "cd601e1a6a1138e8f59d3a9b0bdf433be381b203463fff9022829b4e98b5f77b",
+          "commit_receipt": "b687e9f0c236c0ae4a7ab0edb2ec04796c4f70aadbfd6aaa2fb7b2c4316c1757",
+          "delivery_receipt": "314510812401ecf3c618dfb0e78ab0e874112660ed9445c176b9f0df441f85a4",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "b425c70a1a145714f8925f807135d90a54a9e5df3d83abb6184ff5d44bea4631",
+          "purpose": "Research",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            73,
+            75,
+            77,
+            80,
+            82,
+            88,
+            94,
+            102,
+            103,
+            105,
+            110,
+            111,
+            112,
+            115,
+            117,
+            119,
+            121,
+            132,
+            137,
+            138,
+            143,
+            144,
+            147,
+            148,
+            149
+          ],
+          "size": 25,
+          "epsilon_scaled": 100000,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 8.0,
+          "sigma": 387.5844210084311,
+          "cid": "QmTe6wUhAmDJwPTzJjwP87LyvLUkZwgvFY6eRiaobUsEWN",
+          "ciphertext_sha256": "2cca11c578b90657c33d4c8c3bbda442f761e6bb75bc306a22a1988930ba69fb",
+          "reserve_receipt": "009d02e928a5b55f3c0e296205c8a19f5b0768843725db628ab0b56e38ca9819",
+          "commit_receipt": "b46b9076454b85682c85d7aa726b5882b938a60c8de4c828428d042b644f0bd1",
+          "delivery_receipt": "4aeef2efd597e09ca3609f7594e2298a096ecbcdb00c692073565d2252c9677a",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "4a31758840554468179ea10955e08aad07e33476f143f7d579537247379294ac",
+          "purpose": "Research",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            4,
+            7,
+            8,
+            9,
+            13,
+            20,
+            22,
+            29,
+            41,
+            45,
+            48,
+            52,
+            54,
+            61,
+            63,
+            67,
+            71,
+            74,
+            78,
+            84,
+            85,
+            89,
+            90,
+            91,
+            98,
+            100,
+            107,
+            108,
+            118,
+            127,
+            128,
+            131,
+            134,
+            140,
+            141
+          ],
+          "size": 35,
+          "epsilon_scaled": 138161,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 5.714286,
+          "sigma": 200.37928854620552,
+          "cid": "QmYCJtiYcUweTfNeak3CbMQKLaNq8R63LUsqPqJweLJptb",
+          "ciphertext_sha256": "3c856ef1dac0f51b8c37fe61d7d2ef5ee3bcf1675a7a120cb29f8582c9ba1574",
+          "reserve_receipt": "c7affa893d47c74801c8b05c1e95f461678781784909a88789721cd078a5e431",
+          "commit_receipt": "75918e9adfd0632477d8eb75f89dc82bb5b586dda493b48a8fb150b666e6f2ec",
+          "delivery_receipt": "a7f5de279feb4006806e1e67879805d4c5c888499489e9b3f72faa6ba108c181",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "de24319ac2d01b44bfe8a206018e0d2b24e31e99cad6b6b7f04440265ee66c6d",
+          "purpose": "Treatment",
+          "requester": "0x69B384dfc1EaCF0aebdcdBC01aBDC84D4180b322",
+          "members": [
+            1,
+            3,
+            6,
+            10,
+            12,
+            15,
+            16,
+            17,
+            21,
+            24,
+            25,
+            26,
+            27,
+            28,
+            30,
+            34,
+            35,
+            39,
+            46,
+            47,
+            50,
+            51,
+            53,
+            58,
+            101
+          ],
+          "size": 25,
+          "epsilon_scaled": 785392,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 8.0,
+          "sigma": 49.34916844180118,
+          "cid": "QmRGy7jFRRSWBHREvonUM6w5CJXewiYsRrSSpZDuxPmxHZ",
+          "ciphertext_sha256": "d006274abe415d91845a5e67514678f93025e6755209f3371d904851326aa3de",
+          "reserve_receipt": "db695193e3ec14025e3949e8fa848d9686db54868fa31551144f2e5c29db3904",
+          "commit_receipt": "12ba2f2dc0f255ac62d41401dcb7eb07aa9d3ae1d408e7ede4307acc0cac60f2",
+          "delivery_receipt": "f5440540ebee2250b2ac4c15a10d3aa65219bd18e384f4b9888eb941e1e35c0a",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "ef5b4588d6164fca2aca27bc0453b7e3c2c45d89269013dcdc235f920ccf463e",
+          "purpose": "Treatment",
+          "requester": "0x69B384dfc1EaCF0aebdcdBC01aBDC84D4180b322",
+          "members": [
+            59,
+            60,
+            62,
+            65,
+            66,
+            72,
+            76,
+            79,
+            81,
+            83,
+            86,
+            87,
+            92,
+            93,
+            95,
+            96,
+            97,
+            99,
+            104,
+            106,
+            109,
+            113,
+            114,
+            116,
+            120,
+            122,
+            123,
+            124,
+            125,
+            126,
+            129,
+            130,
+            133,
+            135,
+            136,
+            139,
+            142,
+            145,
+            146,
+            150
+          ],
+          "size": 40,
+          "epsilon_scaled": 943122,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 5.0,
+          "sigma": 25.68493398842032,
+          "cid": "QmYkFZHL4MSrvLt6ADYppA9WRiXVtMso2FmCcF3668cLCo",
+          "ciphertext_sha256": "f1bf4834fb4580b0ded60ea863157f93bbc6c077b7f4fac66daae6a5c12005c3",
+          "reserve_receipt": "bf737e39641eeb67b98f7bc4684ab5b70eaaee86e919b4300822dd5ce945b997",
+          "commit_receipt": "b2ffa77d4bd9f0ea70ccc04baeff7a2213d009d4997c25dbca85cc21a7a2cac7",
+          "delivery_receipt": "ff0187bc9a3bec02aa6e281524dc870fa668efed37fa61c190a52edc0575aa16",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        }
+      ],
+      "per_patient_accounting": [
+        {
+          "patient": 1,
+          "epsilon_scaled": 958823,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 2,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 3,
+          "epsilon_scaled": 1087649,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 4,
+          "epsilon_scaled": 311592,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 5,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 6,
+          "epsilon_scaled": 958823,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 7,
+          "epsilon_scaled": 311592,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 8,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 9,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 10,
+          "epsilon_scaled": 958823,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 11,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 12,
+          "epsilon_scaled": 987432,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 13,
+          "epsilon_scaled": 340201,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 14,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 15,
+          "epsilon_scaled": 1087649,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 16,
+          "epsilon_scaled": 1087649,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 17,
+          "epsilon_scaled": 1087649,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 18,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 19,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 20,
+          "epsilon_scaled": 440418,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 21,
+          "epsilon_scaled": 1087649,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 22,
+          "epsilon_scaled": 311592,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 23,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 24,
+          "epsilon_scaled": 1087649,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 25,
+          "epsilon_scaled": 987432,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 26,
+          "epsilon_scaled": 1087649,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 27,
+          "epsilon_scaled": 1050645,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 28,
+          "epsilon_scaled": 958823,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 29,
+          "epsilon_scaled": 440418,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 30,
+          "epsilon_scaled": 987432,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 31,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 32,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 33,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 34,
+          "epsilon_scaled": 1087649,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 35,
+          "epsilon_scaled": 1087649,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 36,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 37,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 38,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 39,
+          "epsilon_scaled": 958823,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 40,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 41,
+          "epsilon_scaled": 311592,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 42,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 43,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 44,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 45,
+          "epsilon_scaled": 340201,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 46,
+          "epsilon_scaled": 958823,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 47,
+          "epsilon_scaled": 958823,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 48,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 49,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 50,
+          "epsilon_scaled": 987432,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 51,
+          "epsilon_scaled": 987432,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 52,
+          "epsilon_scaled": 440418,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 53,
+          "epsilon_scaled": 987432,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 54,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 55,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 56,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 57,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 58,
+          "epsilon_scaled": 987432,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 59,
+          "epsilon_scaled": 1116553,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 60,
+          "epsilon_scaled": 1116553,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 61,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 62,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 63,
+          "epsilon_scaled": 440418,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 64,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 65,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 66,
+          "epsilon_scaled": 1116553,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 67,
+          "epsilon_scaled": 311592,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 68,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 69,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 70,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 71,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 72,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 73,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 74,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 75,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 76,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 77,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 78,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 79,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 80,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 81,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 82,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 83,
+          "epsilon_scaled": 1116553,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 84,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 85,
+          "epsilon_scaled": 311592,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 86,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 87,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 88,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 89,
+          "epsilon_scaled": 440418,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 90,
+          "epsilon_scaled": 340201,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 91,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 92,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 93,
+          "epsilon_scaled": 1116553,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 94,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 95,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 96,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 97,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 98,
+          "epsilon_scaled": 440418,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 99,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 100,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 101,
+          "epsilon_scaled": 958823,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 102,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 103,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 104,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 105,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 106,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 107,
+          "epsilon_scaled": 340201,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 108,
+          "epsilon_scaled": 311592,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 109,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 110,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 111,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 112,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 113,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 114,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 115,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 116,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 117,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 118,
+          "epsilon_scaled": 340201,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 119,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 120,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 121,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 122,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 123,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 124,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 125,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 126,
+          "epsilon_scaled": 1116553,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 127,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 128,
+          "epsilon_scaled": 440418,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 129,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 130,
+          "epsilon_scaled": 1116553,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 131,
+          "epsilon_scaled": 340201,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 132,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 133,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 134,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 135,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 136,
+          "epsilon_scaled": 1145162,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 137,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 138,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 139,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 140,
+          "epsilon_scaled": 340201,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 141,
+          "epsilon_scaled": 403414,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 142,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 143,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 144,
+          "epsilon_scaled": 365253,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 145,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 146,
+          "epsilon_scaled": 1208375,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 147,
+          "epsilon_scaled": 402257,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 148,
+          "epsilon_scaled": 273431,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 149,
+          "epsilon_scaled": 302040,
+          "delta_scaled": 20000000000000
+        },
+        {
+          "patient": 150,
+          "epsilon_scaled": 1245379,
+          "delta_scaled": 20000000000000
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "source": "e3consent1000.csv",
+      "source_sha256": "68e13f1ffcec0c56b990c77d84a22808d8d601814286a6e9a2f7699b6dfccf66",
+      "group_count": 4,
+      "excluded": [],
+      "groups": [
+        {
+          "reservation": "cb638e6d8933d6d85ee62efe277efd3b22e3120bd49bf9207244111609783c59",
+          "purpose": "Analysis",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            11,
+            12,
+            13,
+            25,
+            30,
+            31,
+            33,
+            36,
+            37,
+            42,
+            43,
+            45,
+            50,
+            51,
+            53,
+            55,
+            58,
+            65,
+            68,
+            72,
+            79,
+            88,
+            90,
+            94,
+            103,
+            107,
+            109,
+            111,
+            113,
+            114,
+            118,
+            120,
+            121,
+            123,
+            125,
+            131,
+            133,
+            136,
+            138,
+            140,
+            149
+          ],
+          "size": 41,
+          "epsilon_scaled": 138161,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 4.878049,
+          "sigma": 171.05548936709312,
+          "cid": "QmaavA5YQGMXoQjm6EHT1Fy6w1f4B3thzFJxoa9fhT44ZX",
+          "ciphertext_sha256": "2bcc6a1483c53e275304b4575c9a0fd4c7632ecdd91916a143af42d96c402171",
+          "reserve_receipt": "fbfbee6da82fbc66ff4b1631ece6f661bb66d9a4ba8dbd2e4523a5cec6e43889",
+          "commit_receipt": "eb2ebddbea7d93c174ccd5dd011f80feeaed36d4075e9955fd90408bb4f7c9bb",
+          "delivery_receipt": "768c47f9adea20b7debc1697816224c213e6cd2362dabfc1aabbcc369828789e",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "21d4f44ba39de0b98102ded0d9a966012d02454ac07c14328f820f63a6387283",
+          "purpose": "Both",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            8,
+            9,
+            27,
+            48,
+            49,
+            54,
+            61,
+            64,
+            70,
+            71,
+            73,
+            74,
+            75,
+            76,
+            78,
+            80,
+            84,
+            91,
+            92,
+            96,
+            97,
+            100,
+            104,
+            105,
+            110,
+            116,
+            117,
+            124,
+            127,
+            129,
+            132,
+            134,
+            139,
+            141,
+            142,
+            143,
+            144,
+            146
+          ],
+          "size": 38,
+          "epsilon_scaled": 150798,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 5.263158,
+          "sigma": 169.09359259621252,
+          "cid": "QmcZQ21hBKiu493hakGuwL1XTwpJjetFis4yrbKer7Txs7",
+          "ciphertext_sha256": "3e1561a6094819d4ae79a5dc2e2a75620e4fde59eebef4accb0bc0ec87c74052",
+          "reserve_receipt": "0d84ce73dd26ff4d4f164c981ce0c288396808d218ac861e8049c9550d698b70",
+          "commit_receipt": "8b98ca139f24275a989311fb185e08f5be1453013c793c08eaa4a62e79ba03c3",
+          "delivery_receipt": "c230bfc0b0a07185163fd9b99278d1d0772e6aa40e7700881e81610cc93a6e64",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "65a12d1cb74faecb1e6d73467f559c3c595bc60fa4c1ff75a9b4e32aa17f4f5b",
+          "purpose": "Research",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            4,
+            7,
+            14,
+            16,
+            18,
+            19,
+            20,
+            22,
+            23,
+            28,
+            29,
+            32,
+            40,
+            46,
+            57,
+            63,
+            66,
+            69,
+            95,
+            101,
+            102,
+            108,
+            119,
+            130,
+            135
+          ],
+          "size": 25,
+          "epsilon_scaled": 100000,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 8.0,
+          "sigma": 387.5844210084311,
+          "cid": "QmNWVwHUFAC5Fcxuj4RFspaM7DyD28LNZPhbozgN4gY1pX",
+          "ciphertext_sha256": "cc9c90f1eea66eae9d85ab2b7c792cb765c6597b3146d9841188644acac79377",
+          "reserve_receipt": "83df65c39c1bc510ea1d3ae0f824a9f78e2dc2a9323c02e7f0341d8af0905e7b",
+          "commit_receipt": "ac1c21775450ff5e5d461a01208c5cbd6b5d4796e722099e7c8b1b50ddd522ca",
+          "delivery_receipt": "ac04b2ce35d1a5c41610858baae9590771dd1267fb5f464c0176b87697d3f0b6",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        },
+        {
+          "reservation": "45c6a8f8cc0e75ed1d7995ca472593de8c7d31f21ec73c47ec19c6596fe3ab73",
+          "purpose": "Research",
+          "requester": "0xed9d02e382b34818e88B88a309c7fe71E65f419d",
+          "members": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            10,
+            15,
+            17,
+            21,
+            24,
+            26,
+            34,
+            35,
+            38,
+            39,
+            41,
+            44,
+            47,
+            52,
+            56,
+            59,
+            60,
+            62,
+            67,
+            77,
+            81,
+            82,
+            83,
+            85,
+            86,
+            87,
+            89,
+            93,
+            98,
+            99,
+            106,
+            112,
+            115,
+            122,
+            126,
+            128,
+            137,
+            145,
+            147,
+            148,
+            150
+          ],
+          "size": 46,
+          "epsilon_scaled": 100000,
+          "delta_scaled": 10000000000000,
+          "sensitivity": 4.347827,
+          "sigma": 210.64375130497797,
+          "cid": "QmarYnSgbs24G8aNmxCpDZsjjAK3pSjdVdAZ4Wkvh78dDF",
+          "ciphertext_sha256": "c2ccc5414f078dd2a86bb55645d89f9cee7f91fda2260f7b9aed0106277a2f46",
+          "reserve_receipt": "912ceb958a52dfd3f00abe11069019eee6766c6e3b4af40239517a57dbcbeaa4",
+          "commit_receipt": "500e4589d72932ae89341843050da6f83da8c428370457a756d893100353ea4a",
+          "delivery_receipt": "9fa60e063a946af05225246c0989b0c7790a0df78b1c4a293dc6882a18fe52c3",
+          "sample_count": 1,
+          "recipient_viewed": "NOT_ASSERTED"
+        }
+      ],
+      "per_patient_accounting": [
+        {
+          "patient": 1,
+          "epsilon_scaled": 1058823,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 2,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 3,
+          "epsilon_scaled": 1187649,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 4,
+          "epsilon_scaled": 411592,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 5,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 6,
+          "epsilon_scaled": 1058823,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 7,
+          "epsilon_scaled": 411592,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 8,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 9,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 10,
+          "epsilon_scaled": 1058823,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 11,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 12,
+          "epsilon_scaled": 1125593,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 13,
+          "epsilon_scaled": 478362,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 14,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 15,
+          "epsilon_scaled": 1187649,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 16,
+          "epsilon_scaled": 1187649,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 17,
+          "epsilon_scaled": 1187649,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 18,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 19,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 20,
+          "epsilon_scaled": 540418,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 21,
+          "epsilon_scaled": 1187649,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 22,
+          "epsilon_scaled": 411592,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 23,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 24,
+          "epsilon_scaled": 1187649,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 25,
+          "epsilon_scaled": 1125593,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 26,
+          "epsilon_scaled": 1187649,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 27,
+          "epsilon_scaled": 1201443,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 28,
+          "epsilon_scaled": 1058823,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 29,
+          "epsilon_scaled": 540418,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 30,
+          "epsilon_scaled": 1125593,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 31,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 32,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 33,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 34,
+          "epsilon_scaled": 1187649,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 35,
+          "epsilon_scaled": 1187649,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 36,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 37,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 38,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 39,
+          "epsilon_scaled": 1058823,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 40,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 41,
+          "epsilon_scaled": 411592,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 42,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 43,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 44,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 45,
+          "epsilon_scaled": 478362,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 46,
+          "epsilon_scaled": 1058823,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 47,
+          "epsilon_scaled": 1058823,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 48,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 49,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 50,
+          "epsilon_scaled": 1125593,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 51,
+          "epsilon_scaled": 1125593,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 52,
+          "epsilon_scaled": 540418,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 53,
+          "epsilon_scaled": 1125593,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 54,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 55,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 56,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 57,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 58,
+          "epsilon_scaled": 1125593,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 59,
+          "epsilon_scaled": 1216553,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 60,
+          "epsilon_scaled": 1216553,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 61,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 62,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 63,
+          "epsilon_scaled": 540418,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 64,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 65,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 66,
+          "epsilon_scaled": 1216553,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 67,
+          "epsilon_scaled": 411592,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 68,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 69,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 70,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 71,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 72,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 73,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 74,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 75,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 76,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 77,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 78,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 79,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 80,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 81,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 82,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 83,
+          "epsilon_scaled": 1216553,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 84,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 85,
+          "epsilon_scaled": 411592,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 86,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 87,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 88,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 89,
+          "epsilon_scaled": 540418,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 90,
+          "epsilon_scaled": 478362,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 91,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 92,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 93,
+          "epsilon_scaled": 1216553,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 94,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 95,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 96,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 97,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 98,
+          "epsilon_scaled": 540418,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 99,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 100,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 101,
+          "epsilon_scaled": 1058823,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 102,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 103,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 104,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 105,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 106,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 107,
+          "epsilon_scaled": 478362,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 108,
+          "epsilon_scaled": 411592,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 109,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 110,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 111,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 112,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 113,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 114,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 115,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 116,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 117,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 118,
+          "epsilon_scaled": 478362,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 119,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 120,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 121,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 122,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 123,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 124,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 125,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 126,
+          "epsilon_scaled": 1216553,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 127,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 128,
+          "epsilon_scaled": 540418,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 129,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 130,
+          "epsilon_scaled": 1216553,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 131,
+          "epsilon_scaled": 478362,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 132,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 133,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 134,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 135,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 136,
+          "epsilon_scaled": 1283323,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 137,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 138,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 139,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 140,
+          "epsilon_scaled": 478362,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 141,
+          "epsilon_scaled": 554212,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 142,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 143,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 144,
+          "epsilon_scaled": 516051,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 145,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 146,
+          "epsilon_scaled": 1359173,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 147,
+          "epsilon_scaled": 502257,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 148,
+          "epsilon_scaled": 373431,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 149,
+          "epsilon_scaled": 440201,
+          "delta_scaled": 30000000000000
+        },
+        {
+          "patient": 150,
+          "epsilon_scaled": 1345379,
+          "delta_scaled": 30000000000000
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "adjacency": "bounded replace-one Glucose mean in [0,200], fixed public-policy cohort",
+  "noise": "SystemRandom.gauss; sigma=ceil(200e6/n)/1e6 * sqrt(2 ln(1.25/delta))/epsilon",
+  "delta_per_reservation": 1e-05,
+  "cumulative_delta_cap": 3e-05,
+  "limitations": [
+    "Trusted off-chain input selection/noise/key storage",
+    "Transport attestation is not proof of viewing",
+    "No comparative performance claim",
+    "Original policy durations rebased onto live chain time; policy score verified against fixed reference"
+  ],
+  "continuation": {
+    "parent": "smoke150_retry_20261211",
+    "reason": "reversed memberUsed(epoch,patient) assertion arguments after first delivered group",
+    "existing_releases_not_resampled": 1,
+    "new_clinician": "Original unused ephemeral clinician signing key unavailable; new authorized clinician used only for future Treatment requests"
+  },
+  "counts": {
+    "acceptedCount": 13,
+    "committedCount": 13,
+    "abortedCount": 0,
+    "expiredCount": 0,
+    "deliveryAttestedCount": 13
+  },
+  "transaction_count": 1129,
+  "unexpected_reverts": 0
+}

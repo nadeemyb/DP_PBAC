@@ -1,0 +1,8 @@
+{
+  "tests/smoke150.py": "76f706d62824b9a1ce10ab5350f563445ac68c6a782a31f927c666b44e29a197",
+  "tests/integration.py": "f9ea5841f8375b636b695d7ab1c489664314253873f599fdb8975ef9f282d28a",
+  "tests/disclosure_journal.py": "6b0d3214104239be27df40600d9164ce493e723ce2970bbd605c3e0e04a89929",
+  "tests/grouping.py": "cbeec9bc20c169b4e96e1ca7605e6a383000ea9fd37d48b8fecd040e9ac747f9",
+  "tests/chain_tools.py": "3ddcb9d7d23fcacf1440ce8fac9d50b391041aaa36f44e3eb380a69f3772c3c2",
+  "contracts/CABDPGroup.sol": "3e797b694eeb22f8f59fb703fb32e9ed23c9d45d7f2986ca13bcc5620925bb8d"
+}

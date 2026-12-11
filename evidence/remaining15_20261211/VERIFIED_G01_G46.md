@@ -1,4 +1,4 @@
-# Verified G01–G46 acceptance assessment
+# Verified G01â€“G46 acceptance assessment
 
 Individual requirement coverage, not a claim of one uninterrupted fresh process. Earlier failures and continuations remain intact. G32/G33 now execute in the current base continuation without SciPy, using the same integer/reference-time CSV model. Historical SciPy failure is not relabeled as success.
 
@@ -66,3 +66,5 @@ Counts:46 PASS,0 PARTIAL,0 FAIL,0 NOT RUN. Seven local journal unit tests also p
 ## Remaining trust and deployment limits
 
 This is controlled experimental validation on isolated Besu25.10.0 QBFT, not a formal proof or independent security audit. The engine, input selection, noise, private keys, local disk durability and operator remain trusted. Nonrefundable reservations create availability/budget-exhaustion risk. Revocation cannot retract delivered keys or make an external transport atomic with later chain changes. Delivery logs attest transport, not viewing. No manuscript/reviewer point is closed by these tests alone.
+
+Additional G38 regression:4 marker enforcement assertions executed and PASS in marker_regression/results.json. These supplement, not replace, the46-case assessment.
