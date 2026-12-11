@@ -11,9 +11,13 @@ from cryptography.exceptions import InvalidTag
 from disclosure_journal import Journal,Aborted
 from integration import Pipeline
 from grouping import groups
+from privacy_schema import audit_request_schema
 
 ROOT=Path(__file__).resolve().parents[1];PROJECT=ROOT.parents[1];RUN=os.environ.get('CABDP_ACCEPTANCE_RUN','acceptance_increment2');E=ROOT/'evidence'/RUN
 PRIVATE=ROOT/'private'/RUN;PRIVATE.mkdir(parents=True,exist_ok=False)
+(E/'test_runner_snapshot.py').write_bytes(Path(__file__).read_bytes())
+(E/'source_snapshot.sol').write_bytes((ROOT/'contracts/CABDPGroup.sol').read_bytes())
+(E/'test_inputs_sha256.json').write_text(json.dumps({p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in Path(__file__).parent.glob('*.py')},indent=2))
 RESULT={f'G{i:02}':{'status':'NOT RUN','assertions':[],'receipts':[]} for i in range(1,47)}
 receipts=[];active=None;current='SETUP'
 w=Web3(Web3.HTTPProvider('http://127.0.0.1:18545',request_kwargs={'timeout':30}))
@@ -30,7 +34,8 @@ def persist():
 def submit(fn,actor=a,gas=None):
     n=nonces.setdefault(actor.address,w.eth.get_transaction_count(actor.address,'pending'))
     name=getattr(fn,'fn_name','constructor')
-    tx=fn.build_transaction({'from':actor.address,'nonce':n,'chainId':1337,'gas':gas or (10000000 if name in ['reserve','constructor'] else 1000000),'gasPrice':0})
+    limit=10000000 if name in ['reserve','constructor'] else 8000000 if name in ['finalize','acknowledgeDelivery'] else 1000000
+    tx=fn.build_transaction({'from':actor.address,'nonce':n,'chainId':1337,'gas':gas or limit,'gasPrice':0})
     h=w.eth.send_raw_transaction(actor.sign_transaction(tx).raw_transaction);nonces[actor.address]=n+1;return h
 def wait(h,expect=1):
     rc=w.eth.wait_for_transaction_receipt(h,timeout=180)
@@ -102,7 +107,18 @@ try:
     start('G07');tx(c.functions.setPolicy(223,0,2,1,end,False,True));reject('revoked before authorization',c.functions.authorizeRequest(999005,223,q,2),'CONSENT');tx(c.functions.setPolicy(223,0,2,1,end,False,False));reject('withdrawn before authorization',c.functions.authorizeRequest(999005,223,q,2),'CONSENT');done()
     start('G10');tx(c.functions.setPolicy(223,0,2,1,end,True,False));p=prop(J);ticket(p);reject('off-on cycle invalidates original request version',c.functions.reserve(p),'VERSION_EPOCH');tx(c.functions.authorizeRequest(10223,223,q,2));check('version strictly advances',c.functions.policies(223).call()[1]==4);done()
     start('G11');tx(c.functions.setRole(a.address,0));reject('live requester deregistration',c.functions.reserve(pA),'PURPOSE_ROLE');tx(c.functions.setRole(a.address,2));done()
-    start('G12');check('aggregate-only ABI has no raw CIDs/events',not any(x.get('name') in ['AccessGranted','PartialAccessGranted','statusByRequester','patientRecords'] for x in abi));check('no source CID in request tuple',len(c.functions.requests(1).call())==7);done()
+    start('G12')
+    outputs=audit_request_schema(abi,(ROOT/'contracts/CABDPGroup.sol').read_text())
+    check('getter and source contain only explicit allowlisted accounting metadata')
+    observed=dict(zip((x['name'] for x in outputs),c.functions.requests(1).call(),strict=True))
+    check('deployed request metadata matches fixture',observed=={'requester':a.address,'patient':1,'version':1,'epoch':1,'query':q,'access':2})
+    check('no original raw-record access functions or events',not any(x.get('name') in ['AccessGranted','PartialAccessGranted','statusByRequester','patientRecords'] for x in abi))
+    badabi=copy.deepcopy(abi);next(x for x in badabi if x.get('name')=='requests')['outputs'].append({'name':'fullCid','type':'string'})
+    deny('regression: ABI raw CID rejected',lambda:audit_request_schema(badabi,(ROOT/'contracts/CABDPGroup.sol').read_text()))
+    badsource=(ROOT/'contracts/CABDPGroup.sol').read_text().replace('struct Request {','struct Request { string fullCid;')
+    deny('regression: source raw CID rejected',lambda:audit_request_schema(abi,badsource))
+    (E/'G12_request_schema.json').write_text(json.dumps({'allowlisted_fields':[(x['name'],x['type']) for x in outputs],'prohibited_raw_record_references':False,'note':'Patient ID, role/access/policy and query hashes remain visible metadata; no confidentiality claim for them.'},indent=2))
+    done()
     start('G13')
     for name,members,req in [('duplicates',[1]*25,[1]*25),('unsorted',A[::-1],A[::-1]),('length mismatch',A,A[:-1])]:
         p=prop(members,req);ticket(p);reject(name,c.functions.reserve(p),'GROUP' if name=='length mismatch' else 'ORDER')
@@ -134,7 +150,11 @@ try:
     sys.path.insert(0,str(PROJECT/'benchmark'));import dp_engine,random
     dp=dp_engine.privatize(true_value=100,epsilon=pB[5]/1e6,sensitivity=details[4]/1e6,mechanism='Gaussian',rng=random.Random(72),lo=0,hi=200,gaussian_delta=1e-5,exponential_candidates=1001)
     check('engine uses exact recorded conservative sensitivity',dp['released_value']>=0 and dp['released_value']<=200);tx(c.functions.abort(ridB,Web3.keccak(text='case-complete')));done()
-    start('G26');pD=prop(D);overlap=list(range(122,147));pD2=prop(overlap);ridD=ticket(pD);ticket(pD2);h1=submit(c.functions.reserve(pD));h2=submit(c.functions.reserve(pD2));r1=wait(h1);r2=wait(h2,0);check('concurrent broadcasts included in same block',r1.blockNumber==r2.blockNumber);check('loser nonshared members uncharged',all(c.functions.epsilonSpent(i).call()==0 for i in range(123,147)));tx(c.functions.abort(ridD,Web3.keccak(text='case-complete')));check('failed/aborted spend retained',c.functions.epsilonSpent(98).call()==pD[5]);done()
+    start('G26');pD=prop(D);overlap=list(range(122,147));pD2=prop(overlap);ridD=ticket(pD);ticket(pD2)
+    # Observe a new block before broadcasting both; do not manipulate mining.
+    previous=w.eth.block_number;stop=time.monotonic()+12
+    while w.eth.block_number==previous and time.monotonic()<stop:time.sleep(.05)
+    h1=submit(c.functions.reserve(pD));h2=submit(c.functions.reserve(pD2));r1=wait(h1);r2=wait(h2,0);check('concurrent broadcasts included in same block',r1.blockNumber==r2.blockNumber);check('loser nonshared members uncharged',all(c.functions.epsilonSpent(i).call()==0 for i in range(123,147)));tx(c.functions.abort(ridD,Web3.keccak(text='case-complete')));check('failed/aborted spend retained',c.functions.epsilonSpent(98).call()==pD[5]);done()
     start('G08');pC=prop(C);ridC,_=reserve(pC);tx(c.functions.setPolicy(73,0,2,1,end,False,True));reject('revocation between reserve and commit',c.functions.finalize(ridC,digest,cid,c.functions.commitmentFor(ridC,digest,cid).call()),'VERSION_EPOCH');deny('no disclosure after revocation',lambda:c.functions.canDisclose(ridC,a.address).call());tx(c.functions.abort(ridC,Web3.keccak(text='revoked')));check('abort retains charges',c.functions.epsilonSpent(73).call()==pC[5]);done()
     start('G18');boundary=now()+20;until=boundary+180*86400
     tx(c.functions.setPolicy(148,0,2,1,until,True,False));tx(c.functions.authorizeRequest(10148,148,q,2));req=[10148 if i==148 else i for i in F];pF=prop(F,req,deadline=until-1);ridF,_=reserve(pF)
