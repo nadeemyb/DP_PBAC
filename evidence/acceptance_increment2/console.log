@@ -1,0 +1,26 @@
+START G02
+PASS G02 1
+START G03
+PASS G03 2
+START G04
+PASS G04 2
+START G05
+PASS G05 3
+START G06
+PASS G06 2
+START G07
+PASS G07 2
+START G10
+PASS G10 2
+START G11
+PASS G11 1
+START G12
+Traceback (most recent call last):
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 105, in <module>
+    start('G12');check('aggregate-only ABI has no raw CIDs/events',not any(x.get('name') in ['AccessGranted','PartialAccessGranted','statusByRequester','patientRecords'] for x in abi));check('no source CID in request tuple',len(c.functions.requests(1).call())==7);done()
+                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 47, in check
+    assert condition,(current,name)
+           ^^^^^^^^^
+AssertionError: ('G12', 'no source CID in request tuple')
+

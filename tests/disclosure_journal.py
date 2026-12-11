@@ -39,6 +39,9 @@ class Journal:
             value=sample()
             payload=json.dumps({'reservation':rid,'context':context.hex(),'value':value},sort_keys=True,separators=(',',':'),allow_nan=False).encode()
             key=AESGCM.generate_key(bit_length=256);nonce=os.urandom(12)
+            fingerprint=hashlib.sha256(key+nonce).hexdigest()
+            noncefd=os.open(self.folder/(fingerprint+'.nonce'),os.O_CREAT|os.O_EXCL|os.O_WRONLY,0o600)
+            os.close(noncefd)
             ciphertext=nonce+AESGCM(key).encrypt(nonce,payload,context)
             state={'status':'PREPARED','context':context.hex(),'ciphertext':base64.b64encode(ciphertext).decode(),'key':base64.b64encode(key).decode(),'ciphertext_sha256':hashlib.sha256(ciphertext).hexdigest()}
             self._write(path,state);return state

@@ -17,6 +17,7 @@ contract CABDPGroup {
     uint256 public committedCount;
     uint256 public abortedCount;
     uint256 public expiredCount;
+    uint256 public deliveryAttestedCount;
     enum Status { Absent, Reserved, Committed, Aborted, Expired }
     struct Policy {
         address patient;
@@ -67,6 +68,8 @@ contract CABDPGroup {
         bytes32 ciphertextHash;
         string cid;
         bool capacityReleased;
+        bool deliveryAttested;
+        bytes32 publicationCommitment;
         uint256[] members;
         uint256[] requests;
     }
@@ -85,6 +88,9 @@ contract CABDPGroup {
     event Charged(bytes32 indexed id, uint256 indexed patient, uint256 epsilon, uint256 delta);
     event PolicyChanged(uint256 indexed patient, uint256 version);
     event EpochAdvanced(uint256 epoch);
+    event DeliveryAttested(bytes32 indexed id, address indexed recipient);
+    event ControlsChanged(bool paused, uint256 globalLimit, uint256 requesterLimit);
+    event TicketApproved(bytes32 indexed id, address indexed requester);
     modifier onlyController() { require(msg.sender == controller, "CONTROLLER"); _; }
     constructor() { controller = msg.sender; }
 
@@ -127,7 +133,7 @@ contract CABDPGroup {
         Policy storage p = policies[r.patient]; Query storage q = queries[r.query];
         require(p.patient != address(0) && q.definition != 0, "MEMBER_QUERY");
         require(r.epoch == epoch && p.version == r.version && p.version > 0, "VERSION_EPOCH");
-        require(p.consent && !p.revoked && block.timestamp < p.until, "CONSENT");
+        require(p.consent && !p.revoked && beforeDeadline(block.timestamp, p.until), "CONSENT");
         require(permitted(r.requester, q.purpose) && p.purpose == q.purpose, "PURPOSE_ROLE");
         require(r.access >= q.minAccess && r.access <= p.access && r.access <= 3, "ACCESS");
     }
@@ -138,6 +144,7 @@ contract CABDPGroup {
     function controls(bool stop, uint256 globalLimit, uint256 requesterLimit) external onlyController {
         require(globalLimit > 0 && requesterLimit > 0 && requesterLimit <= globalLimit, "LIMITS");
         paused = stop; maxPending = globalLimit; maxPendingPerRequester = requesterLimit;
+        emit ControlsChanged(stop, globalLimit, requesterLimit);
     }
     function advanceEpoch() external onlyController {
         require(epoch < 3 && pending == 0, "EPOCH_PENDING"); epoch++; emit EpochAdvanced(epoch);
@@ -146,12 +153,23 @@ contract CABDPGroup {
         if (x == 0) return 0; uint256 z = (x + 1) / 2; y = x;
         while (z < y) { y = z; z = (x / z + z) / 2; }
     }
+    function beforeDeadline(uint256 timestamp, uint256 deadline) public pure returns (bool) {
+        return timestamp < deadline;
+    }
+    function timeScore(uint256 timestamp, uint256 until) public pure returns (uint256) {
+        if (!beforeDeadline(timestamp, until)) return 0;
+        uint256 remaining = until - timestamp;
+        return remaining < 180 days ? 100000 : remaining < 365 days ? 500000 : 1000000;
+    }
+    function budgetAvailable(uint256 id, uint256 e, uint256 d) public view returns (bool) {
+        return policies[id].patient != address(0) && e <= allowance[id] - epsilonSpent[id]
+            && d <= DELTA_CAP - deltaSpent[id];
+    }
     function epsilon(uint256 id) public view returns (uint256) {
         Policy storage p = policies[id]; require(p.patient != address(0) && p.access > 0 && block.timestamp < p.until, "EPS_POLICY");
         uint256 ps = p.purpose == 0 ? 200000 : p.purpose == 1 ? 500000 : p.purpose == 2 ? 800000 : p.purpose == 3 ? 650000 : 1000000;
         uint256 a = p.access == 1 ? 200000 : p.access == 2 ? 500000 : 1000000;
-        uint256 rem = p.until - block.timestamp;
-        uint256 t = rem < 180 days ? 100000 : rem < 365 days ? 500000 : 1000000;
+        uint256 t = timeScore(block.timestamp, p.until);
         uint256 s = p.sensitivity == 2 ? 100000 : p.sensitivity == 1 ? 500000 : 1000000;
         uint256 g = sqrt(sqrt(ps * a * t * s)); if (g < 141421) g = 141421;
         return 100000 + 900000 * ((g - 141421) * 1000000 / (1000000 - 141421)) / 1000000;
@@ -162,12 +180,13 @@ contract CABDPGroup {
     function approveTicket(Proposal calldata p) external onlyController returns (bytes32 id) {
         id = proposalId(p); require(!tickets[id] && reservations[id].status == Status.Absent, "TICKET_USED");
         tickets[id] = true;
+        emit TicketApproved(id, p.requester);
     }
     function reserve(Proposal calldata p) external onlyController returns (bytes32 id) {
         require(!paused && p.members.length >= 25 && p.members.length == p.requests.length, "GROUP");
         require(p.mechanism <= 2 && p.delta == (p.mechanism == 1 ? GAUSSIAN_DELTA : 0), "DELTA");
         require(pending < maxPending && pendingByRequester[p.requester] < maxPendingPerRequester, "PENDING_CAP");
-        require(p.deadline > block.timestamp, "DEADLINE");
+        require(beforeDeadline(block.timestamp, p.deadline), "DEADLINE");
         id = proposalId(p); require(tickets[id] && reservations[id].status == Status.Absent, "TICKET");
         uint256 minimum = type(uint256).max;
         for (uint256 i; i < p.members.length; i++) {
@@ -177,7 +196,7 @@ contract CABDPGroup {
             _validate(r); require(p.deadline <= policies[pid].until, "DEADLINE_POLICY");
             require(memberUsed[epoch][pid] == 0, "MEMBER_USED");
             uint256 e = epsilon(pid); if (e < minimum) minimum = e;
-            require(epsilonSpent[pid] + p.epsilon <= allowance[pid] && deltaSpent[pid] + p.delta <= DELTA_CAP, "BUDGET");
+            require(budgetAvailable(pid, p.epsilon, p.delta), "BUDGET");
         }
         require(p.epsilon == minimum, "MIN_EPSILON");
         Reservation storage z = reservations[id]; z.status = Status.Reserved; z.epoch = epoch;
@@ -200,7 +219,7 @@ contract CABDPGroup {
     function effectiveStatus(bytes32 id) public view returns (Status) {
         Reservation storage z = reservations[id];
         if ((z.status == Status.Reserved || z.status == Status.Committed) &&
-            (block.timestamp >= z.deadline || z.epoch != epoch)) return Status.Expired;
+            (!beforeDeadline(block.timestamp, z.deadline) || z.epoch != epoch)) return Status.Expired;
         return z.status;
     }
     function _live(Reservation storage z) internal view {
@@ -211,9 +230,14 @@ contract CABDPGroup {
         }
         require(minimum == z.epsilon, "EPS_CHANGED");
     }
-    function finalize(bytes32 id, bytes32 ciphertextHash, string calldata cid) external onlyController {
+    function commitmentFor(bytes32 id, bytes32 ciphertextHash, string calldata cid) public view returns (bytes32) {
+        return keccak256(abi.encode(reservations[id].context, ciphertextHash, keccak256(bytes(cid))));
+    }
+    function finalize(bytes32 id, bytes32 ciphertextHash, string calldata cid, bytes32 claimedCommitment) external onlyController {
         Reservation storage z = reservations[id]; require(effectiveStatus(id) == Status.Reserved, "NOT_RESERVED");
         require(ciphertextHash != 0 && bytes(cid).length > 0 && bytes(cid).length <= 128, "CIPHERTEXT");
+        require(claimedCommitment == commitmentFor(id, ciphertextHash, cid), "PUBLICATION_BINDING");
+        z.publicationCommitment = claimedCommitment;
         _live(z); z.ciphertextHash = ciphertextHash; z.cid = cid; z.status = Status.Committed; committedCount++;
         emit Transition(id, Status.Reserved, Status.Committed, msg.sender, bytes32(0));
     }
@@ -227,11 +251,14 @@ contract CABDPGroup {
     /// Service attestation of completed transport, NOT proof of recipient viewing.
     function acknowledgeDelivery(bytes32 id) external onlyController {
         Reservation storage z = reservations[id]; require(effectiveStatus(id) == Status.Committed, "NOT_COMMITTED");
-        _live(z); _free(z);
+        require(!z.deliveryAttested, "DELIVERY_ALREADY_ATTESTED");
+        _live(z); z.deliveryAttested = true; deliveryAttestedCount++; _free(z);
+        emit DeliveryAttested(id, z.requester);
     }
     function abort(bytes32 id, bytes32 reason) external {
         Reservation storage z = reservations[id]; require(msg.sender == controller || msg.sender == z.requester, "ABORT_ACTOR");
         require(z.status == Status.Reserved || z.status == Status.Committed, "TERMINAL");
+        require(!z.deliveryAttested, "ALREADY_DELIVERED");
         Status prev = z.status; bool expired = effectiveStatus(id) == Status.Expired;
         z.status = expired ? Status.Expired : Status.Aborted; _free(z);
         if (expired) expiredCount++; else abortedCount++;
@@ -239,5 +266,12 @@ contract CABDPGroup {
     }
     function record(bytes32 id) external view returns (Status,uint256,uint256,bytes32,bytes32,string memory) {
         Reservation storage z = reservations[id]; return(effectiveStatus(id),z.epsilon,z.delta,z.context,z.ciphertextHash,z.cid);
+    }
+    function publication(bytes32 id) external view returns (bytes32, bool) {
+        return (reservations[id].publicationCommitment, reservations[id].deliveryAttested);
+    }
+    function details(bytes32 id) external view returns (uint256,address,bytes32,uint8,uint256,uint256,uint256[] memory,uint256[] memory) {
+        Reservation storage z = reservations[id];
+        return (z.epoch,z.requester,z.query,z.mechanism,z.sensitivity,z.deadline,z.members,z.requests);
     }
 }
