@@ -1,0 +1,580 @@
+{
+  "baseline_commit": "d85b680",
+  "test_fix_commit": "dc0ac35",
+  "solidity_changed": false,
+  "counts": {
+    "PASS": 31,
+    "FAIL": 0,
+    "PARTIAL": 15,
+    "NOT RUN": 0
+  },
+  "execution_note": "44 cases passed in fresh full run, G32 stopped on SciPy import, G33 not run there; repaired G32 and G33 executed successfully in explicit completion run. Not an uninterrupted exit0 full-suite run.",
+  "actual_chain_transactions": 1011,
+  "expected_reverts": 60,
+  "contract": "0xcB794A3530f277BEAd237eF940db2C9cefBa3aE2",
+  "smoke_gate": "CLOSED: partial acceptance coverage remains",
+  "cases": [
+    {
+      "id": "G01",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G01",
+      "assertions": [
+        "25 exact member charges",
+        "25 charge events",
+        "one prepared sample",
+        "committed reservation"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G02",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G02",
+      "assertions": [
+        "unregistered requester cannot authorize"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G03",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G03",
+      "assertions": [
+        "clinician cannot reserve Research",
+        "role-purpose rechecked"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G04",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G04",
+      "assertions": [
+        "missing patient",
+        "missing policy"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G05",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G05",
+      "assertions": [
+        "unregistered query",
+        "immutable query cannot be replaced",
+        "purpose mismatch"
+      ],
+      "remaining": "Purpose/unknown-query/immutability rejection tested; attribute/dataset mismatch integration matrix incomplete."
+    },
+    {
+      "id": "G06",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G06",
+      "assertions": [
+        "None below minimum scope",
+        "Full exceeds Partial consent"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G07",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G07",
+      "assertions": [
+        "revoked before authorization",
+        "withdrawn before authorization"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G08",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G08",
+      "assertions": [
+        "revocation between reserve and commit",
+        "no disclosure after revocation",
+        "abort retains charges"
+      ],
+      "remaining": "Revocation before finalization tested; postcommit consent revocation before key delivery not directly exercised."
+    },
+    {
+      "id": "G09",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G09",
+      "assertions": [
+        "equality and after expired; before valid",
+        "expired consent rejects authorization",
+        "effective expiry blocks finalize before cleanup",
+        "effective Expired"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G10",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G10",
+      "assertions": [
+        "off-on cycle invalidates original request version",
+        "version strictly advances"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G11",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G11",
+      "assertions": [
+        "live requester deregistration"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G12",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G12",
+      "assertions": [
+        "getter and source contain only explicit allowlisted accounting metadata",
+        "deployed request metadata matches fixture",
+        "no original raw-record access functions or events",
+        "regression: ABI raw CID rejected",
+        "regression: source raw CID rejected"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G13",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G13",
+      "assertions": [
+        "duplicates",
+        "unsorted",
+        "length mismatch"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G14",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G14",
+      "assertions": [
+        "undersized 0",
+        "undersized 24"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G15",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G15",
+      "assertions": [
+        "forged member-request alignment",
+        "mutation changes canonical ticket"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G16",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G16",
+      "assertions": [
+        "exact min epsilon 447439"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G17",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G17",
+      "assertions": [
+        "exact min epsilon 447437"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G18",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G18",
+      "assertions": [
+        "180day exact score boundary",
+        "tier crossing rejects old calibration"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G19",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G19",
+      "assertions": [
+        "actual47-member bounded sensitivity",
+        "engine uses exact recorded conservative sensitivity"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G20",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G20",
+      "assertions": [
+        "unauthorized epoch",
+        "unauthorized query",
+        "unauthorized ticket",
+        "unauthorized reserve",
+        "unauthorized policy"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G21",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G21",
+      "assertions": [
+        "last member insolvent",
+        "all earlier member charges zero"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G22",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G22",
+      "assertions": [
+        "three reservations exactly reach immutable delta cap",
+        "independent accountant refuses fourth delta even zero epsilon",
+        "fourth epoch impossible"
+      ],
+      "remaining": "Three Gaussian reservations/cap helper tested; direct fourth reservation failure at delta guard not exercised independently of epoch/member barriers."
+    },
+    {
+      "id": "G23",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G23",
+      "assertions": [
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G24",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G24",
+      "assertions": [
+        "no allowance topup",
+        "increase allowance forbidden",
+        "three epsilon deductions persist",
+        "three delta deductions persist"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G25",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G25",
+      "assertions": [
+        "duplicate reserve",
+        "new requests cannot reuse epoch",
+        "duplicate finalize"
+      ],
+      "remaining": "Duplicate commit/reserve and new request ID tested; new requester/query/mechanism bypass variants not all executed."
+    },
+    {
+      "id": "G26",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G26",
+      "assertions": [
+        "concurrent broadcasts included in same block",
+        "loser nonshared members uncharged",
+        "failed/aborted spend retained"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G27",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G27",
+      "assertions": [
+        "legacy selector actually reverts"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G28",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G28",
+      "assertions": [
+        "cached delivery same key",
+        "no redraw/no new deduction"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G29",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G29",
+      "assertions": [
+        "receipt reconciliation confirms stored commit",
+        "unknown transaction holds",
+        "failed ciphertext finalization recorded",
+        "failed finalize preserves reservation"
+      ],
+      "remaining": "Unknown receipt and failed-finalize reconciliation tested; signed replacement/drop/timeout recovery matrix incomplete."
+    },
+    {
+      "id": "G30",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G30",
+      "assertions": [
+        "independent canonical context ABI matches",
+        "ciphertext hash and CID bound to context"
+      ],
+      "remaining": "Canonical context/publication hash/read-back checked; negative CID/hash substitution matrix incomplete."
+    },
+    {
+      "id": "G31",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G31",
+      "assertions": [
+        "key/plaintext not in transaction input",
+        "real IPFS holds ciphertext not plaintext",
+        "aborted reservation disclosure denied",
+        "aborted key unavailable"
+      ],
+      "remaining": "Ciphertext and no key in calldata checked; before-commit and failed-first-finalize disclosure probes incomplete."
+    },
+    {
+      "id": "G32",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "completion/results.json#G32",
+      "assertions": [
+        "E1 complete disjoint coverage",
+        "E1 Glucose permutation invariant",
+        "E2 complete disjoint coverage",
+        "E2 Glucose permutation invariant",
+        "E3 complete disjoint coverage",
+        "E3 Glucose permutation invariant",
+        "counts 36/40/39",
+        "small strata excluded explicitly"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G33",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "completion/results.json#G33",
+      "assertions": [
+        "10 original hashes unchanged",
+        "runtime below24576 and matches artifact",
+        "actual gas in all receipts"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G34",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G34",
+      "assertions": [
+        "old epoch requests rejected after advancement",
+        "unspent patients old requests cannot migrate",
+        "old committed disclosure unavailable",
+        "epoch exactly E3"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G35",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G35",
+      "assertions": [
+        "no controller ticket no budget consumption",
+        "no charges"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G36",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G36",
+      "assertions": [
+        "global/per-requester active cap",
+        "pause blocks reserve"
+      ],
+      "remaining": "Combined pending caps and pause tested; global versus requester caps not independently isolated."
+    },
+    {
+      "id": "G37",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G37",
+      "assertions": [
+        "deadline beyond consent",
+        "deadline in past",
+        "controls event available"
+      ],
+      "remaining": "Deadline bounds checked; abandonment actor/reason audit and capacity lifecycle coverage incomplete."
+    },
+    {
+      "id": "G38",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G38",
+      "assertions": [
+        "injected generator crash",
+        "uncertain sample aborts rather than redraw",
+        "generator called only once",
+        "unknown reservation tx prevents preparation"
+      ],
+      "remaining": "Computation-start crash/no-redraw tested; full before/after receipt and persistence crash matrix incomplete."
+    },
+    {
+      "id": "G39",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G39",
+      "assertions": [
+        "corrupt journal abort",
+        "concurrent owner blocked",
+        "exact recovery retains same ciphertext"
+      ],
+      "remaining": "Corrupt journal/owner lock/exact ciphertext recovery tested; lost keys/partial multi-file persistence matrix incomplete."
+    },
+    {
+      "id": "G40",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G40",
+      "assertions": [
+        "policy/access version changed at finalize",
+        "recipient permissions evaluated live at delivery"
+      ],
+      "remaining": "Policy version/access mutation and live role checks tested; complete mixed-scope member matrix incomplete."
+    },
+    {
+      "id": "G41",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G41",
+      "assertions": [
+        "AAD field tamper 0",
+        "AAD field tamper 1",
+        "AAD field tamper 2",
+        "AAD field tamper 3",
+        "AAD field tamper 4",
+        "AAD field tamper 5",
+        "AAD field tamper 6",
+        "AAD field tamper 7",
+        "AAD field tamper 8",
+        "AAD field tamper 9",
+        "AAD field tamper 10",
+        "AAD field tamper 11",
+        "ciphertext/tag tamper",
+        "key/nonce reuse is rejected"
+      ],
+      "remaining": "AAD/ciphertext/key-nonce defenses tested; every nested query field not mutated separately."
+    },
+    {
+      "id": "G42",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G42",
+      "assertions": [
+        "wrong recipient denied over TLS",
+        "live deregistration denies key after commit",
+        "authenticated authorized TLS delivery",
+        "signed challenge replay rejected"
+      ],
+      "remaining": "TLS signature/wrong recipient/replay/live role tests executed; explicit precommit-key-denial matrix incomplete."
+    },
+    {
+      "id": "G43",
+      "assertion_result": "PASS",
+      "acceptance_status": "PARTIAL",
+      "evidence": "acceptance_results.json#cases/G43",
+      "assertions": [
+        "delta cap independent of mechanism/query identities",
+        "pure delta remains permitted by accountant if epsilon available",
+        "aborts did not reset lifetime spend",
+        "epsilon exhaustion exact boundary"
+      ],
+      "remaining": "Cross-epoch Gaussian/epsilon exhaustion tested; mixed-mechanism spending paths not all executed."
+    },
+    {
+      "id": "G44",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G44",
+      "assertions": [
+        "cannot abort already-attested delivery",
+        "aborted finalization terminal",
+        "expired cannot reactivate",
+        "expired cannot disclose"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G45",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G45",
+      "assertions": [
+        "one delivery attestation event",
+        "cannot double attest",
+        "counter increments once",
+        "transport log never asserts viewing",
+        "transition counters match receipts"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    },
+    {
+      "id": "G46",
+      "assertion_result": "PASS",
+      "acceptance_status": "PASS",
+      "evidence": "acceptance_results.json#cases/G46",
+      "assertions": [
+        "Research role forbidden Treatment",
+        "fully compatible clinician Treatment cohort reserved",
+        "Commercial role forbidden Treatment",
+        "role change blocks reserved Treatment finalize",
+        "one incompatible member invalidates entire Treatment cohort"
+      ],
+      "remaining": "None identified within this case\u2019s declared test scope."
+    }
+  ]
+}

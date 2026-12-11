@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 144, in <module>
+    cid,digest=pipe.prepare(ridA,sample);check('one prepared sample',draws[0]==1);rcFinal=finish(ridA,digest,cid);finalTx=receipts[-1]['hash'];check('committed reservation',c.functions.record(ridA).call()[0]==2);done()
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 78, in finish
+    return tx(c.functions.finalize(rid,digest,cid,claim),actor)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 46, in tx
+    def tx(fn,actor=a):return wait(submit(fn,actor))
+                              ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 44, in wait
+    persist();assert rc.status==expect,(current,row,expect)
+                     ^^^^^^^^^^^^^^^^^
+AssertionError: ('G01', {'hash': 'b8f9bcbf51504a86aaed6473fdfc3121b924d7bf49a22e44ed91a9d818acb4ba', 'block': 18427, 'status': 0, 'gas': 1000000, 'case': 'G01'}, 1)

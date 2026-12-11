@@ -1,0 +1,31 @@
+{
+  "G32": {
+    "status": "PASS",
+    "assertions": [
+      "E1 complete disjoint coverage",
+      "E1 Glucose permutation invariant",
+      "E2 complete disjoint coverage",
+      "E2 Glucose permutation invariant",
+      "E3 complete disjoint coverage",
+      "E3 Glucose permutation invariant",
+      "counts 36/40/39",
+      "small strata excluded explicitly"
+    ],
+    "counts": [
+      36,
+      40,
+      39
+    ],
+    "kind": "offline deterministic checks; no DP experiment rerun"
+  },
+  "G33": {
+    "status": "PASS",
+    "assertions": [
+      "10 original hashes unchanged",
+      "runtime below24576 and matches artifact",
+      "actual gas in all receipts"
+    ],
+    "runtime_bytes": 13330,
+    "kind": "preservation and read-only deployed-code check"
+  }
+}

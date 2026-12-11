@@ -1,0 +1,97 @@
+START G02
+PASS G02 1
+START G03
+PASS G03 2
+START G04
+PASS G04 2
+START G05
+PASS G05 3
+START G06
+PASS G06 2
+START G07
+PASS G07 2
+START G10
+PASS G10 2
+START G11
+PASS G11 1
+START G12
+PASS G12 5
+START G13
+PASS G13 3
+START G14
+PASS G14 2
+START G15
+PASS G15 2
+START G16
+PASS G16 1
+START G17
+PASS G17 1
+START G20
+PASS G20 5
+START G23
+PASS G23 4
+START G35
+PASS G35 2
+START G01
+PASS G01 4
+START G36
+PASS G36 2
+START G37
+PASS G37 3
+START G21
+PASS G21 2
+START G19
+PASS G19 2
+START G26
+PASS G26 3
+START G08
+PASS G08 3
+START G18
+PASS G18 2
+START G09
+PASS G09 4
+START G25
+PASS G25 3
+START G27
+PASS G27 1
+START G30
+PASS G30 2
+START G41
+PASS G41 14
+START G29
+PASS G29 4
+START G38
+PASS G38 4
+START G39
+PASS G39 3
+START G42
+PASS G42 4
+START G28
+PASS G28 2
+START G31
+PASS G31 4
+START G45
+PASS G45 5
+START G44
+PASS G44 4
+START G40
+PASS G40 2
+START G24
+PASS G24 4
+START G22
+PASS G22 3
+START G34
+PASS G34 4
+START G43
+PASS G43 4
+START G46
+PASS G46 5
+START G32
+Traceback (most recent call last):
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 215, in <module>
+    start('G32');sys.path.insert(0,str(PROJECT/'revision/cabdp_validation'));sys.argv=[sys.argv[0],'--package',str(PROJECT)];import common
+                                                                                                                             ^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\cabdp_validation\common.py", line 10, in <module>
+    from scipy.stats import norm
+ModuleNotFoundError: No module named 'scipy'
+

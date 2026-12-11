@@ -1,0 +1,3577 @@
+[
+    {
+        "Id": "5e8f7521a0d1db805cd4129b7147aae1c350e391dc1d43bc94fc614dbeec967e",
+        "Created": "2026-12-09T15:55:02.001992248Z",
+        "Path": "besu",
+        "Args": [
+            "--config-file=/config/config.toml"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 69337,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:55:06.598793226Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:42:00.337684118Z",
+                        "End": "2026-12-11T02:42:00.443696877Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:05.445080948Z",
+                        "End": "2026-12-11T02:42:05.502739428Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:10.504532222Z",
+                        "End": "2026-12-11T02:42:10.5407094Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:15.542331292Z",
+                        "End": "2026-12-11T02:42:15.569443486Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:20.452769997Z",
+                        "End": "2026-12-11T02:42:20.527673534Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+        "ResolvConfPath": "/var/lib/docker/containers/5e8f7521a0d1db805cd4129b7147aae1c350e391dc1d43bc94fc614dbeec967e/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/5e8f7521a0d1db805cd4129b7147aae1c350e391dc1d43bc94fc614dbeec967e/hostname",
+        "HostsPath": "/var/lib/docker/containers/5e8f7521a0d1db805cd4129b7147aae1c350e391dc1d43bc94fc614dbeec967e/hosts",
+        "LogPath": "/var/lib/docker/containers/5e8f7521a0d1db805cd4129b7147aae1c350e391dc1d43bc94fc614dbeec967e/5e8f7521a0d1db805cd4129b7147aae1c350e391dc1d43bc94fc614dbeec967e-json.log",
+        "Name": "/rpcnode",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/nadeem/iob-besu-workshop-master/config/nodes/rpcnode:/opt/besu/keys:rw",
+                "/home/nadeem/iob-besu-workshop-master/logs/besu:/tmp/besu:rw",
+                "/home/nadeem/iob-besu-workshop-master/config/besu:/config:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "iob-besu-network",
+            "PortBindings": {
+                "8545/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "8545"
+                    }
+                ],
+                "8546/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "8546"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "on-failure",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "5e8f7521a0d1db805cd4129b7147aae1c350e391dc1d43bc94fc614dbeec967e",
+                "LowerDir": "/var/lib/docker/overlay2/889f6a40c962d325989155891f4547ff47318b0ced753e02c476a513301a413c-init/diff:/var/lib/docker/overlay2/c7d76620e388727b5af71a85a71e36e2d26f7c63ae8409aef0524da7afc54114/diff:/var/lib/docker/overlay2/51d450219b06b5d14dba6a5a26faea70c80b900232e13b4260a0fee15237368f/diff:/var/lib/docker/overlay2/2c45070fc4e6897906bb90dc3aaee3ca22d02cfed2ad659f7bf3bec00ab691c7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/889f6a40c962d325989155891f4547ff47318b0ced753e02c476a513301a413c/merged",
+                "UpperDir": "/var/lib/docker/overlay2/889f6a40c962d325989155891f4547ff47318b0ced753e02c476a513301a413c/diff",
+                "WorkDir": "/var/lib/docker/overlay2/889f6a40c962d325989155891f4547ff47318b0ced753e02c476a513301a413c/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/nodes/rpcnode",
+                "Destination": "/opt/besu/keys",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/logs/besu",
+                "Destination": "/tmp/besu",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/besu",
+                "Destination": "/config",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "5e8f7521a0d1",
+            "Domainname": "",
+            "User": "besu",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=rpcnode,service.version=23.4.1",
+                "SERVICE_NAME=rpcnode",
+                "LOG4J_CONFIGURATION_FILE=/config/log-config.xml",
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c \"[ -f /tmp/pid ]\""
+                ],
+                "Interval": 5000000000,
+                "Timeout": 1000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 10
+            },
+            "Image": "hyperledger/besu:23.4.1",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "52103c70f8594a36bc94ba5fea397c6b2137cd559195842530e270988770eaa8",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "validator1:service_started:false",
+                "com.docker.compose.image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "iob-besu-workshop-master",
+                "com.docker.compose.project.config_files": "/home/nadeem/iob-besu-workshop-master/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/nadeem/iob-besu-workshop-master",
+                "com.docker.compose.service": "rpcnode",
+                "com.docker.compose.version": "2.35.1",
+                "desktop.docker.io/wsl-distro": "Ubuntu",
+                "org.label-schema.build-date": "2023-05-26T03:53Z",
+                "org.label-schema.description": "Enterprise Ethereum client",
+                "org.label-schema.name": "Besu",
+                "org.label-schema.schema-version": "1.0",
+                "org.label-schema.url": "https://besu.hyperledger.org/",
+                "org.label-schema.vcs-ref": "4563ebbc",
+                "org.label-schema.vcs-url": "https://github.com/hyperledger/besu.git",
+                "org.label-schema.vendor": "Hyperledger",
+                "org.label-schema.version": "23.4.1",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.version": "22.04"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "6d85ce8d906394810412ee6aca42bcb97c6b9dae258c2097989259edb79447f9",
+            "SandboxKey": "/var/run/docker/netns/6d85ce8d9063",
+            "Ports": {
+                "30303/tcp": null,
+                "8545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "8545"
+                    }
+                ],
+                "8546/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "8546"
+                    }
+                ],
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "iob-besu-network": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.16.240.15"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "rpcnode",
+                        "rpcnode"
+                    ],
+                    "MacAddress": "ae:aa:f5:10:72:bf",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "81c14f1bcacd5a67cfd74328999a6cc308cc83ef8f6a191c8ca39a4eaa9666f2",
+                    "EndpointID": "6c612ee4543bc626bbd7baf0c840016eadfd823e7ab9833e0f9b62858cf2f349",
+                    "Gateway": "172.16.240.1",
+                    "IPAddress": "172.16.240.15",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "rpcnode",
+                        "5e8f7521a0d1"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "528c3f74fe5ddcc0fb59e78f834c8deb6bba57dd2566177257ce6a93dd491a06",
+        "Created": "2026-12-09T15:55:01.258274056Z",
+        "Path": "besu",
+        "Args": [
+            "--config-file=/config/config.toml"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 68864,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:55:03.957848424Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:41:59.738204512Z",
+                        "End": "2026-12-11T02:41:59.783710776Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:04.784824749Z",
+                        "End": "2026-12-11T02:42:04.828520168Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:09.830171066Z",
+                        "End": "2026-12-11T02:42:09.888300913Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:14.890395215Z",
+                        "End": "2026-12-11T02:42:14.926594155Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:19.810641848Z",
+                        "End": "2026-12-11T02:42:19.846025862Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+        "ResolvConfPath": "/var/lib/docker/containers/528c3f74fe5ddcc0fb59e78f834c8deb6bba57dd2566177257ce6a93dd491a06/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/528c3f74fe5ddcc0fb59e78f834c8deb6bba57dd2566177257ce6a93dd491a06/hostname",
+        "HostsPath": "/var/lib/docker/containers/528c3f74fe5ddcc0fb59e78f834c8deb6bba57dd2566177257ce6a93dd491a06/hosts",
+        "LogPath": "/var/lib/docker/containers/528c3f74fe5ddcc0fb59e78f834c8deb6bba57dd2566177257ce6a93dd491a06/528c3f74fe5ddcc0fb59e78f834c8deb6bba57dd2566177257ce6a93dd491a06-json.log",
+        "Name": "/validator1",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/nadeem/iob-besu-workshop-master/config/besu:/config:rw",
+                "/home/nadeem/iob-besu-workshop-master/config/nodes/validator1:/opt/besu/keys:rw",
+                "/home/nadeem/iob-besu-workshop-master/logs/besu:/tmp/besu:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "iob-besu-network",
+            "PortBindings": {
+                "30303/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "0"
+                    }
+                ],
+                "8545/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "21001"
+                    }
+                ],
+                "9545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "0"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "on-failure",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "528c3f74fe5ddcc0fb59e78f834c8deb6bba57dd2566177257ce6a93dd491a06",
+                "LowerDir": "/var/lib/docker/overlay2/68a9b50261aa4b1d77b487bf2d8f41b8911d8bc9358b02866a4060bd9477afa6-init/diff:/var/lib/docker/overlay2/c7d76620e388727b5af71a85a71e36e2d26f7c63ae8409aef0524da7afc54114/diff:/var/lib/docker/overlay2/51d450219b06b5d14dba6a5a26faea70c80b900232e13b4260a0fee15237368f/diff:/var/lib/docker/overlay2/2c45070fc4e6897906bb90dc3aaee3ca22d02cfed2ad659f7bf3bec00ab691c7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/68a9b50261aa4b1d77b487bf2d8f41b8911d8bc9358b02866a4060bd9477afa6/merged",
+                "UpperDir": "/var/lib/docker/overlay2/68a9b50261aa4b1d77b487bf2d8f41b8911d8bc9358b02866a4060bd9477afa6/diff",
+                "WorkDir": "/var/lib/docker/overlay2/68a9b50261aa4b1d77b487bf2d8f41b8911d8bc9358b02866a4060bd9477afa6/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/besu",
+                "Destination": "/config",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/nodes/validator1",
+                "Destination": "/opt/besu/keys",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/logs/besu",
+                "Destination": "/tmp/besu",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "528c3f74fe5d",
+            "Domainname": "",
+            "User": "besu",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {},
+                "9545/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "SERVICE_NAME=validator1",
+                "LOG4J_CONFIGURATION_FILE=/config/log-config.xml",
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=validator1,service.version=23.4.1",
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c \"[ -f /tmp/pid ]\""
+                ],
+                "Interval": 5000000000,
+                "Timeout": 1000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 10
+            },
+            "Image": "hyperledger/besu:23.4.1",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "b85f04499b77565be8cc6c3e09d11fd5f5ce3417af77b17c3b086c0c6fb83930",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "iob-besu-workshop-master",
+                "com.docker.compose.project.config_files": "/home/nadeem/iob-besu-workshop-master/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/nadeem/iob-besu-workshop-master",
+                "com.docker.compose.service": "validator1",
+                "com.docker.compose.version": "2.35.1",
+                "consensus": "besu",
+                "desktop.docker.io/wsl-distro": "Ubuntu",
+                "org.label-schema.build-date": "2023-05-26T03:53Z",
+                "org.label-schema.description": "Enterprise Ethereum client",
+                "org.label-schema.name": "Besu",
+                "org.label-schema.schema-version": "1.0",
+                "org.label-schema.url": "https://besu.hyperledger.org/",
+                "org.label-schema.vcs-ref": "4563ebbc",
+                "org.label-schema.vcs-url": "https://github.com/hyperledger/besu.git",
+                "org.label-schema.vendor": "Hyperledger",
+                "org.label-schema.version": "23.4.1",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.version": "22.04"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "d26be26c3c2e10da07cbf996a22189abaddc774a4161590e6d70c62d6a542240",
+            "SandboxKey": "/var/run/docker/netns/d26be26c3c2e",
+            "Ports": {
+                "30303/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "50400"
+                    }
+                ],
+                "8545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "21001"
+                    }
+                ],
+                "8546/tcp": null,
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null,
+                "9545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "50397"
+                    }
+                ]
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "iob-besu-network": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.16.240.11"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "validator1",
+                        "validator1"
+                    ],
+                    "MacAddress": "f2:27:db:38:42:58",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "81c14f1bcacd5a67cfd74328999a6cc308cc83ef8f6a191c8ca39a4eaa9666f2",
+                    "EndpointID": "974db8aed85055d7f3d5b307f6c58f535e8eea345ee9e12cc2096125a67197f3",
+                    "Gateway": "172.16.240.1",
+                    "IPAddress": "172.16.240.11",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "validator1",
+                        "528c3f74fe5d"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "acbb0a1496c01bfba334c355d295889955b5faf76a3d826aac96533c594d6a5a",
+        "Created": "2026-12-09T15:55:02.06941595Z",
+        "Path": "besu",
+        "Args": [
+            "--config-file=/config/config.toml"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 69214,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:55:06.390743976Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:42:01.274630799Z",
+                        "End": "2026-12-11T02:42:01.316531787Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:06.317765642Z",
+                        "End": "2026-12-11T02:42:06.373678779Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:11.375215776Z",
+                        "End": "2026-12-11T02:42:11.425167519Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:16.426801456Z",
+                        "End": "2026-12-11T02:42:16.475091677Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:21.358603356Z",
+                        "End": "2026-12-11T02:42:21.415322827Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+        "ResolvConfPath": "/var/lib/docker/containers/acbb0a1496c01bfba334c355d295889955b5faf76a3d826aac96533c594d6a5a/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/acbb0a1496c01bfba334c355d295889955b5faf76a3d826aac96533c594d6a5a/hostname",
+        "HostsPath": "/var/lib/docker/containers/acbb0a1496c01bfba334c355d295889955b5faf76a3d826aac96533c594d6a5a/hosts",
+        "LogPath": "/var/lib/docker/containers/acbb0a1496c01bfba334c355d295889955b5faf76a3d826aac96533c594d6a5a/acbb0a1496c01bfba334c355d295889955b5faf76a3d826aac96533c594d6a5a-json.log",
+        "Name": "/validator2",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/nadeem/iob-besu-workshop-master/config/nodes/validator2:/opt/besu/keys:rw",
+                "/home/nadeem/iob-besu-workshop-master/logs/besu:/tmp/besu:rw",
+                "/home/nadeem/iob-besu-workshop-master/config/besu:/config:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "iob-besu-network",
+            "PortBindings": {
+                "30303/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "0"
+                    }
+                ],
+                "8545/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "21002"
+                    }
+                ],
+                "9545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "0"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "on-failure",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "acbb0a1496c01bfba334c355d295889955b5faf76a3d826aac96533c594d6a5a",
+                "LowerDir": "/var/lib/docker/overlay2/765ce419ab2c6b0831bf39b7c319ed4c6428ca04920c8fffc612fbeab1152d7d-init/diff:/var/lib/docker/overlay2/c7d76620e388727b5af71a85a71e36e2d26f7c63ae8409aef0524da7afc54114/diff:/var/lib/docker/overlay2/51d450219b06b5d14dba6a5a26faea70c80b900232e13b4260a0fee15237368f/diff:/var/lib/docker/overlay2/2c45070fc4e6897906bb90dc3aaee3ca22d02cfed2ad659f7bf3bec00ab691c7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/765ce419ab2c6b0831bf39b7c319ed4c6428ca04920c8fffc612fbeab1152d7d/merged",
+                "UpperDir": "/var/lib/docker/overlay2/765ce419ab2c6b0831bf39b7c319ed4c6428ca04920c8fffc612fbeab1152d7d/diff",
+                "WorkDir": "/var/lib/docker/overlay2/765ce419ab2c6b0831bf39b7c319ed4c6428ca04920c8fffc612fbeab1152d7d/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/nodes/validator2",
+                "Destination": "/opt/besu/keys",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/logs/besu",
+                "Destination": "/tmp/besu",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/besu",
+                "Destination": "/config",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "acbb0a1496c0",
+            "Domainname": "",
+            "User": "besu",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {},
+                "9545/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=validator2,service.version=23.4.1",
+                "LOG4J_CONFIGURATION_FILE=/config/log-config.xml",
+                "SERVICE_NAME=validator2",
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c \"[ -f /tmp/pid ]\""
+                ],
+                "Interval": 5000000000,
+                "Timeout": 1000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 10
+            },
+            "Image": "hyperledger/besu:23.4.1",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "1b8079420b16c08474ff473190f1147be3001a9531d831c07a040412e6849f48",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "validator1:service_started:false",
+                "com.docker.compose.image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "iob-besu-workshop-master",
+                "com.docker.compose.project.config_files": "/home/nadeem/iob-besu-workshop-master/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/nadeem/iob-besu-workshop-master",
+                "com.docker.compose.service": "validator2",
+                "com.docker.compose.version": "2.35.1",
+                "consensus": "besu",
+                "desktop.docker.io/wsl-distro": "Ubuntu",
+                "org.label-schema.build-date": "2023-05-26T03:53Z",
+                "org.label-schema.description": "Enterprise Ethereum client",
+                "org.label-schema.name": "Besu",
+                "org.label-schema.schema-version": "1.0",
+                "org.label-schema.url": "https://besu.hyperledger.org/",
+                "org.label-schema.vcs-ref": "4563ebbc",
+                "org.label-schema.vcs-url": "https://github.com/hyperledger/besu.git",
+                "org.label-schema.vendor": "Hyperledger",
+                "org.label-schema.version": "23.4.1",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.version": "22.04"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "e82a3bb37c318f902a9f64c3b20b6a4ac65cacfa813b95837e3f564d5c012e96",
+            "SandboxKey": "/var/run/docker/netns/e82a3bb37c31",
+            "Ports": {
+                "30303/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "50413"
+                    }
+                ],
+                "8545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "21002"
+                    }
+                ],
+                "8546/tcp": null,
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null,
+                "9545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "50412"
+                    }
+                ]
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "iob-besu-network": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.16.240.12"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "validator2",
+                        "validator2"
+                    ],
+                    "MacAddress": "02:9f:00:fd:b5:51",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "81c14f1bcacd5a67cfd74328999a6cc308cc83ef8f6a191c8ca39a4eaa9666f2",
+                    "EndpointID": "1797b138426928206598a4ef765df6607e04d5e72c0ec089bf08becc2ea9c28a",
+                    "Gateway": "172.16.240.1",
+                    "IPAddress": "172.16.240.12",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "validator2",
+                        "acbb0a1496c0"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "e766574e942366288ca17cd5f58d264ef6c344622d1478e314d8699bb65d7afd",
+        "Created": "2026-12-09T15:55:01.956897596Z",
+        "Path": "besu",
+        "Args": [
+            "--config-file=/config/config.toml"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 69340,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:55:06.633138443Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:42:00.609397061Z",
+                        "End": "2026-12-11T02:42:00.653572673Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:05.654776869Z",
+                        "End": "2026-12-11T02:42:05.724341494Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:10.725413517Z",
+                        "End": "2026-12-11T02:42:10.769518241Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:15.771479647Z",
+                        "End": "2026-12-11T02:42:15.803759227Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:20.687418286Z",
+                        "End": "2026-12-11T02:42:20.75121317Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+        "ResolvConfPath": "/var/lib/docker/containers/e766574e942366288ca17cd5f58d264ef6c344622d1478e314d8699bb65d7afd/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/e766574e942366288ca17cd5f58d264ef6c344622d1478e314d8699bb65d7afd/hostname",
+        "HostsPath": "/var/lib/docker/containers/e766574e942366288ca17cd5f58d264ef6c344622d1478e314d8699bb65d7afd/hosts",
+        "LogPath": "/var/lib/docker/containers/e766574e942366288ca17cd5f58d264ef6c344622d1478e314d8699bb65d7afd/e766574e942366288ca17cd5f58d264ef6c344622d1478e314d8699bb65d7afd-json.log",
+        "Name": "/validator3",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/nadeem/iob-besu-workshop-master/config/besu:/config:rw",
+                "/home/nadeem/iob-besu-workshop-master/config/nodes/validator3:/opt/besu/keys:rw",
+                "/home/nadeem/iob-besu-workshop-master/logs/besu:/tmp/besu:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "iob-besu-network",
+            "PortBindings": {
+                "30303/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "0"
+                    }
+                ],
+                "8545/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "21003"
+                    }
+                ],
+                "9545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "0"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "on-failure",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "e766574e942366288ca17cd5f58d264ef6c344622d1478e314d8699bb65d7afd",
+                "LowerDir": "/var/lib/docker/overlay2/e26ae9cd1c72c396b82839f3222859bb09768abfac4a94170f9c56f2d48874f8-init/diff:/var/lib/docker/overlay2/c7d76620e388727b5af71a85a71e36e2d26f7c63ae8409aef0524da7afc54114/diff:/var/lib/docker/overlay2/51d450219b06b5d14dba6a5a26faea70c80b900232e13b4260a0fee15237368f/diff:/var/lib/docker/overlay2/2c45070fc4e6897906bb90dc3aaee3ca22d02cfed2ad659f7bf3bec00ab691c7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/e26ae9cd1c72c396b82839f3222859bb09768abfac4a94170f9c56f2d48874f8/merged",
+                "UpperDir": "/var/lib/docker/overlay2/e26ae9cd1c72c396b82839f3222859bb09768abfac4a94170f9c56f2d48874f8/diff",
+                "WorkDir": "/var/lib/docker/overlay2/e26ae9cd1c72c396b82839f3222859bb09768abfac4a94170f9c56f2d48874f8/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/besu",
+                "Destination": "/config",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/nodes/validator3",
+                "Destination": "/opt/besu/keys",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/logs/besu",
+                "Destination": "/tmp/besu",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "e766574e9423",
+            "Domainname": "",
+            "User": "besu",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {},
+                "9545/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=validator3,service.version=23.4.1",
+                "LOG4J_CONFIGURATION_FILE=/config/log-config.xml",
+                "SERVICE_NAME=validator3",
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c \"[ -f /tmp/pid ]\""
+                ],
+                "Interval": 5000000000,
+                "Timeout": 1000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 10
+            },
+            "Image": "hyperledger/besu:23.4.1",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "d70070885f01567267026784bf7d142499d26cc7dcc90af1b83a9e08f78ff478",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "validator1:service_started:false",
+                "com.docker.compose.image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "iob-besu-workshop-master",
+                "com.docker.compose.project.config_files": "/home/nadeem/iob-besu-workshop-master/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/nadeem/iob-besu-workshop-master",
+                "com.docker.compose.service": "validator3",
+                "com.docker.compose.version": "2.35.1",
+                "consensus": "besu",
+                "desktop.docker.io/wsl-distro": "Ubuntu",
+                "org.label-schema.build-date": "2023-05-26T03:53Z",
+                "org.label-schema.description": "Enterprise Ethereum client",
+                "org.label-schema.name": "Besu",
+                "org.label-schema.schema-version": "1.0",
+                "org.label-schema.url": "https://besu.hyperledger.org/",
+                "org.label-schema.vcs-ref": "4563ebbc",
+                "org.label-schema.vcs-url": "https://github.com/hyperledger/besu.git",
+                "org.label-schema.vendor": "Hyperledger",
+                "org.label-schema.version": "23.4.1",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.version": "22.04"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "2893f1400f9c5b8f3957256b729f16b966f32cf8ea1fc84bdb15f2c2a85ecd2b",
+            "SandboxKey": "/var/run/docker/netns/2893f1400f9c",
+            "Ports": {
+                "30303/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "50418"
+                    }
+                ],
+                "8545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "21003"
+                    }
+                ],
+                "8546/tcp": null,
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null,
+                "9545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "50419"
+                    }
+                ]
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "iob-besu-network": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.16.240.13"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "validator3",
+                        "validator3"
+                    ],
+                    "MacAddress": "ae:cc:f7:32:92:1b",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "81c14f1bcacd5a67cfd74328999a6cc308cc83ef8f6a191c8ca39a4eaa9666f2",
+                    "EndpointID": "2e8bd5799c1d18f4a6c95ce75a62fc51729b5560a7112e1408811f3412564029",
+                    "Gateway": "172.16.240.1",
+                    "IPAddress": "172.16.240.13",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "validator3",
+                        "e766574e9423"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "b632eb9bbbf68dbe4f5d5133db1cbeee87070d60c182b1b2a1c3b1424f80dcaa",
+        "Created": "2026-12-09T15:55:01.983005341Z",
+        "Path": "besu",
+        "Args": [
+            "--config-file=/config/config.toml"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 69325,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:55:06.591720936Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:42:04.374796524Z",
+                        "End": "2026-12-11T02:42:04.412595921Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:09.4140386Z",
+                        "End": "2026-12-11T02:42:09.452273222Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:14.459043253Z",
+                        "End": "2026-12-11T02:42:14.496788867Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:19.379823066Z",
+                        "End": "2026-12-11T02:42:19.425314602Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:24.427056346Z",
+                        "End": "2026-12-11T02:42:24.506832941Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+        "ResolvConfPath": "/var/lib/docker/containers/b632eb9bbbf68dbe4f5d5133db1cbeee87070d60c182b1b2a1c3b1424f80dcaa/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/b632eb9bbbf68dbe4f5d5133db1cbeee87070d60c182b1b2a1c3b1424f80dcaa/hostname",
+        "HostsPath": "/var/lib/docker/containers/b632eb9bbbf68dbe4f5d5133db1cbeee87070d60c182b1b2a1c3b1424f80dcaa/hosts",
+        "LogPath": "/var/lib/docker/containers/b632eb9bbbf68dbe4f5d5133db1cbeee87070d60c182b1b2a1c3b1424f80dcaa/b632eb9bbbf68dbe4f5d5133db1cbeee87070d60c182b1b2a1c3b1424f80dcaa-json.log",
+        "Name": "/validator4",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/nadeem/iob-besu-workshop-master/config/nodes/validator4:/opt/besu/keys:rw",
+                "/home/nadeem/iob-besu-workshop-master/logs/besu:/tmp/besu:rw",
+                "/home/nadeem/iob-besu-workshop-master/config/besu:/config:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "iob-besu-network",
+            "PortBindings": {
+                "30303/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "0"
+                    }
+                ],
+                "8545/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "21004"
+                    }
+                ],
+                "9545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "0"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "on-failure",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "b632eb9bbbf68dbe4f5d5133db1cbeee87070d60c182b1b2a1c3b1424f80dcaa",
+                "LowerDir": "/var/lib/docker/overlay2/7c69fa09e9b77e39d7028fc980081d48ba69af0df2f577b3d773d758cd385b78-init/diff:/var/lib/docker/overlay2/c7d76620e388727b5af71a85a71e36e2d26f7c63ae8409aef0524da7afc54114/diff:/var/lib/docker/overlay2/51d450219b06b5d14dba6a5a26faea70c80b900232e13b4260a0fee15237368f/diff:/var/lib/docker/overlay2/2c45070fc4e6897906bb90dc3aaee3ca22d02cfed2ad659f7bf3bec00ab691c7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/7c69fa09e9b77e39d7028fc980081d48ba69af0df2f577b3d773d758cd385b78/merged",
+                "UpperDir": "/var/lib/docker/overlay2/7c69fa09e9b77e39d7028fc980081d48ba69af0df2f577b3d773d758cd385b78/diff",
+                "WorkDir": "/var/lib/docker/overlay2/7c69fa09e9b77e39d7028fc980081d48ba69af0df2f577b3d773d758cd385b78/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/besu",
+                "Destination": "/config",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/config/nodes/validator4",
+                "Destination": "/opt/besu/keys",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/nadeem/iob-besu-workshop-master/logs/besu",
+                "Destination": "/tmp/besu",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "b632eb9bbbf6",
+            "Domainname": "",
+            "User": "besu",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {},
+                "9545/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "SERVICE_NAME=validator4",
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=validator4,service.version=23.4.1",
+                "LOG4J_CONFIGURATION_FILE=/config/log-config.xml",
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c \"[ -f /tmp/pid ]\""
+                ],
+                "Interval": 5000000000,
+                "Timeout": 1000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 10
+            },
+            "Image": "hyperledger/besu:23.4.1",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "d95ef34802afaf267cb5036fb4dd9159536960745a1296b9569b98bd8e1ef9a3",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "validator1:service_started:false",
+                "com.docker.compose.image": "sha256:7552fe97424d705728915fe177b78c9536ec5831c43649841d575df0a294d70f",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "iob-besu-workshop-master",
+                "com.docker.compose.project.config_files": "/home/nadeem/iob-besu-workshop-master/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/nadeem/iob-besu-workshop-master",
+                "com.docker.compose.service": "validator4",
+                "com.docker.compose.version": "2.35.1",
+                "consensus": "besu",
+                "desktop.docker.io/wsl-distro": "Ubuntu",
+                "org.label-schema.build-date": "2023-05-26T03:53Z",
+                "org.label-schema.description": "Enterprise Ethereum client",
+                "org.label-schema.name": "Besu",
+                "org.label-schema.schema-version": "1.0",
+                "org.label-schema.url": "https://besu.hyperledger.org/",
+                "org.label-schema.vcs-ref": "4563ebbc",
+                "org.label-schema.vcs-url": "https://github.com/hyperledger/besu.git",
+                "org.label-schema.vendor": "Hyperledger",
+                "org.label-schema.version": "23.4.1",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.version": "22.04"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "4605b28a95ad7d430d6e78240969494ea0ebae27a6be03cd629d9aa8796b4522",
+            "SandboxKey": "/var/run/docker/netns/4605b28a95ad",
+            "Ports": {
+                "30303/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "50415"
+                    }
+                ],
+                "8545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "21004"
+                    }
+                ],
+                "8546/tcp": null,
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null,
+                "9545/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "50414"
+                    }
+                ]
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "iob-besu-network": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.16.240.14"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "validator4",
+                        "validator4"
+                    ],
+                    "MacAddress": "2a:2c:41:4d:79:bc",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "81c14f1bcacd5a67cfd74328999a6cc308cc83ef8f6a191c8ca39a4eaa9666f2",
+                    "EndpointID": "20930123364bd73554123c36943355c917606f5d2cd228556eaa711926dcde87",
+                    "Gateway": "172.16.240.1",
+                    "IPAddress": "172.16.240.14",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "validator4",
+                        "b632eb9bbbf6"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "6e71089dd58104e372019833ab32cbd7b61b3e61c16c6cf4c413406069219223",
+        "Created": "2026-12-09T15:20:11.317850317Z",
+        "Path": "besu-entry.sh",
+        "Args": [
+            "--config-file=/config/config.toml",
+            "--genesis-file=/config/genesis-qbft.json"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 37898,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:23:44.756798609Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:42:14.899874537Z",
+                        "End": "2026-12-11T02:42:14.934413364Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:16.818219807Z",
+                        "End": "2026-12-11T02:42:16.856611107Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:18.857726063Z",
+                        "End": "2026-12-11T02:42:18.892432658Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:20.893589383Z",
+                        "End": "2026-12-11T02:42:20.948554024Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:22.94975536Z",
+                        "End": "2026-12-11T02:42:23.003678025Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+        "ResolvConfPath": "/var/lib/docker/containers/6e71089dd58104e372019833ab32cbd7b61b3e61c16c6cf4c413406069219223/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/6e71089dd58104e372019833ab32cbd7b61b3e61c16c6cf4c413406069219223/hostname",
+        "HostsPath": "/var/lib/docker/containers/6e71089dd58104e372019833ab32cbd7b61b3e61c16c6cf4c413406069219223/hosts",
+        "LogPath": "/var/lib/docker/containers/6e71089dd58104e372019833ab32cbd7b61b3e61c16c6cf4c413406069219223/6e71089dd58104e372019833ab32cbd7b61b3e61c16c6cf4c413406069219223-json.log",
+        "Name": "/cabdp-qbft-20261209-rpcnode",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "cabdp-qbft-20261209_rpcnode-data:/var/lib/besu:rw",
+                "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/revision/isolated_qbft_20261209/config:/config:ro",
+                "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/rpcnode:/keys:ro"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "cabdp-qbft-20261209_besu",
+            "PortBindings": {
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18545"
+                    }
+                ],
+                "8546/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18546"
+                    }
+                ],
+                "9545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "19545"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "6e71089dd58104e372019833ab32cbd7b61b3e61c16c6cf4c413406069219223",
+                "LowerDir": "/var/lib/docker/overlay2/8be772a814abd9e6667dfa9ff36ff0d87671998e9b9ca4ce4e1b502b72935b8d-init/diff:/var/lib/docker/overlay2/dd3f245f34888eeebc71ceb2e89b35cf5830aa76b17a5f1889aaf8081e604e86/diff:/var/lib/docker/overlay2/61eef4d3134164b9731f1e8b44aa591618a834bf1fe25d4de369a1528ba65f0a/diff:/var/lib/docker/overlay2/749176c8dbdfd20768296b620abe986730567bde1b33c6e8970d6f1203fa0a75/diff:/var/lib/docker/overlay2/9e321583c3aa5230f7303988383d910de12f782490c13dd5d081b25c33bd0b8e/diff:/var/lib/docker/overlay2/213bbc026574d35ca5c71adba57f1fe57c15d670a76a24a34f5b6f49d5148d1c/diff:/var/lib/docker/overlay2/d2556ae7e101fe18f6280b0623b3995e00f736420325fe0a3d0bee87b85a1c39/diff:/var/lib/docker/overlay2/a6838c6b0bd4950dcf47d9b2edef40a473c4876a4e5700d2cd77f47d15f03b22/diff",
+                "MergedDir": "/var/lib/docker/overlay2/8be772a814abd9e6667dfa9ff36ff0d87671998e9b9ca4ce4e1b502b72935b8d/merged",
+                "UpperDir": "/var/lib/docker/overlay2/8be772a814abd9e6667dfa9ff36ff0d87671998e9b9ca4ce4e1b502b72935b8d/diff",
+                "WorkDir": "/var/lib/docker/overlay2/8be772a814abd9e6667dfa9ff36ff0d87671998e9b9ca4ce4e1b502b72935b8d/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "cabdp-qbft-20261209_rpcnode-data",
+                "Source": "/var/lib/docker/volumes/cabdp-qbft-20261209_rpcnode-data/_data",
+                "Destination": "/var/lib/besu",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "bind",
+                "Source": "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/revision/isolated_qbft_20261209/config",
+                "Destination": "/config",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/rpcnode",
+                "Destination": "/keys",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "6e71089dd581",
+            "Domainname": "",
+            "User": "root",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {},
+                "9545/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NO_PROXY_CACHE=-o Acquire::BrokenProxy=true -o Acquire::http::No-Cache=true -o Acquire::http::Pipeline-Depth=0",
+                "PYROSCOPE_CONFIGURATION_FILE=/etc/besu/pyroscope.properties",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=besu,service.version=25.10.0",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_USER_NAME=besu"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml",
+                "--genesis-file=/config/genesis-qbft.json"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c 'echo \u003e /dev/tcp/127.0.0.1/8545' || exit 1"
+                ],
+                "Interval": 2000000000,
+                "Timeout": 2000000000,
+                "StartPeriod": 120000000000,
+                "Retries": 60
+            },
+            "Image": "hyperledger/besu:25.10.0",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu-entry.sh"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "3ad53c4e9b03caf319866026764ad0665471da19169479155eaf75c5e13e7f60",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "validator4:service_healthy:false",
+                "com.docker.compose.image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "cabdp-qbft-20261209",
+                "com.docker.compose.project.config_files": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209\\compose.json",
+                "com.docker.compose.project.working_dir": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209",
+                "com.docker.compose.service": "rpcnode",
+                "com.docker.compose.version": "2.35.1",
+                "org.opencontainers.image.created": "2025-10-16T07:54Z",
+                "org.opencontainers.image.description": "Enterprise Ethereum client",
+                "org.opencontainers.image.licenses": "Apache 2.0",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.revision": "7c3bc92",
+                "org.opencontainers.image.source": "https://github.com/hyperledger/besu.git",
+                "org.opencontainers.image.title": "Besu",
+                "org.opencontainers.image.url": "https://besu.hyperledger.org/",
+                "org.opencontainers.image.vendor": "Hyperledger",
+                "org.opencontainers.image.version": "25.10.0"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "abb2531e80260ce24206a9de6151ba55461973a52c4ed22a9926675a4cb43fb2",
+            "SandboxKey": "/var/run/docker/netns/abb2531e8026",
+            "Ports": {
+                "30303/tcp": null,
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18545"
+                    }
+                ],
+                "8546/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18546"
+                    }
+                ],
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null,
+                "9545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "19545"
+                    }
+                ]
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "cabdp-qbft-20261209_besu": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.29.133.15"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "cabdp-qbft-20261209-rpcnode",
+                        "rpcnode"
+                    ],
+                    "MacAddress": "52:ef:ce:28:34:32",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "9d402654b8d3b634bab2d64412c74549def854c4e64361e6a859b40547686ef0",
+                    "EndpointID": "5cb1e78e6519f3ce29b4ef04c87839f4c4bedd1318c3689490ee06d33fda8f24",
+                    "Gateway": "172.29.133.1",
+                    "IPAddress": "172.29.133.15",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "cabdp-qbft-20261209-rpcnode",
+                        "rpcnode",
+                        "6e71089dd581"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "3d78069f6c0c86bc9f905b1cb13ab08c44250c2828cec4cf896087e6fab18c3b",
+        "Created": "2026-12-09T15:20:10.274814981Z",
+        "Path": "besu-entry.sh",
+        "Args": [
+            "--config-file=/config/config.toml",
+            "--genesis-file=/config/genesis-qbft.json"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 28427,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:20:11.903263655Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:42:14.736499068Z",
+                        "End": "2026-12-11T02:42:14.769261717Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:16.770343136Z",
+                        "End": "2026-12-11T02:42:16.695312152Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:18.697289858Z",
+                        "End": "2026-12-11T02:42:18.736449141Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:20.737860114Z",
+                        "End": "2026-12-11T02:42:20.802896573Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:22.804358922Z",
+                        "End": "2026-12-11T02:42:22.844034445Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+        "ResolvConfPath": "/var/lib/docker/containers/3d78069f6c0c86bc9f905b1cb13ab08c44250c2828cec4cf896087e6fab18c3b/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/3d78069f6c0c86bc9f905b1cb13ab08c44250c2828cec4cf896087e6fab18c3b/hostname",
+        "HostsPath": "/var/lib/docker/containers/3d78069f6c0c86bc9f905b1cb13ab08c44250c2828cec4cf896087e6fab18c3b/hosts",
+        "LogPath": "/var/lib/docker/containers/3d78069f6c0c86bc9f905b1cb13ab08c44250c2828cec4cf896087e6fab18c3b/3d78069f6c0c86bc9f905b1cb13ab08c44250c2828cec4cf896087e6fab18c3b-json.log",
+        "Name": "/cabdp-qbft-20261209-validator1",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209\\config:/config:ro",
+                "D:/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/validator1:/keys:ro",
+                "cabdp-qbft-20261209_validator1-data:/var/lib/besu:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "cabdp-qbft-20261209_besu",
+            "PortBindings": {
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18551"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "3d78069f6c0c86bc9f905b1cb13ab08c44250c2828cec4cf896087e6fab18c3b",
+                "LowerDir": "/var/lib/docker/overlay2/b7c4fad0ecf224fbd08ab699b6c6e69d13c274c4c19c4401a6872ebd217067ae-init/diff:/var/lib/docker/overlay2/dd3f245f34888eeebc71ceb2e89b35cf5830aa76b17a5f1889aaf8081e604e86/diff:/var/lib/docker/overlay2/61eef4d3134164b9731f1e8b44aa591618a834bf1fe25d4de369a1528ba65f0a/diff:/var/lib/docker/overlay2/749176c8dbdfd20768296b620abe986730567bde1b33c6e8970d6f1203fa0a75/diff:/var/lib/docker/overlay2/9e321583c3aa5230f7303988383d910de12f782490c13dd5d081b25c33bd0b8e/diff:/var/lib/docker/overlay2/213bbc026574d35ca5c71adba57f1fe57c15d670a76a24a34f5b6f49d5148d1c/diff:/var/lib/docker/overlay2/d2556ae7e101fe18f6280b0623b3995e00f736420325fe0a3d0bee87b85a1c39/diff:/var/lib/docker/overlay2/a6838c6b0bd4950dcf47d9b2edef40a473c4876a4e5700d2cd77f47d15f03b22/diff",
+                "MergedDir": "/var/lib/docker/overlay2/b7c4fad0ecf224fbd08ab699b6c6e69d13c274c4c19c4401a6872ebd217067ae/merged",
+                "UpperDir": "/var/lib/docker/overlay2/b7c4fad0ecf224fbd08ab699b6c6e69d13c274c4c19c4401a6872ebd217067ae/diff",
+                "WorkDir": "/var/lib/docker/overlay2/b7c4fad0ecf224fbd08ab699b6c6e69d13c274c4c19c4401a6872ebd217067ae/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209\\config",
+                "Destination": "/config",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "D:/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/validator1",
+                "Destination": "/keys",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "volume",
+                "Name": "cabdp-qbft-20261209_validator1-data",
+                "Source": "/var/lib/docker/volumes/cabdp-qbft-20261209_validator1-data/_data",
+                "Destination": "/var/lib/besu",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Hostname": "3d78069f6c0c",
+            "Domainname": "",
+            "User": "root",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NO_PROXY_CACHE=-o Acquire::BrokenProxy=true -o Acquire::http::No-Cache=true -o Acquire::http::Pipeline-Depth=0",
+                "PYROSCOPE_CONFIGURATION_FILE=/etc/besu/pyroscope.properties",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=besu,service.version=25.10.0",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_USER_NAME=besu"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml",
+                "--genesis-file=/config/genesis-qbft.json"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c 'echo \u003e /dev/tcp/127.0.0.1/8545' || exit 1"
+                ],
+                "Interval": 2000000000,
+                "Timeout": 2000000000,
+                "StartPeriod": 120000000000,
+                "Retries": 60
+            },
+            "Image": "hyperledger/besu:25.10.0",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu-entry.sh"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "7f372430abb52d64e66957f1de7e5db8725ba2b14e172280d710622b889165de",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "cabdp-qbft-20261209",
+                "com.docker.compose.project.config_files": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209\\compose.json",
+                "com.docker.compose.project.working_dir": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209",
+                "com.docker.compose.service": "validator1",
+                "com.docker.compose.version": "2.35.1",
+                "org.opencontainers.image.created": "2025-10-16T07:54Z",
+                "org.opencontainers.image.description": "Enterprise Ethereum client",
+                "org.opencontainers.image.licenses": "Apache 2.0",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.revision": "7c3bc92",
+                "org.opencontainers.image.source": "https://github.com/hyperledger/besu.git",
+                "org.opencontainers.image.title": "Besu",
+                "org.opencontainers.image.url": "https://besu.hyperledger.org/",
+                "org.opencontainers.image.vendor": "Hyperledger",
+                "org.opencontainers.image.version": "25.10.0"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "2c2cc353e94d84ab393c58aaf33a8e3cf5bf024052b171b8a3fd16b05522498d",
+            "SandboxKey": "/var/run/docker/netns/2c2cc353e94d",
+            "Ports": {
+                "30303/tcp": null,
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18551"
+                    }
+                ],
+                "8546/tcp": null,
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "cabdp-qbft-20261209_besu": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.29.133.11"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "cabdp-qbft-20261209-validator1",
+                        "validator1"
+                    ],
+                    "MacAddress": "86:6b:6a:be:6e:db",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "9d402654b8d3b634bab2d64412c74549def854c4e64361e6a859b40547686ef0",
+                    "EndpointID": "4e253fbd5735571d58cd7f8e8f22bbf0bc3af499a533412f905c2ff0c26ad9d7",
+                    "Gateway": "172.29.133.1",
+                    "IPAddress": "172.29.133.11",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "cabdp-qbft-20261209-validator1",
+                        "validator1",
+                        "3d78069f6c0c"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "cc9a45dd07bae67022641234e4e9e11ea657ea2657bdf4b4d179a49ce688eba3",
+        "Created": "2026-12-09T15:20:10.668490914Z",
+        "Path": "besu-entry.sh",
+        "Args": [
+            "--config-file=/config/config.toml",
+            "--genesis-file=/config/genesis-qbft.json"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 30176,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:21:06.143343245Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:42:16.286529986Z",
+                        "End": "2026-12-11T02:42:16.336654222Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:18.221231939Z",
+                        "End": "2026-12-11T02:42:18.258788876Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:20.26150666Z",
+                        "End": "2026-12-11T02:42:20.31992864Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:22.320969564Z",
+                        "End": "2026-12-11T02:42:22.371269061Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:24.372225514Z",
+                        "End": "2026-12-11T02:42:24.447752445Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+        "ResolvConfPath": "/var/lib/docker/containers/cc9a45dd07bae67022641234e4e9e11ea657ea2657bdf4b4d179a49ce688eba3/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/cc9a45dd07bae67022641234e4e9e11ea657ea2657bdf4b4d179a49ce688eba3/hostname",
+        "HostsPath": "/var/lib/docker/containers/cc9a45dd07bae67022641234e4e9e11ea657ea2657bdf4b4d179a49ce688eba3/hosts",
+        "LogPath": "/var/lib/docker/containers/cc9a45dd07bae67022641234e4e9e11ea657ea2657bdf4b4d179a49ce688eba3/cc9a45dd07bae67022641234e4e9e11ea657ea2657bdf4b4d179a49ce688eba3-json.log",
+        "Name": "/cabdp-qbft-20261209-validator2",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209\\config:/config:ro",
+                "D:/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/validator2:/keys:ro",
+                "cabdp-qbft-20261209_validator2-data:/var/lib/besu:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "cabdp-qbft-20261209_besu",
+            "PortBindings": {
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18552"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "cc9a45dd07bae67022641234e4e9e11ea657ea2657bdf4b4d179a49ce688eba3",
+                "LowerDir": "/var/lib/docker/overlay2/f018f4627be53af49355c7af4a5e2f86e180e82341d7d9dd226502871868406c-init/diff:/var/lib/docker/overlay2/dd3f245f34888eeebc71ceb2e89b35cf5830aa76b17a5f1889aaf8081e604e86/diff:/var/lib/docker/overlay2/61eef4d3134164b9731f1e8b44aa591618a834bf1fe25d4de369a1528ba65f0a/diff:/var/lib/docker/overlay2/749176c8dbdfd20768296b620abe986730567bde1b33c6e8970d6f1203fa0a75/diff:/var/lib/docker/overlay2/9e321583c3aa5230f7303988383d910de12f782490c13dd5d081b25c33bd0b8e/diff:/var/lib/docker/overlay2/213bbc026574d35ca5c71adba57f1fe57c15d670a76a24a34f5b6f49d5148d1c/diff:/var/lib/docker/overlay2/d2556ae7e101fe18f6280b0623b3995e00f736420325fe0a3d0bee87b85a1c39/diff:/var/lib/docker/overlay2/a6838c6b0bd4950dcf47d9b2edef40a473c4876a4e5700d2cd77f47d15f03b22/diff",
+                "MergedDir": "/var/lib/docker/overlay2/f018f4627be53af49355c7af4a5e2f86e180e82341d7d9dd226502871868406c/merged",
+                "UpperDir": "/var/lib/docker/overlay2/f018f4627be53af49355c7af4a5e2f86e180e82341d7d9dd226502871868406c/diff",
+                "WorkDir": "/var/lib/docker/overlay2/f018f4627be53af49355c7af4a5e2f86e180e82341d7d9dd226502871868406c/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209\\config",
+                "Destination": "/config",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "D:/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/validator2",
+                "Destination": "/keys",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "volume",
+                "Name": "cabdp-qbft-20261209_validator2-data",
+                "Source": "/var/lib/docker/volumes/cabdp-qbft-20261209_validator2-data/_data",
+                "Destination": "/var/lib/besu",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Hostname": "cc9a45dd07ba",
+            "Domainname": "",
+            "User": "root",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NO_PROXY_CACHE=-o Acquire::BrokenProxy=true -o Acquire::http::No-Cache=true -o Acquire::http::Pipeline-Depth=0",
+                "PYROSCOPE_CONFIGURATION_FILE=/etc/besu/pyroscope.properties",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=besu,service.version=25.10.0",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_USER_NAME=besu"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml",
+                "--genesis-file=/config/genesis-qbft.json"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c 'echo \u003e /dev/tcp/127.0.0.1/8545' || exit 1"
+                ],
+                "Interval": 2000000000,
+                "Timeout": 2000000000,
+                "StartPeriod": 120000000000,
+                "Retries": 60
+            },
+            "Image": "hyperledger/besu:25.10.0",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu-entry.sh"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "256daf76ad8b285ef835c1e8096c6bdff9c16841176b688aa4f8b5ffc6a26530",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "validator1:service_healthy:false",
+                "com.docker.compose.image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "cabdp-qbft-20261209",
+                "com.docker.compose.project.config_files": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209\\compose.json",
+                "com.docker.compose.project.working_dir": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209",
+                "com.docker.compose.service": "validator2",
+                "com.docker.compose.version": "2.35.1",
+                "org.opencontainers.image.created": "2025-10-16T07:54Z",
+                "org.opencontainers.image.description": "Enterprise Ethereum client",
+                "org.opencontainers.image.licenses": "Apache 2.0",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.revision": "7c3bc92",
+                "org.opencontainers.image.source": "https://github.com/hyperledger/besu.git",
+                "org.opencontainers.image.title": "Besu",
+                "org.opencontainers.image.url": "https://besu.hyperledger.org/",
+                "org.opencontainers.image.vendor": "Hyperledger",
+                "org.opencontainers.image.version": "25.10.0"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "7cdfe234675332dc976cf569ec2833d4a951c3003580585bfd8e3421db0af26a",
+            "SandboxKey": "/var/run/docker/netns/7cdfe2346753",
+            "Ports": {
+                "30303/tcp": null,
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18552"
+                    }
+                ],
+                "8546/tcp": null,
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "cabdp-qbft-20261209_besu": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.29.133.12"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "cabdp-qbft-20261209-validator2",
+                        "validator2"
+                    ],
+                    "MacAddress": "36:7d:80:b0:13:5f",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "9d402654b8d3b634bab2d64412c74549def854c4e64361e6a859b40547686ef0",
+                    "EndpointID": "9bca13ab583632d702a14904b5f1edf9f0f1a44b3146a8503032214540fc4629",
+                    "Gateway": "172.29.133.1",
+                    "IPAddress": "172.29.133.12",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "cabdp-qbft-20261209-validator2",
+                        "validator2",
+                        "cc9a45dd07ba"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "1c1623462b3fd78f30552232476f6e768b31dd49ac6d3ebd240ec467ecfcdda7",
+        "Created": "2026-12-09T15:20:10.899687812Z",
+        "Path": "besu-entry.sh",
+        "Args": [
+            "--config-file=/config/config.toml",
+            "--genesis-file=/config/genesis-qbft.json"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 31957,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:21:50.000954953Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:42:15.370365043Z",
+                        "End": "2026-12-11T02:42:15.399010547Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:17.283226872Z",
+                        "End": "2026-12-11T02:42:17.321051958Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:19.322039641Z",
+                        "End": "2026-12-11T02:42:19.3554814Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:21.356663719Z",
+                        "End": "2026-12-11T02:42:21.422957502Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:23.424305899Z",
+                        "End": "2026-12-11T02:42:23.47749257Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+        "ResolvConfPath": "/var/lib/docker/containers/1c1623462b3fd78f30552232476f6e768b31dd49ac6d3ebd240ec467ecfcdda7/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/1c1623462b3fd78f30552232476f6e768b31dd49ac6d3ebd240ec467ecfcdda7/hostname",
+        "HostsPath": "/var/lib/docker/containers/1c1623462b3fd78f30552232476f6e768b31dd49ac6d3ebd240ec467ecfcdda7/hosts",
+        "LogPath": "/var/lib/docker/containers/1c1623462b3fd78f30552232476f6e768b31dd49ac6d3ebd240ec467ecfcdda7/1c1623462b3fd78f30552232476f6e768b31dd49ac6d3ebd240ec467ecfcdda7-json.log",
+        "Name": "/cabdp-qbft-20261209-validator3",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "D:/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/validator3:/keys:ro",
+                "cabdp-qbft-20261209_validator3-data:/var/lib/besu:rw",
+                "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/revision/isolated_qbft_20261209/config:/config:ro"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "cabdp-qbft-20261209_besu",
+            "PortBindings": {
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18553"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "1c1623462b3fd78f30552232476f6e768b31dd49ac6d3ebd240ec467ecfcdda7",
+                "LowerDir": "/var/lib/docker/overlay2/79c141ba57f2f102df49cb13926b7bd7b04bcf723f843a17bcb31980d248c053-init/diff:/var/lib/docker/overlay2/dd3f245f34888eeebc71ceb2e89b35cf5830aa76b17a5f1889aaf8081e604e86/diff:/var/lib/docker/overlay2/61eef4d3134164b9731f1e8b44aa591618a834bf1fe25d4de369a1528ba65f0a/diff:/var/lib/docker/overlay2/749176c8dbdfd20768296b620abe986730567bde1b33c6e8970d6f1203fa0a75/diff:/var/lib/docker/overlay2/9e321583c3aa5230f7303988383d910de12f782490c13dd5d081b25c33bd0b8e/diff:/var/lib/docker/overlay2/213bbc026574d35ca5c71adba57f1fe57c15d670a76a24a34f5b6f49d5148d1c/diff:/var/lib/docker/overlay2/d2556ae7e101fe18f6280b0623b3995e00f736420325fe0a3d0bee87b85a1c39/diff:/var/lib/docker/overlay2/a6838c6b0bd4950dcf47d9b2edef40a473c4876a4e5700d2cd77f47d15f03b22/diff",
+                "MergedDir": "/var/lib/docker/overlay2/79c141ba57f2f102df49cb13926b7bd7b04bcf723f843a17bcb31980d248c053/merged",
+                "UpperDir": "/var/lib/docker/overlay2/79c141ba57f2f102df49cb13926b7bd7b04bcf723f843a17bcb31980d248c053/diff",
+                "WorkDir": "/var/lib/docker/overlay2/79c141ba57f2f102df49cb13926b7bd7b04bcf723f843a17bcb31980d248c053/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "D:/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/validator3",
+                "Destination": "/keys",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "volume",
+                "Name": "cabdp-qbft-20261209_validator3-data",
+                "Source": "/var/lib/docker/volumes/cabdp-qbft-20261209_validator3-data/_data",
+                "Destination": "/var/lib/besu",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "bind",
+                "Source": "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/revision/isolated_qbft_20261209/config",
+                "Destination": "/config",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "1c1623462b3f",
+            "Domainname": "",
+            "User": "root",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NO_PROXY_CACHE=-o Acquire::BrokenProxy=true -o Acquire::http::No-Cache=true -o Acquire::http::Pipeline-Depth=0",
+                "PYROSCOPE_CONFIGURATION_FILE=/etc/besu/pyroscope.properties",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=besu,service.version=25.10.0",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_USER_NAME=besu"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml",
+                "--genesis-file=/config/genesis-qbft.json"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c 'echo \u003e /dev/tcp/127.0.0.1/8545' || exit 1"
+                ],
+                "Interval": 2000000000,
+                "Timeout": 2000000000,
+                "StartPeriod": 120000000000,
+                "Retries": 60
+            },
+            "Image": "hyperledger/besu:25.10.0",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu-entry.sh"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "7f1b83481f0deb69ea682b7ba4767721b0792942785f78da1e7a212ecb5c29e8",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "validator2:service_healthy:false",
+                "com.docker.compose.image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "cabdp-qbft-20261209",
+                "com.docker.compose.project.config_files": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209\\compose.json",
+                "com.docker.compose.project.working_dir": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209",
+                "com.docker.compose.service": "validator3",
+                "com.docker.compose.version": "2.35.1",
+                "org.opencontainers.image.created": "2025-10-16T07:54Z",
+                "org.opencontainers.image.description": "Enterprise Ethereum client",
+                "org.opencontainers.image.licenses": "Apache 2.0",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.revision": "7c3bc92",
+                "org.opencontainers.image.source": "https://github.com/hyperledger/besu.git",
+                "org.opencontainers.image.title": "Besu",
+                "org.opencontainers.image.url": "https://besu.hyperledger.org/",
+                "org.opencontainers.image.vendor": "Hyperledger",
+                "org.opencontainers.image.version": "25.10.0"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "8f6885d885dc9255ddc09ddc9db72e3a190f468b8ea166704732be6eac32bcff",
+            "SandboxKey": "/var/run/docker/netns/8f6885d885dc",
+            "Ports": {
+                "30303/tcp": null,
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18553"
+                    }
+                ],
+                "8546/tcp": null,
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "cabdp-qbft-20261209_besu": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.29.133.13"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "cabdp-qbft-20261209-validator3",
+                        "validator3"
+                    ],
+                    "MacAddress": "ce:8f:d8:ca:4a:d7",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "9d402654b8d3b634bab2d64412c74549def854c4e64361e6a859b40547686ef0",
+                    "EndpointID": "534353e19b885e74d90352402e8e9f51d02e07c9aac11e52a678d0613668ab8a",
+                    "Gateway": "172.29.133.1",
+                    "IPAddress": "172.29.133.13",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "cabdp-qbft-20261209-validator3",
+                        "validator3",
+                        "1c1623462b3f"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "Id": "78ad8f51f1d23e6bffbf9e84940d745e9b267deea6d86f28297329763624278f",
+        "Created": "2026-12-09T15:20:11.094776983Z",
+        "Path": "besu-entry.sh",
+        "Args": [
+            "--config-file=/config/config.toml",
+            "--genesis-file=/config/genesis-qbft.json"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 35061,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-09T15:22:55.120502873Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-11T02:42:15.589111081Z",
+                        "End": "2026-12-11T02:42:15.62183304Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:17.505329649Z",
+                        "End": "2026-12-11T02:42:17.54849867Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:19.550260952Z",
+                        "End": "2026-12-11T02:42:19.593849213Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:21.595037914Z",
+                        "End": "2026-12-11T02:42:21.65111828Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-11T02:42:23.652786763Z",
+                        "End": "2026-12-11T02:42:23.70257369Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+        "ResolvConfPath": "/var/lib/docker/containers/78ad8f51f1d23e6bffbf9e84940d745e9b267deea6d86f28297329763624278f/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/78ad8f51f1d23e6bffbf9e84940d745e9b267deea6d86f28297329763624278f/hostname",
+        "HostsPath": "/var/lib/docker/containers/78ad8f51f1d23e6bffbf9e84940d745e9b267deea6d86f28297329763624278f/hosts",
+        "LogPath": "/var/lib/docker/containers/78ad8f51f1d23e6bffbf9e84940d745e9b267deea6d86f28297329763624278f/78ad8f51f1d23e6bffbf9e84940d745e9b267deea6d86f28297329763624278f-json.log",
+        "Name": "/cabdp-qbft-20261209-validator4",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "cabdp-qbft-20261209_validator4-data:/var/lib/besu:rw",
+                "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/revision/isolated_qbft_20261209/config:/config:ro",
+                "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/validator4:/keys:ro"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "cabdp-qbft-20261209_besu",
+            "PortBindings": {
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18554"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "host",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": false,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "78ad8f51f1d23e6bffbf9e84940d745e9b267deea6d86f28297329763624278f",
+                "LowerDir": "/var/lib/docker/overlay2/0a97b9ee8d6aef3a69035856c1973850d860565cb3bdabed6001647d81773fd3-init/diff:/var/lib/docker/overlay2/dd3f245f34888eeebc71ceb2e89b35cf5830aa76b17a5f1889aaf8081e604e86/diff:/var/lib/docker/overlay2/61eef4d3134164b9731f1e8b44aa591618a834bf1fe25d4de369a1528ba65f0a/diff:/var/lib/docker/overlay2/749176c8dbdfd20768296b620abe986730567bde1b33c6e8970d6f1203fa0a75/diff:/var/lib/docker/overlay2/9e321583c3aa5230f7303988383d910de12f782490c13dd5d081b25c33bd0b8e/diff:/var/lib/docker/overlay2/213bbc026574d35ca5c71adba57f1fe57c15d670a76a24a34f5b6f49d5148d1c/diff:/var/lib/docker/overlay2/d2556ae7e101fe18f6280b0623b3995e00f736420325fe0a3d0bee87b85a1c39/diff:/var/lib/docker/overlay2/a6838c6b0bd4950dcf47d9b2edef40a473c4876a4e5700d2cd77f47d15f03b22/diff",
+                "MergedDir": "/var/lib/docker/overlay2/0a97b9ee8d6aef3a69035856c1973850d860565cb3bdabed6001647d81773fd3/merged",
+                "UpperDir": "/var/lib/docker/overlay2/0a97b9ee8d6aef3a69035856c1973850d860565cb3bdabed6001647d81773fd3/diff",
+                "WorkDir": "/var/lib/docker/overlay2/0a97b9ee8d6aef3a69035856c1973850d860565cb3bdabed6001647d81773fd3/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "cabdp-qbft-20261209_validator4-data",
+                "Source": "/var/lib/docker/volumes/cabdp-qbft-20261209_validator4-data/_data",
+                "Destination": "/var/lib/besu",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "bind",
+                "Source": "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/revision/isolated_qbft_20261209/config",
+                "Destination": "/config",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/run/desktop/mnt/host/d/DP paper working/PBAC_DP_Besu_Experiment_READY_v6/network/nodes/validator4",
+                "Destination": "/keys",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "78ad8f51f1d2",
+            "Domainname": "",
+            "User": "root",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "30303/tcp": {},
+                "8545/tcp": {},
+                "8546/tcp": {},
+                "8547/tcp": {},
+                "8550/tcp": {},
+                "8551/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/opt/besu/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NO_PROXY_CACHE=-o Acquire::BrokenProxy=true -o Acquire::http::No-Cache=true -o Acquire::http::Pipeline-Depth=0",
+                "PYROSCOPE_CONFIGURATION_FILE=/etc/besu/pyroscope.properties",
+                "BESU_RPC_HTTP_HOST=0.0.0.0",
+                "BESU_RPC_WS_HOST=0.0.0.0",
+                "BESU_GRAPHQL_HTTP_HOST=0.0.0.0",
+                "BESU_PID_PATH=/tmp/pid",
+                "OTEL_RESOURCE_ATTRIBUTES=service.name=besu,service.version=25.10.0",
+                "OLDPATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "BESU_USER_NAME=besu"
+            ],
+            "Cmd": [
+                "--config-file=/config/config.toml",
+                "--genesis-file=/config/genesis-qbft.json"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "bash -c 'echo \u003e /dev/tcp/127.0.0.1/8545' || exit 1"
+                ],
+                "Interval": 2000000000,
+                "Timeout": 2000000000,
+                "StartPeriod": 120000000000,
+                "Retries": 60
+            },
+            "Image": "hyperledger/besu:25.10.0",
+            "Volumes": null,
+            "WorkingDir": "/opt/besu",
+            "Entrypoint": [
+                "besu-entry.sh"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "44345001d6f13f6b1cc36f2066a9859e50fa0cff5719a00e3d0c2a63c0ddaae6",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "validator3:service_healthy:false",
+                "com.docker.compose.image": "sha256:80bda7e59d27b476493f742d2b228d8fff5f167528006dd53de5659e6c7a2e99",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "cabdp-qbft-20261209",
+                "com.docker.compose.project.config_files": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209\\compose.json",
+                "com.docker.compose.project.working_dir": "D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\isolated_qbft_20261209",
+                "com.docker.compose.service": "validator4",
+                "com.docker.compose.version": "2.35.1",
+                "org.opencontainers.image.created": "2025-10-16T07:54Z",
+                "org.opencontainers.image.description": "Enterprise Ethereum client",
+                "org.opencontainers.image.licenses": "Apache 2.0",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.revision": "7c3bc92",
+                "org.opencontainers.image.source": "https://github.com/hyperledger/besu.git",
+                "org.opencontainers.image.title": "Besu",
+                "org.opencontainers.image.url": "https://besu.hyperledger.org/",
+                "org.opencontainers.image.vendor": "Hyperledger",
+                "org.opencontainers.image.version": "25.10.0"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "f31980f59fdd1a7e572fdf9573a4f8e1a60bf168ed95f32d98cd50eeeb652379",
+            "SandboxKey": "/var/run/docker/netns/f31980f59fdd",
+            "Ports": {
+                "30303/tcp": null,
+                "8545/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "18554"
+                    }
+                ],
+                "8546/tcp": null,
+                "8547/tcp": null,
+                "8550/tcp": null,
+                "8551/tcp": null
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "cabdp-qbft-20261209_besu": {
+                    "IPAMConfig": {
+                        "IPv4Address": "172.29.133.14"
+                    },
+                    "Links": null,
+                    "Aliases": [
+                        "cabdp-qbft-20261209-validator4",
+                        "validator4"
+                    ],
+                    "MacAddress": "8a:89:76:57:b2:9a",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "9d402654b8d3b634bab2d64412c74549def854c4e64361e6a859b40547686ef0",
+                    "EndpointID": "7601c2d32c41a8030b7126e1eb6617524384499ab0a7b84f5a6f3b631e696f88",
+                    "Gateway": "172.29.133.1",
+                    "IPAddress": "172.29.133.14",
+                    "IPPrefixLen": 24,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "cabdp-qbft-20261209-validator4",
+                        "validator4",
+                        "78ad8f51f1d2"
+                    ]
+                }
+            }
+        }
+    }
+]

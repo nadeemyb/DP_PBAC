@@ -10,7 +10,7 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.exceptions import InvalidTag
 from disclosure_journal import Journal,Aborted
 from integration import Pipeline
-from grouping import groups
+from grouping import groups,policy_records
 from privacy_schema import audit_request_schema
 
 ROOT=Path(__file__).resolve().parents[1];PROJECT=ROOT.parents[1];RUN=os.environ.get('CABDP_ACCEPTANCE_RUN','acceptance_increment2');E=ROOT/'evidence'/RUN
@@ -212,10 +212,10 @@ try:
     start('G34');reject('old epoch requests rejected after advancement',c.functions.authorizeRequest(1,1,q,2),'REQUEST_ID');p=prop(ids[25:50]);ticket(p);reject('unspent patients old requests cannot migrate',c.functions.reserve(p),'VERSION_EPOCH');deny('old committed disclosure unavailable',lambda:c.functions.canDisclose(ridA,a.address).call());check('epoch exactly E3',c.functions.epoch().call()==3);done()
     start('G43');check('delta cap independent of mechanism/query identities',not c.functions.budgetAvailable(1,1,10**13).call());check('pure delta remains permitted by accountant if epsilon available',c.functions.budgetAvailable(1,1,0).call());check('aborts did not reset lifetime spend',c.functions.epsilonSpent(1).call()==3*eps);tx(c.functions.reduceAllowance(1,3*eps));check('epsilon exhaustion exact boundary',c.functions.budgetAvailable(1,0,0).call() and not c.functions.budgetAvailable(1,1,0).call());done()
     start('G46');batch([c.functions.setPolicy(i,2,2,1,end,True,False) for i in H]);reject('Research role forbidden Treatment',c.functions.authorizeRequest(990198,198,qt,2),'PURPOSE_ROLE');tx(c.functions.setRole(a.address,1));req=[990000+i for i in H];batch([c.functions.authorizeRequest(n,i,qt,2) for n,i in zip(req,H)]);pt=prop(H,req,query=qt);rt,_=reserve(pt);check('fully compatible clinician Treatment cohort reserved',all(c.functions.memberUsed(3,i).call()==rt for i in H));tx(c.functions.setRole(a.address,4));reject('Commercial role forbidden Treatment',c.functions.authorizeRequest(991198,198,qt,2),'PURPOSE_ROLE');reject('role change blocks reserved Treatment finalize',c.functions.finalize(rt,digest,cid,c.functions.commitmentFor(rt,digest,cid).call()),'PURPOSE_ROLE');tx(c.functions.setRole(a.address,1));tx(c.functions.setPolicy(198,0,2,1,end,True,False));reject('one incompatible member invalidates entire Treatment cohort',c.functions.finalize(rt,digest,cid,c.functions.commitmentFor(rt,digest,cid).call()),'VERSION_EPOCH');tx(c.functions.abort(rt,Web3.keccak(text='Treatment-scope-test')));tx(c.functions.setRole(a.address,2));done()
-    start('G32');sys.path.insert(0,str(PROJECT/'revision/cabdp_validation'));sys.argv=[sys.argv[0],'--package',str(PROJECT)];import common
+    start('G32')
     counts=[]
-    for stage,file in common.STAGES.items():
-        epss=common.eps_stage(file);rows=list(csv.DictReader((PROJECT/'data'/file).open()));meta=[{'id':i+1,'purpose':x['purpose'],'requester':'role-'+x['purpose'],'epsilon':round(epss[i]*1e6),'Glucose':i} for i,x in enumerate(rows)]
+    for stage,file in [('E1','consent1000.csv'),('E2','e2consent1000.csv'),('E3','e3consent1000.csv')]:
+        meta=policy_records(PROJECT,file)
         gs,excluded=groups(meta);counts.append(len(gs));changed=[dict(x,Glucose=-999) for x in meta];check('protected-value invariant '+stage,groups(changed)==(gs,excluded));check('unique full coverage '+stage,len({x for g in gs for x in g})==1000 and not excluded)
     check('benchmark counts match36/40/39',counts==[36,40,39]);check('undersized strata explicit no phantom accounting',groups([{'id':1,'purpose':'x','requester':'x','epsilon':1}])==([],[1]));done()
     start('G33');manifest=json.loads((PROJECT/'revision/baseline_20261211/preservation_sha256.json').read_text());check('all original files byte-identical',all(hashlib.sha256((PROJECT/p).read_bytes()).hexdigest()==h for p,h in manifest.items()));check('runtime under EIP170',len(v['bin-runtime'])//2<24576);check('actual gas captured for every receipt',all(x['gas']>0 for x in receipts));done()

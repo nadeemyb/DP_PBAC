@@ -1,0 +1,22 @@
+{
+  "unchanged_containers": [
+    "/rpcnode",
+    "/validator1",
+    "/validator2",
+    "/validator3",
+    "/validator4",
+    "/cabdp-qbft-20261209-rpcnode",
+    "/cabdp-qbft-20261209-validator1",
+    "/cabdp-qbft-20261209-validator2",
+    "/cabdp-qbft-20261209-validator3",
+    "/cabdp-qbft-20261209-validator4"
+  ],
+  "checks": [
+    "ID",
+    "start time",
+    "restart count",
+    "image",
+    "mounts"
+  ],
+  "PASS": true
+}

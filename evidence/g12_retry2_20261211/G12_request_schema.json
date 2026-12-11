@@ -1,0 +1,30 @@
+{
+  "allowlisted_fields": [
+    [
+      "requester",
+      "address"
+    ],
+    [
+      "patient",
+      "uint256"
+    ],
+    [
+      "version",
+      "uint256"
+    ],
+    [
+      "epoch",
+      "uint256"
+    ],
+    [
+      "query",
+      "bytes32"
+    ],
+    [
+      "access",
+      "uint8"
+    ]
+  ],
+  "prohibited_raw_record_references": false,
+  "note": "Patient ID, role/access/policy and query hashes remain visible metadata; no confidentiality claim for them."
+}

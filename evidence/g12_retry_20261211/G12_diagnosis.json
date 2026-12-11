@@ -1,0 +1,40 @@
+{
+  "base_commit": "d85b680",
+  "request_getter_outputs": [
+    {
+      "internalType": "address",
+      "name": "requester",
+      "type": "address"
+    },
+    {
+      "internalType": "uint256",
+      "name": "patient",
+      "type": "uint256"
+    },
+    {
+      "internalType": "uint256",
+      "name": "version",
+      "type": "uint256"
+    },
+    {
+      "internalType": "uint256",
+      "name": "epoch",
+      "type": "uint256"
+    },
+    {
+      "internalType": "bytes32",
+      "name": "query",
+      "type": "bytes32"
+    },
+    {
+      "internalType": "uint8",
+      "name": "access",
+      "type": "uint8"
+    }
+  ],
+  "runtime_matches_compilation": true,
+  "old_contract": "0x648675711cA6bE20C545D9F5092244ada898507c",
+  "old_runtime_sha256": "614b02818af0fa3595e9bdb589db38c7cd5fa5ee9a4e102a0e483646fad2f7da",
+  "cause": "outdated seven-field tuple-length assertion; actual six fields are allowlisted metadata",
+  "contract_source_changed": false
+}

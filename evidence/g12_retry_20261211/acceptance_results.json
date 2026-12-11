@@ -1,0 +1,376 @@
+{
+  "cases": {
+    "G01": {
+      "status": "FAILED",
+      "assertions": [
+        "25 exact member charges",
+        "25 charge events",
+        "one prepared sample"
+      ],
+      "receipts": [
+        "ecfc119a8707d71e872eb90107560f7b0170e9aaf5ab82ce3374aefe455b69c2",
+        "b8f9bcbf51504a86aaed6473fdfc3121b924d7bf49a22e44ed91a9d818acb4ba"
+      ],
+      "error": "Traceback (most recent call last):\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\implementation_20261211\\tests\\acceptance46.py\", line 144, in <module>\n    cid,digest=pipe.prepare(ridA,sample);check('one prepared sample',draws[0]==1);rcFinal=finish(ridA,digest,cid);finalTx=receipts[-1]['hash'];check('committed reservation',c.functions.record(ridA).call()[0]==2);done()\n                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\implementation_20261211\\tests\\acceptance46.py\", line 78, in finish\n    return tx(c.functions.finalize(rid,digest,cid,claim),actor)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\implementation_20261211\\tests\\acceptance46.py\", line 46, in tx\n    def tx(fn,actor=a):return wait(submit(fn,actor))\n                              ^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\implementation_20261211\\tests\\acceptance46.py\", line 44, in wait\n    persist();assert rc.status==expect,(current,row,expect)\n                     ^^^^^^^^^^^^^^^^^\nAssertionError: ('G01', {'hash': 'b8f9bcbf51504a86aaed6473fdfc3121b924d7bf49a22e44ed91a9d818acb4ba', 'block': 18427, 'status': 0, 'gas': 1000000, 'case': 'G01'}, 1)\n"
+    },
+    "G02": {
+      "status": "PASS",
+      "assertions": [
+        "unregistered requester cannot authorize"
+      ],
+      "receipts": [
+        "371c493bea3ead18113c4807e73c758bba61262afb48b9dc402f034817e77597"
+      ]
+    },
+    "G03": {
+      "status": "PASS",
+      "assertions": [
+        "clinician cannot reserve Research",
+        "role-purpose rechecked"
+      ],
+      "receipts": [
+        "57298986e0547f205cdd9b6bd761e794327be008c11be5612383b028d9a7a533",
+        "e752fd21b386cb23a5879b2df28b4e9f528a9717db6163cf449d69efa7b845b1",
+        "978491fa661387512260146a546cf6a607b272fc491ba06789a1de986d85e028",
+        "8e40ad5832fed8e64be51c910d5c1da8ec37077895fb615de2be5fd9206125db",
+        "1a4c2f6e4dfcdc68177504cc94d632c055a980d983309f4177d45c5a01788ae4"
+      ]
+    },
+    "G04": {
+      "status": "PASS",
+      "assertions": [
+        "missing patient",
+        "missing policy"
+      ],
+      "receipts": [
+        "3b0861e3fc0edf7db1bcb5c463ce7a50ff321935f8c1b8d3bbce8cdc953d42df",
+        "582ac699fbdb460e46475007285dc3863d07941508047b4d8214c2e2a7527bae",
+        "81336bd9ad600b40d3e875177c98a975e6c547da711dd4a74777e7b1617ffb02"
+      ]
+    },
+    "G05": {
+      "status": "PASS",
+      "assertions": [
+        "unregistered query",
+        "immutable query cannot be replaced",
+        "purpose mismatch"
+      ],
+      "receipts": [
+        "52c28658a20a35525906ce7cfe02503074bb9e80f0e6d8c314a3e9fa4e0b3cb8",
+        "74bde83c8380505ae6c7d1b39b1350a4ef3bc242de8d17dd8a51be16745a3674",
+        "9be529b381d35a66efadaab759422f7ff258b45b45a66651b6472eaa32cda5a3"
+      ]
+    },
+    "G06": {
+      "status": "PASS",
+      "assertions": [
+        "None below minimum scope",
+        "Full exceeds Partial consent"
+      ],
+      "receipts": [
+        "7abb5a1b1e411047a6a62c363363a0195926340ac973fe00ea1d7815db76f8ec",
+        "9775b9231bc5a787b8cd5c06b7e7f22caa1b4d44c675407e975ba353cbb79494"
+      ]
+    },
+    "G07": {
+      "status": "PASS",
+      "assertions": [
+        "revoked before authorization",
+        "withdrawn before authorization"
+      ],
+      "receipts": [
+        "30554fd24c7828568e202d46437d93fa7453957f0cab345e74e143345b3ae07a",
+        "5104f050dbd30ac811e5843f9cac3d509ea035d428fb8b7bba302f658618bcb6",
+        "c613c37a18745b89065b73624d6c656caadcb306c2b59359fe29e55ec34773b5",
+        "6da56dfc144ab619da749a1999619d0528b8371b2bbc698c80e38bc1b2567fea"
+      ]
+    },
+    "G08": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G09": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G10": {
+      "status": "PASS",
+      "assertions": [
+        "off-on cycle invalidates original request version",
+        "version strictly advances"
+      ],
+      "receipts": [
+        "c06f0b06d8f910d5c2464f7dc5ae437bc73093fa84a5096a5ccefa73b4e1eafa",
+        "2addc138a1e9ee309354154c8c8ad77461381503a8e9062c2397e3b30b5361f1",
+        "053e989576c4021e6bbc11f9dc200a2e277a748163c882f11cd7b11c3983a50e",
+        "c01d65078a72596bbc7ff3e898cdaa47af2bdd474f690660002bf4db5d663eb5"
+      ]
+    },
+    "G11": {
+      "status": "PASS",
+      "assertions": [
+        "live requester deregistration"
+      ],
+      "receipts": [
+        "3cb611e1f23dff939d1e083ad39436b4026bc9c44ac6f217e450d0322ff0285a",
+        "04824d9227002a3b2bff66c071148d344ecad1f001aef418f4d0b3df69bcf474",
+        "09915c0f89b904684921b3c9440bcb6e8e257f46e477f7c48f7c8934422cca1e"
+      ]
+    },
+    "G12": {
+      "status": "PASS",
+      "assertions": [
+        "getter and source contain only explicit allowlisted accounting metadata",
+        "deployed request metadata matches fixture",
+        "no original raw-record access functions or events",
+        "regression: ABI raw CID rejected",
+        "regression: source raw CID rejected"
+      ],
+      "receipts": []
+    },
+    "G13": {
+      "status": "PASS",
+      "assertions": [
+        "duplicates",
+        "unsorted",
+        "length mismatch"
+      ],
+      "receipts": [
+        "8ff53bd3ee7ec20b828b04a24ee37951c2aa6ab2ad51547cc88409c0e914ea75",
+        "a3ab9eeb6f085154d05afee251e34fd024a9ae1af95d5637fad15237985349bd",
+        "f5815371b8761b2dbf750d174b8cedad1f7bd0eba1753fae68e2dfe2185d79f8",
+        "882b47b3017fdfc6e224f23e9384d9922fd3f20b2030bebb4960db81d894485e",
+        "8a18d8923effb5df0ec96589ca06ead36e8d2bebaa953168c0c528a8b0986dc1",
+        "e1d3183203657aef2b59a010ff94a58a7d324215fd90d90f41eed772f9897483"
+      ]
+    },
+    "G14": {
+      "status": "PASS",
+      "assertions": [
+        "undersized 0",
+        "undersized 24"
+      ],
+      "receipts": [
+        "93051c05c028d49b5a525ce570558c6b0c7b02560816c372322ddf8897425125",
+        "038f3f6f2c11049967764604053afe9da972329d47186c6c503ba32dd89fb058",
+        "75a29bb15f136de2ff8babbc2d525e70b89f6f3b7a8e279b654714ed7ef22281",
+        "74e698175ae6dca60e790186304abe2f82de7dbdcc5cf4d1f1f88942c324018e"
+      ]
+    },
+    "G15": {
+      "status": "PASS",
+      "assertions": [
+        "forged member-request alignment",
+        "mutation changes canonical ticket"
+      ],
+      "receipts": [
+        "b5ce13dca73f5ee054f6a85ac1f92fc2267eaaef843c778538852a3ef6efed63",
+        "b7bbb3d610e7e36e9838047a4f1f45bbc43636dd6d81d1b51b4f4c1000d3ff12"
+      ]
+    },
+    "G16": {
+      "status": "PASS",
+      "assertions": [
+        "exact min epsilon 447439"
+      ],
+      "receipts": [
+        "5e4eded163ff028f356228116d7d1317160737a94fead97a9f8304cd1b1956c7",
+        "69833f76f2d26c7eba79df40418496ceeadb6f26ef38c0ad10802f3d2ee4a821"
+      ]
+    },
+    "G17": {
+      "status": "PASS",
+      "assertions": [
+        "exact min epsilon 447437"
+      ],
+      "receipts": [
+        "d35b161f7c67d6f8ea378aee67b33c53870d11528335a9c6b0f5d18b6354eed3",
+        "c7d1f0bacfc4f100e25299036401287538eb2bd7386e4c29a91171c9970dbe4d"
+      ]
+    },
+    "G18": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G19": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G20": {
+      "status": "PASS",
+      "assertions": [
+        "unauthorized epoch",
+        "unauthorized query",
+        "unauthorized ticket",
+        "unauthorized reserve",
+        "unauthorized policy"
+      ],
+      "receipts": [
+        "45dd228fb8e27df76c2bdbc43bc2313fd47d51083905944b21d1ddfaf24d2b10",
+        "5ef5c0bdf9adca25dc3eab4ea6c44509ae06acc5ac404b2159f4045ef126e100",
+        "c27373654a4ff724bb7d84788f4293d6f1e5dc9303ebe0e53933550d377edd70",
+        "2ce130f008c7a655ad83b8fa04c846716a505d39b3f38f680cae5db0dc5cd818",
+        "4cb8ae4027dc11ed65ee415cca0a48435cf8b4d11d908cef96fa7c58aaa78b67"
+      ]
+    },
+    "G21": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G22": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G23": {
+      "status": "PASS",
+      "assertions": [
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch"
+      ],
+      "receipts": [
+        "118f46b70e6df8959ffda31475643469a47385dabf90ea198347539a04120349",
+        "becd6fddeedcdfabdf8be385734fd5260d19f22a0f70d6557464dae2401f6d45",
+        "93f988dcaac058015972d6ea205d95e967a8ff89d9e07ca574acc573467ecafd",
+        "172b865498e60c66bb47d216fdc6ddfe13fe27a2fc36bfcba6cf08e1140d5050",
+        "d5c83511b547ccd414a9a07fef727eea5e7d0a9e8a75c3d2b42129b089f6a7f4",
+        "d0844d8e2526ab5348d66d584f6f2cff80246f323eecabb649b840cdf57ea971",
+        "5a40a74581ee005ee43227cd493f13e7ebd96ef41e5a7827197a4bfca17a5dae",
+        "0dd1ad35b0cabaf9767c31e60e2b377711f62d1d5b84b707604014f2743dc580"
+      ]
+    },
+    "G24": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G25": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G26": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G27": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G28": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G29": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G30": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G31": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G32": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G33": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G34": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G35": {
+      "status": "PASS",
+      "assertions": [
+        "no controller ticket no budget consumption",
+        "no charges"
+      ],
+      "receipts": [
+        "f08481d8a3b83ca844a5c9bbcc971e719d919648006e2d26def7158afa257db6"
+      ]
+    },
+    "G36": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G37": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G38": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G39": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G40": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G41": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G42": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G43": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G44": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G45": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    },
+    "G46": {
+      "status": "NOT RUN",
+      "assertions": [],
+      "receipts": []
+    }
+  },
+  "complete": false,
+  "source_sha256": "d2845a05c7e5eb22ba92cd6d1f11f65076e7c374f5b7e9981ceabb72479388ad",
+  "contract": "0x41a5686f00b093c28C39414F990ebd67D137378b",
+  "client": "besu/v25.10.0/linux-x86_64/openjdk-java-21",
+  "rpc": "127.0.0.1:18545",
+  "note": "Only cases with all listed assertions executed are PASS."
+}

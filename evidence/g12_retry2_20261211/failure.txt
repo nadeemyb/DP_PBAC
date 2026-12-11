@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 215, in <module>
+    start('G32');sys.path.insert(0,str(PROJECT/'revision/cabdp_validation'));sys.argv=[sys.argv[0],'--package',str(PROJECT)];import common
+                                                                                                                             ^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\cabdp_validation\common.py", line 10, in <module>
+    from scipy.stats import norm
+ModuleNotFoundError: No module named 'scipy'

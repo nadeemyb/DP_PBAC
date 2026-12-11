@@ -1,0 +1,14 @@
+{
+  "address": "0x41a5686f00b093c28C39414F990ebd67D137378b",
+  "transaction": {
+    "hash": "0741306e6d94147b64b83b8715468748193d7700999efe28542db90bd9a35f61",
+    "block": 18339,
+    "status": 1,
+    "gas": 2995705,
+    "case": "SETUP"
+  },
+  "client": "besu/v25.10.0/linux-x86_64/openjdk-java-21",
+  "chain": 1337,
+  "genesis": "0x4460ee36a2ef6af16989bd3249fa296d9ee1a5b04579b0f8baf04cb55e5c127f",
+  "runtime_bytes": 13330
+}

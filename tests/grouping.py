@@ -1,4 +1,19 @@
 """Public-policy-only purpose/requester grouping; excluded members explicit."""
+def policy_records(project,filename):
+    """Same integer/reference-time policy inputs, without SciPy/DP dependencies."""
+    import csv,datetime,sys
+    sys.path.insert(0,str(project/'benchmark'))
+    import test_epsilon_model as model
+    rows=list(csv.DictReader((project/'data'/filename).open()))
+    ref=datetime.datetime(2026,9,14)
+    result=[]
+    for i,row in enumerate(rows):
+        remaining=(datetime.datetime.strptime(row['valid_until'],'%d/%m/%Y')-ref).total_seconds()-3600
+        t=100000 if remaining<180*86400 else 500000 if remaining<365*86400 else 1000000
+        e=model.derive_epsilon_scaled(model.PURPOSE[row['purpose'].strip().title()],model.ACCESS[row['access_level'].strip().title()],t,model.SENSITIVITY[row['sensitivity'].strip().title()])[2]
+        result.append({'id':i+1,'purpose':row['purpose'],'requester':'role-'+row['purpose'],'epsilon':e,'Glucose':i})
+    return result
+
 def groups(records,target=25,cuts=(300000,700000)):
     strata={}
     for row in records:

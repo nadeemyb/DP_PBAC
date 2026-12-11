@@ -1,0 +1,13 @@
+{
+  "failed_tx": {
+    "hash": "b8f9bcbf51504a86aaed6473fdfc3121b924d7bf49a22e44ed91a9d818acb4ba",
+    "block": 18427,
+    "status": 0,
+    "gas": 1000000,
+    "case": "G01"
+  },
+  "submitted_gas": 1000000,
+  "call_at_gas8000000_succeeded": true,
+  "estimated_gas": 1223729,
+  "cause": "test harness fixed gas limit too low; no privacy guard removed"
+}
