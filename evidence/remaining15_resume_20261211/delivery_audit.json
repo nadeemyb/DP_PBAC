@@ -1,0 +1,21 @@
+[
+  {
+    "transport_write_completed": false
+  },
+  {
+    "transport_write_completed": false
+  },
+  {
+    "reservation": "6e9bf2457316dfac0c7ac7d374ae7b14e0637684e2a026ba79f2b6d8cefea6c0",
+    "transport_write_completed": true,
+    "recipient_viewed": "NOT_ASSERTED"
+  },
+  {
+    "transport_write_completed": false
+  },
+  {
+    "reservation": "6e9bf2457316dfac0c7ac7d374ae7b14e0637684e2a026ba79f2b6d8cefea6c0",
+    "transport_write_completed": true,
+    "recipient_viewed": "NOT_ASSERTED"
+  }
+]

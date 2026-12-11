@@ -35,6 +35,12 @@ class Journal:
                 AESGCM(key).decrypt(ciphertext[:12],ciphertext[12:],context)
                 assert hashlib.sha256(ciphertext).hexdigest()==state['ciphertext_sha256']
                 return state
+            marker=self.folder/(rid+'.sample_once')
+            try:
+                mf=os.open(marker,os.O_CREAT|os.O_EXCL|os.O_WRONLY,0o600)
+            except FileExistsError as e:raise Aborted('sample marker exists but journal lost; no redraw') from e
+            try:os.write(mf,context);os.fsync(mf)
+            finally:os.close(mf)
             self._write(path,{'status':'COMPUTATION_STARTED','context':context.hex()})
             value=sample()
             payload=json.dumps({'reservation':rid,'context':context.hex(),'value':value},sort_keys=True,separators=(',',':'),allow_nan=False).encode()

@@ -1,0 +1,87 @@
+{
+  "G05": {
+    "status": "PASS",
+    "assertions": [
+      "reject query descriptor field 0",
+      "reject query descriptor field 1",
+      "reject query descriptor field 2",
+      "reject query descriptor field 3",
+      "reject query descriptor field 4",
+      "correct definition/dataset/scope remains bound"
+    ]
+  },
+  "G08": {
+    "status": "NOT RUN",
+    "assertions": []
+  },
+  "G22": {
+    "status": "NOT RUN",
+    "assertions": []
+  },
+  "G25": {
+    "status": "NOT RUN",
+    "assertions": []
+  },
+  "G29": {
+    "status": "NOT RUN",
+    "assertions": []
+  },
+  "G30": {
+    "status": "PASS",
+    "assertions": [
+      "contract rejects substituted hash",
+      "contract rejects substituted CID",
+      "context commitment substitution rejected",
+      "engine rejects CID-content substitution",
+      "exact original CID still recoverable"
+    ]
+  },
+  "G31": {
+    "status": "PASS",
+    "assertions": [
+      "prepared ciphertext does not authorize key",
+      "failed first finalize leaves reservation charged but uncommitted",
+      "no new sample after failed commits"
+    ]
+  },
+  "G36": {
+    "status": "PASS",
+    "assertions": [
+      "requester cap isolated:global capacity still free",
+      "global cap isolated:other requester pending zero"
+    ]
+  },
+  "G37": {
+    "status": "NOT RUN",
+    "assertions": []
+  },
+  "G38": {
+    "status": "NOT RUN",
+    "assertions": []
+  },
+  "G39": {
+    "status": "NOT RUN",
+    "assertions": []
+  },
+  "G40": {
+    "status": "NOT RUN",
+    "assertions": []
+  },
+  "G41": {
+    "status": "FAIL",
+    "assertions": [],
+    "error": "Traceback (most recent call last):\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\revision\\implementation_20261211\\tests\\close_partial15.py\", line 80, in <module>\n    versions=[c.functions.requests(i).call()[2] for i in A]\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\.venv\\Lib\\site-packages\\web3\\contract\\contract.py\", line 291, in call\n    return call_contract_function(\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\.venv\\Lib\\site-packages\\web3\\contract\\utils.py\", line 153, in call_contract_function\n    return_data = w3.eth.call(\n                  ^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\.venv\\Lib\\site-packages\\web3\\eth\\eth.py\", line 247, in call\n    return self._durin_call(transaction, block_identifier, state_override)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\.venv\\Lib\\site-packages\\web3\\eth\\eth.py\", line 266, in _durin_call\n    return self._call(transaction, block_identifier, state_override)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\.venv\\Lib\\site-packages\\web3\\module.py\", line 112, in caller\n    result = w3.manager.request_blocking(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\.venv\\Lib\\site-packages\\web3\\manager.py\", line 233, in request_blocking\n    return self.formatted_response(\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\.venv\\Lib\\site-packages\\web3\\manager.py\", line 199, in formatted_response\n    validate_rpc_response_and_raise_if_error(\n  File \"D:\\DP paper working\\PBAC_DP_Besu_Experiment_READY_v6\\.venv\\Lib\\site-packages\\web3\\_utils\\validation.py\", line 401, in validate_rpc_response_and_raise_if_error\n    raise web3_rpc_error\nweb3.exceptions.Web3RPCError: {'code': -32603, 'message': 'Internal error'}\n"
+  },
+  "G42": {
+    "status": "PASS",
+    "assertions": [
+      "wrong signed recipient denied before commit",
+      "right signed recipient denied before commit",
+      "zero completed key transports before commitment"
+    ]
+  },
+  "G43": {
+    "status": "NOT RUN",
+    "assertions": []
+  }
+}

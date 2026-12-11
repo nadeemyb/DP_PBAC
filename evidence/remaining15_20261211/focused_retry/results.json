@@ -1,0 +1,140 @@
+{
+  "G05": {
+    "status": "PASS",
+    "assertions": [
+      "reject query descriptor field 0",
+      "reject query descriptor field 1",
+      "reject query descriptor field 2",
+      "reject query descriptor field 3",
+      "reject query descriptor field 4",
+      "correct definition/dataset/scope remains bound"
+    ]
+  },
+  "G08": {
+    "status": "PASS",
+    "assertions": [
+      "permissions valid before revocation",
+      "postcommit consent revocation prevents HTTPS key disclosure",
+      "off-on version cannot revive old disclosure"
+    ]
+  },
+  "G22": {
+    "status": "PASS",
+    "assertions": [
+      "fourth Gaussian reserve reaches budget guard with no epoch/member barrier",
+      "delta rejection atomic for every member",
+      "test-only seeding API absent from production"
+    ]
+  },
+  "G25": {
+    "status": "PASS",
+    "assertions": [
+      "replay blocked via requester/query/mechanism variant 0",
+      "replay blocked via requester/query/mechanism variant 1",
+      "replay blocked via requester/query/mechanism variant 2"
+    ]
+  },
+  "G29": {
+    "status": "PASS",
+    "assertions": [
+      "known on-chain reservation held under uncertain receipt",
+      "no computation/no sample while receipt uncertain",
+      "replacement reconciles to same reservation",
+      "replaced hash cannot prove another reservation"
+    ]
+  },
+  "G30": {
+    "status": "PASS",
+    "assertions": [
+      "contract rejects substituted hash",
+      "contract rejects substituted CID",
+      "context commitment substitution rejected",
+      "engine rejects CID-content substitution",
+      "exact original CID still recoverable"
+    ]
+  },
+  "G31": {
+    "status": "PASS",
+    "assertions": [
+      "prepared ciphertext does not authorize key",
+      "failed first finalize leaves reservation charged but uncommitted",
+      "no new sample after failed commits"
+    ]
+  },
+  "G36": {
+    "status": "PASS",
+    "assertions": [
+      "requester cap isolated:global capacity still free",
+      "global cap isolated:other requester pending zero"
+    ]
+  },
+  "G37": {
+    "status": "PASS",
+    "assertions": [
+      "abandonment actor/reason/status recorded",
+      "capacity freed but epoch lock and spend retained",
+      "bound requester can abandon with auditable actor"
+    ]
+  },
+  "G38": {
+    "status": "PASS",
+    "assertions": [
+      "upload crash after sample persistence",
+      "one sample durably written before failed upload",
+      "new engine reuses exact sample/ciphertext without redraw",
+      "actual process exits at generated-before-persist checkpoint",
+      "stale process journal cannot regenerate",
+      "chain computation marker blocks redraw after entire journal loss",
+      "no redraw after process/storage loss",
+      "before-marker-receipt",
+      "restart before-marker-receipt",
+      "no draw before-marker-receipt",
+      "after-marker-receipt",
+      "restart after-marker-receipt",
+      "no draw after-marker-receipt"
+    ]
+  },
+  "G39": {
+    "status": "PASS",
+    "assertions": [
+      "missing-key",
+      "partial-json",
+      "started-only",
+      "partial write without complete journal",
+      "missing keys/partial writes never regenerated sample"
+    ]
+  },
+  "G40": {
+    "status": "PASS",
+    "assertions": [
+      "Minor member rejected for Full query before group computation",
+      "compatible mixed scopes reserved with exact minimum"
+    ]
+  },
+  "G41": {
+    "status": "PASS",
+    "assertions": [
+      "separate nested AAD tamper attribute/definition",
+      "separate nested AAD tamper dataset",
+      "separate nested AAD tamper range",
+      "separate nested AAD tamper purpose",
+      "separate nested AAD tamper access scope",
+      "original authenticated context decrypts"
+    ]
+  },
+  "G42": {
+    "status": "PASS",
+    "assertions": [
+      "wrong signed recipient denied before commit",
+      "right signed recipient denied before commit",
+      "zero completed key transports before commitment"
+    ]
+  },
+  "G43": {
+    "status": "PASS",
+    "assertions": [
+      "Laplace/Gaussian/Exponential epsilon sums for every member",
+      "only Gaussian contributes delta across mechanisms/epochs"
+    ]
+  }
+}

@@ -34,7 +34,7 @@ def persist():
 def submit(fn,actor=a,gas=None):
     n=nonces.setdefault(actor.address,w.eth.get_transaction_count(actor.address,'pending'))
     name=getattr(fn,'fn_name','constructor')
-    limit=10000000 if name in ['reserve','constructor'] else 8000000 if name in ['finalize','acknowledgeDelivery'] else 1000000
+    limit=10000000 if name in ['reserve','constructor'] else 8000000 if name in ['finalize','acknowledgeDelivery','beginComputation'] else 1000000
     tx=fn.build_transaction({'from':actor.address,'nonce':n,'chainId':1337,'gas':gas or limit,'gasPrice':0})
     h=w.eth.send_raw_transaction(actor.sign_transaction(tx).raw_transaction);nonces[actor.address]=n+1;return h
 def wait(h,expect=1):
@@ -140,7 +140,7 @@ try:
     done()
     start('G35');p=prop(A,deadline=pA[7]-2);reject('no controller ticket no budget consumption',c.functions.reserve(p),'TICKET');check('no charges',c.functions.epsilonSpent(1).call()==0);done()
     start('G01');ridA=bytes(c.functions.proposalId(pA).call());rcReserve=tx(c.functions.reserve(pA));reserveTx=receipts[-1]['hash'];check('25 exact member charges',all(c.functions.epsilonSpent(i).call()==eps and c.functions.deltaSpent(i).call()==10**13 for i in A));check('25 charge events',len(c.events.Charged().process_receipt(rcReserve,errors=__import__('web3').logs.DISCARD))==25)
-    pipe=Pipeline(c,PRIVATE/'release');draws=[0]
+    pipe=Pipeline(c,PRIVATE/'release',begin=lambda rid:tx(c.functions.beginComputation(rid)));pipe.bind_query(q,c.functions.queries(q).call());draws=[0]
     def sample():draws[0]+=1;return {'released_value':123.4,'mechanism':'Gaussian'}
     cid,digest=pipe.prepare(ridA,sample);check('one prepared sample',draws[0]==1);rcFinal=finish(ridA,digest,cid);finalTx=receipts[-1]['hash'];check('committed reservation',c.functions.record(ridA).call()[0]==2);done()
     start('G36');tx(c.functions.controls(False,1,1));p=prop(B);ticket(p);reject('global/per-requester active cap',c.functions.reserve(p),'PENDING_CAP');tx(c.functions.controls(True,8,2));reject('pause blocks reserve',c.functions.reserve(p),'GROUP');tx(c.functions.controls(False,8,2));done()

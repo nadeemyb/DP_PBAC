@@ -1,4 +1,10 @@
-# Implementation checkpoint —11 December2026
+# Current verified checkpoint —11 December2026
+
+Supersedes the historical checkpoint below. Production source now includes an irreversible beginComputation marker, closing a total-journal-loss redraw hazard. Compilation PASS with solc0.8.19 viaIR optimizer200. Executed requirement assessment:46 PASS,0 PARTIAL,0 FAIL,0 NOT RUN, plus7 journal unit tests. Exact assertions/history are in evidence/remaining15_20261211/VERIFIED_G01_G46.md and .json. All15 inherited gaps and additions are itemized in PARTIAL_CASE_CLOSURE.md. Earlier failures remain preserved; this is combined evidence, not one uninterrupted fresh full-suite run.
+
+Both networks'10 original validator/RPC container identities/start times/restart counts/images/mounts unchanged;10 original source/artifact/data hashes verified. No reset or benchmark rerun. Reviewer/manuscript points remain open pending integration. The150-patient smoke is gated by the verified report and source hash; not yet run at this checkpoint.
+
+# Historical first increment (retained)
 
 Source contracts/CABDPGroup.sol SHA256 3da1ef50cad7008980a10635103795a15ae8ae533ea3f0bf9c4e6ffa4bc3a766.
 Compile PASS: solc0.8.19 optimizer200 viaIR; runtime12010 bytes (limit24576).

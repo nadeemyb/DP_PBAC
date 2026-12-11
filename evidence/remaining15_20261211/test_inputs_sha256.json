@@ -1,0 +1,10 @@
+{
+  "acceptance46.py": "2da1a0a692b9154ad6f58a1ac1d81a79e910a5948562aa75e4783767ae01c5f0",
+  "complete_grouping_preservation.py": "1531854094afbf5776720e7e06ae9e9d566600307d70c296fee5b776e5a00d17",
+  "disclosure_journal.py": "6b0d3214104239be27df40600d9164ce493e723ce2970bbd605c3e0e04a89929",
+  "grouping.py": "cbeec9bc20c169b4e96e1ca7605e6a383000ea9fd37d48b8fecd040e9ac747f9",
+  "incremental_chain.py": "6e23e2b4d06479b726f80d5197969077b06852b3bdb3613afd3ff9fe50dd9941",
+  "integration.py": "a90395434a36800796171ef90dfc15ac5355e2f58bc7910183221db615c1809a",
+  "privacy_schema.py": "1b8a11fd66e33dd47ae5fa34acea48d4d6d3767514b3b7ea9a9dc364eff89341",
+  "test_disclosure_journal.py": "a69d256f912e96b37c2ed61aadf99ef47e4bbdccd18c616dd3aa859e66c03fd2"
+}

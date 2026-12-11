@@ -1,0 +1,673 @@
+{
+  "source_sha256": "3e797b694eeb22f8f59fb703fb32e9ed23c9d45d7f2986ca13bcc5620925bb8d",
+  "cases": {
+    "G01": {
+      "status": "PASS",
+      "requirement": "Valid25-member release: member balances/events/committed record",
+      "base_assertions": [
+        "25 exact member charges",
+        "25 charge events",
+        "one prepared sample",
+        "committed reservation"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G02": {
+      "status": "PASS",
+      "requirement": "Unregistered requester rejected at reservation",
+      "base_assertions": [
+        "unregistered requester cannot authorize"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G03": {
+      "status": "PASS",
+      "requirement": "Role-purpose mismatch and role change after reservation",
+      "base_assertions": [
+        "clinician cannot reserve Research",
+        "role-purpose rechecked"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G04": {
+      "status": "PASS",
+      "requirement": "Missing/unregistered patient or policy rejected",
+      "base_assertions": [
+        "missing patient",
+        "missing policy"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G05": {
+      "status": "PASS",
+      "requirement": "Query purpose/attribute/dataset mismatch rejected",
+      "base_assertions": [
+        "unregistered query",
+        "immutable query cannot be replaced",
+        "purpose mismatch"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "reject query descriptor field 0",
+        "reject query descriptor field 1",
+        "reject query descriptor field 2",
+        "reject query descriptor field 3",
+        "reject query descriptor field 4",
+        "correct definition/dataset/scope remains bound"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G06": {
+      "status": "PASS",
+      "requirement": "Access insufficiency and query minAccess enforced",
+      "base_assertions": [
+        "None below minimum scope",
+        "Full exceeds Partial consent"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G07": {
+      "status": "PASS",
+      "requirement": "Revoked or withdrawn consent before reservation rejected",
+      "base_assertions": [
+        "revoked before authorization",
+        "withdrawn before authorization"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G08": {
+      "status": "PASS",
+      "requirement": "Revocation between reservation and finalize prevents plaintext disclosure",
+      "base_assertions": [
+        "revocation between reserve and commit",
+        "no disclosure after revocation",
+        "abort retains charges"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "permissions valid before revocation",
+        "postcommit consent revocation prevents HTTPS key disclosure",
+        "off-on version cannot revive old disclosure"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G09": {
+      "status": "PASS",
+      "requirement": "Expiry including exact equality boundary",
+      "base_assertions": [
+        "equality and after expired; before valid",
+        "expired consent rejects authorization",
+        "effective expiry blocks finalize before cleanup",
+        "effective Expired"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G10": {
+      "status": "PASS",
+      "requirement": "In-place mutation off/on increments version; old request rejected",
+      "base_assertions": [
+        "off-on cycle invalidates original request version",
+        "version strictly advances"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G11": {
+      "status": "PASS",
+      "requirement": "Live requester registration revoked between steps",
+      "base_assertions": [
+        "live requester deregistration"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G12": {
+      "status": "PASS",
+      "requirement": "Aggregate authorization never exposes raw source CIDs including Minor",
+      "base_assertions": [
+        "getter and source contain only explicit allowlisted accounting metadata",
+        "deployed request metadata matches fixture",
+        "no original raw-record access functions or events",
+        "regression: ABI raw CID rejected",
+        "regression: source raw CID rejected"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G13": {
+      "status": "PASS",
+      "requirement": "Duplicate/unsorted IDs and misaligned request arrays rejected",
+      "base_assertions": [
+        "duplicates",
+        "unsorted",
+        "length mismatch"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G14": {
+      "status": "PASS",
+      "requirement": "Group below25 and zero-members rejected",
+      "base_assertions": [
+        "undersized 0",
+        "undersized 24"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G15": {
+      "status": "PASS",
+      "requirement": "Forged membership/canonical identifier tamper rejected",
+      "base_assertions": [
+        "forged member-request alignment",
+        "mutation changes canonical ticket"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G16": {
+      "status": "PASS",
+      "requirement": "Claimed epsilon above min rejected",
+      "base_assertions": [
+        "exact min epsilon 447439"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G17": {
+      "status": "PASS",
+      "requirement": "Claimed epsilon below min rejected",
+      "base_assertions": [
+        "exact min epsilon 447437"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G18": {
+      "status": "PASS",
+      "requirement": "Time-tier epsilon change prevents finalization",
+      "base_assertions": [
+        "180day exact score boundary",
+        "tier crossing rejects old calibration"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G19": {
+      "status": "PASS",
+      "requirement": "Actual47-member sensitivity rounded consistently in engine/chain",
+      "base_assertions": [
+        "actual47-member bounded sensitivity",
+        "engine uses exact recorded conservative sensitivity"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G20": {
+      "status": "PASS",
+      "requirement": "Unauthorized epoch/query mutation and stale epoch requests rejected",
+      "base_assertions": [
+        "unauthorized epoch",
+        "unauthorized query",
+        "unauthorized ticket",
+        "unauthorized reserve",
+        "unauthorized policy"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G21": {
+      "status": "PASS",
+      "requirement": "One insolvent member reverts entire reservation with no partial charge",
+      "base_assertions": [
+        "last member insolvent",
+        "all earlier member charges zero"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G22": {
+      "status": "PASS",
+      "requirement": "Gaussian delta1e-5 and total3e-5: three accepted; fourth rejected",
+      "base_assertions": [
+        "three reservations exactly reach immutable delta cap",
+        "independent accountant refuses fourth delta even zero epsilon",
+        "fourth epoch impossible"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "fourth Gaussian reserve reaches budget guard with no epoch/member barrier",
+        "delta rejection atomic for every member",
+        "test-only seeding API absent from production"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G23": {
+      "status": "PASS",
+      "requirement": "Laplace/Exponential delta0; wrong mechanism/delta and invalid enum rejected",
+      "base_assertions": [
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G24": {
+      "status": "PASS",
+      "requirement": "E1-E3 epsilon/delta accumulate; policy/stage never resets; no topup bypass",
+      "base_assertions": [
+        "no allowance topup",
+        "increase allowance forbidden",
+        "three epsilon deductions persist",
+        "three delta deductions persist"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G25": {
+      "status": "PASS",
+      "requirement": "Replay/new requester/query/mechanism/request ID cannot reuse member epoch",
+      "base_assertions": [
+        "duplicate reserve",
+        "new requests cannot reuse epoch",
+        "duplicate finalize"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "replay blocked via requester/query/mechanism variant 0",
+        "replay blocked via requester/query/mechanism variant 1",
+        "replay blocked via requester/query/mechanism variant 2"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G26": {
+      "status": "PASS",
+      "requirement": "Concurrent overlapping reservations: at most one succeeds; failed finalize preserves prior charge",
+      "base_assertions": [
+        "concurrent broadcasts included in same block",
+        "loser nonshared members uncharged",
+        "failed/aborted spend retained"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G27": {
+      "status": "PASS",
+      "requirement": "Legacy per-request release path disabled",
+      "base_assertions": [
+        "legacy selector actually reverts"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G28": {
+      "status": "PASS",
+      "requirement": "Cached committed read uses same output; no charge/no fresh noise",
+      "base_assertions": [
+        "cached delivery same key",
+        "no redraw/no new deduction"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G29": {
+      "status": "PASS",
+      "requirement": "Crash/ambiguous receipt recovery never blind retries/resamples",
+      "base_assertions": [
+        "receipt reconciliation confirms stored commit",
+        "unknown transaction holds",
+        "failed ciphertext finalization recorded",
+        "failed finalize preserves reservation"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "known on-chain reservation held under uncertain receipt",
+        "no computation/no sample while receipt uncertain",
+        "replacement reconciles to same reservation",
+        "replaced hash cannot prove another reservation"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G30": {
+      "status": "PASS",
+      "requirement": "Canonical metadata/ciphertext/CID integrity and read-back checks",
+      "base_assertions": [
+        "independent canonical context ABI matches",
+        "ciphertext hash and CID bound to context"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "contract rejects substituted hash",
+        "contract rejects substituted CID",
+        "context commitment substitution rejected",
+        "engine rejects CID-content substitution",
+        "exact original CID still recoverable"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G31": {
+      "status": "PASS",
+      "requirement": "No public plaintext or key before final acceptance; abandoned reservation burns opportunity",
+      "base_assertions": [
+        "key/plaintext not in transaction input",
+        "real IPFS holds ciphertext not plaintext",
+        "aborted reservation disclosure denied",
+        "aborted key unavailable"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "prepared ciphertext does not authorize key",
+        "failed first finalize leaves reservation charged but uncommitted",
+        "no new sample after failed commits"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G32": {
+      "status": "PASS",
+      "requirement": "Grouping independent of protected values; benchmark coverage/strata/exclusion correct",
+      "base_assertions": [
+        "protected-value invariant E1",
+        "unique full coverage E1",
+        "protected-value invariant E2",
+        "unique full coverage E2",
+        "protected-value invariant E3",
+        "unique full coverage E3",
+        "benchmark counts match36/40/39",
+        "undersized strata explicit no phantom accounting"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G33": {
+      "status": "PASS",
+      "requirement": "Original source/data/artifacts hashes preserved; runtime size/gas recorded",
+      "base_assertions": [
+        "all original files byte-identical",
+        "runtime under EIP170",
+        "actual gas captured for every receipt"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G34": {
+      "status": "PASS",
+      "requirement": "Controller-only E1->E2->E3; no requester epoch choice; pending prior-epoch reserve/finalize/disclosure invalid after advance",
+      "base_assertions": [
+        "old epoch requests rejected after advancement",
+        "unspent patients old requests cannot migrate",
+        "old committed disclosure unavailable",
+        "epoch exactly E3"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G35": {
+      "status": "PASS",
+      "requirement": "Controller-issued cohort ticket required, exact context binding, one-use; unauthorized requester cannot consume member budgets",
+      "base_assertions": [
+        "no controller ticket no budget consumption",
+        "no charges"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G36": {
+      "status": "PASS",
+      "requirement": "Global/per-requester pending caps and pause; no refund/unlock after abort; cleanup frees capacity only",
+      "base_assertions": [
+        "global/per-requester active cap",
+        "pause blocks reserve"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "requester cap isolated:global capacity still free",
+        "global cap isolated:other requester pending zero"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G37": {
+      "status": "PASS",
+      "requirement": "Finite deadline bounded by earliest member consent; abandonment actor/reason/events recorded; nonrefund DoS risk documented",
+      "base_assertions": [
+        "deadline beyond consent",
+        "deadline in past",
+        "controls event available"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "abandonment actor/reason/status recorded",
+        "capacity freed but epoch lock and spend retained",
+        "bound requester can abandon with auditable actor"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G38": {
+      "status": "PASS",
+      "requirement": "Crash injection before/after reserve receipt and COMPUTATION_STARTED/sample journal; uncertain sample existence always aborts",
+      "base_assertions": [
+        "injected generator crash",
+        "uncertain sample aborts rather than redraw",
+        "generator called only once",
+        "unknown reservation tx prevents preparation"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "upload crash after sample persistence",
+        "one sample durably written before failed upload",
+        "new engine reuses exact sample/ciphertext without redraw",
+        "actual process exits at generated-before-persist checkpoint",
+        "stale process journal cannot regenerate",
+        "chain computation marker blocks redraw after entire journal loss",
+        "no redraw after process/storage loss",
+        "before-marker-receipt",
+        "restart before-marker-receipt",
+        "no draw before-marker-receipt",
+        "after-marker-receipt",
+        "restart after-marker-receipt",
+        "no draw after-marker-receipt"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G39": {
+      "status": "PASS",
+      "requirement": "Partial/corrupt journals, concurrent engine owners and lost keys cannot trigger redraw or replacement ciphertext generation",
+      "base_assertions": [
+        "corrupt journal abort",
+        "concurrent owner blocked",
+        "exact recovery retains same ciphertext"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "missing-key",
+        "partial-json",
+        "started-only",
+        "partial write without complete journal",
+        "missing keys/partial writes never regenerated sample"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G40": {
+      "status": "PASS",
+      "requirement": "Every member revalidated at reserve/finalize/disclosure: purpose, current requester role/registration, query access, consent/version; mixed compatible/incompatible scopes",
+      "base_assertions": [
+        "policy/access version changed at finalize",
+        "recipient permissions evaluated live at delivery"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "Minor member rejected for Full query before group computation",
+        "compatible mixed scopes reserved with exact minimum"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G41": {
+      "status": "PASS",
+      "requirement": "AES-GCM AAD binds every specified reservation field; tampering each field/ciphertext/tag fails; key and nonce reuse prevented",
+      "base_assertions": [
+        "AAD field tamper 0",
+        "AAD field tamper 1",
+        "AAD field tamper 2",
+        "AAD field tamper 3",
+        "AAD field tamper 4",
+        "AAD field tamper 5",
+        "AAD field tamper 6",
+        "AAD field tamper 7",
+        "AAD field tamper 8",
+        "AAD field tamper 9",
+        "AAD field tamper 10",
+        "AAD field tamper 11",
+        "ciphertext/tag tamper",
+        "key/nonce reuse is rejected"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "separate nested AAD tamper attribute/definition",
+        "separate nested AAD tamper dataset",
+        "separate nested AAD tamper range",
+        "separate nested AAD tamper purpose",
+        "separate nested AAD tamper access scope",
+        "original authenticated context decrypts"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G42": {
+      "status": "PASS",
+      "requirement": "No plaintext/key in calldata/events/IPFS/logs exposed to recipients; successful commitment and authenticated recipient required for key release",
+      "base_assertions": [
+        "wrong recipient denied over TLS",
+        "live deregistration denies key after commit",
+        "authenticated authorized TLS delivery",
+        "signed challenge replay rejected"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "wrong signed recipient denied before commit",
+        "right signed recipient denied before commit",
+        "zero completed key transports before commitment"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G43": {
+      "status": "PASS",
+      "requirement": "Atomic epsilon across mixed mechanisms/epochs; three Gaussian reserves at1e-5 reach3e-5 including aborted spend; fourth rejected; no topup/reset",
+      "base_assertions": [
+        "delta cap independent of mechanism/query identities",
+        "pure delta remains permitted by accountant if epsilon available",
+        "aborts did not reset lifetime spend",
+        "epsilon exhaustion exact boundary"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [
+        "Laplace/Gaussian/Exponential epsilon sums for every member",
+        "only Gaussian contributes delta across mechanisms/epochs"
+      ],
+      "supplementary_evidence": "focused_retry/results.json"
+    },
+    "G44": {
+      "status": "PASS",
+      "requirement": "Aborted/expired statuses terminal before/after explicit cleanup; cannot reactivate/finalize/disclose; receipt/storage reconciliation handles replacement transactions",
+      "base_assertions": [
+        "cannot abort already-attested delivery",
+        "aborted finalization terminal",
+        "expired cannot reactivate",
+        "expired cannot disclose"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G45": {
+      "status": "PASS",
+      "requirement": "Accepted-reserve/commit/abort/expiry counters match events; local delivery attempts/success/logical releases distinct; no recipient-view assertion",
+      "base_assertions": [
+        "one delivery attestation event",
+        "cannot double attest",
+        "counter increments once",
+        "transport log never asserts viewing",
+        "transition counters match receipts"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    },
+    "G46": {
+      "status": "PASS",
+      "requirement": "Treatment only for clinician with current role and all-member compatible purpose/access/consent; researcher/commercial/role-changed/mixed cohort rejected",
+      "base_assertions": [
+        "Research role forbidden Treatment",
+        "fully compatible clinician Treatment cohort reserved",
+        "Commercial role forbidden Treatment",
+        "role change blocks reserved Treatment finalize",
+        "one incompatible member invalidates entire Treatment cohort"
+      ],
+      "base_evidence": "../remaining15_resume_20261211/acceptance_results.json",
+      "supplementary_assertions": [],
+      "supplementary_evidence": null
+    }
+  },
+  "history": [
+    {
+      "path": "evidence/g12_retry2_20261211",
+      "outcome": "44 assertion sets passed before SciPy import interruption; G32/G33 subsequently completed separately; strict prior coverage31 PASS15 PARTIAL"
+    },
+    {
+      "path": "evidence/remaining15_20261211",
+      "outcome": "New marker contract compiled; first beginComputation reverted at1M gas before sample; reservation retained"
+    },
+    {
+      "path": "evidence/remaining15_resume_20261211",
+      "outcome": "Receipt/storage verified no computation/sample; only reverted begin marker retried at8M; all46 sets completed; earlier setup results inherited with provenance"
+    },
+    {
+      "path": "evidence/remaining15_20261211/focused",
+      "outcome": "G05/G36/G30/G31/G42 passed, then G41 interrupted by Besu read-only eth_call -32603; retained"
+    },
+    {
+      "path": "evidence/remaining15_20261211/focused_retry",
+      "outcome": "Fresh isolated contract; bounded logged read-only -32603 retries; never implicit transaction retransmission"
+    }
+  ],
+  "counts": {
+    "PASS": 46,
+    "PARTIAL": 0,
+    "FAIL": 0,
+    "NOT RUN": 0
+  }
+}

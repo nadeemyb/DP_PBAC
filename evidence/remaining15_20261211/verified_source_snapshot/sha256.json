@@ -1,0 +1,10 @@
+{
+  "contracts/CABDPGroup.sol": "3e797b694eeb22f8f59fb703fb32e9ed23c9d45d7f2986ca13bcc5620925bb8d",
+  "tests/acceptance46.py": "88e690f952563ff47e95afc0cde3519dd302140e0b25fb1674540a3bedcfefa7",
+  "tests/close_partial15.py": "cd6b4ae7dabce0643b4fc23769b2584cf5d4c2ca2ae34e069bdad61231311e6b",
+  "tests/chain_tools.py": "3e0bb18af3463da8982817c05ae14b0c00e4903c3641c25c40e1aecf0e01d648",
+  "tests/integration.py": "f9ea5841f8375b636b695d7ab1c489664314253873f599fdb8975ef9f282d28a",
+  "tests/disclosure_journal.py": "6b0d3214104239be27df40600d9164ce493e723ce2970bbd605c3e0e04a89929",
+  "tests/smoke150.py": "132f3741874b9a547787418443b274a54f411d6b652722c28c7c2e5e5508cc2a",
+  "tests/CABDPBudgetHarness.sol": "2e38783ab30764f1f0208e157c9917b683cc6f358304ea0b276ebf0b07015257"
+}

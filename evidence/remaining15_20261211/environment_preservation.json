@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "Name": "/rpcnode",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    },
+    {
+      "Name": "/validator1",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    },
+    {
+      "Name": "/validator2",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    },
+    {
+      "Name": "/validator3",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    },
+    {
+      "Name": "/validator4",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    },
+    {
+      "Name": "/cabdp-qbft-20261209-rpcnode",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    },
+    {
+      "Name": "/cabdp-qbft-20261209-validator1",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    },
+    {
+      "Name": "/cabdp-qbft-20261209-validator2",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    },
+    {
+      "Name": "/cabdp-qbft-20261209-validator3",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    },
+    {
+      "Name": "/cabdp-qbft-20261209-validator4",
+      "SameId": true,
+      "SameStart": true,
+      "SameRestart": true,
+      "SameImage": true,
+      "SameMounts": true
+    }
+  ],
+  "note": "Mount arrays compared sorted by Destination; initial positional comparison differed only in ordering."
+}

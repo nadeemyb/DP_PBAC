@@ -1,0 +1,736 @@
+{
+  "cases": {
+    "G01": {
+      "status": "PASS",
+      "assertions": [
+        "25 exact member charges",
+        "25 charge events",
+        "one prepared sample",
+        "committed reservation"
+      ],
+      "receipts": [
+        "f43dd4b2a69b9a65003c93c148fb8340994c0990aadf665c3453deb4d3162466",
+        "7bd17852cb6ef5af069a742865e2acb7ce73fc0b596888dd335ead4e3f169ee7"
+      ]
+    },
+    "G02": {
+      "status": "PASS",
+      "assertions": [
+        "unregistered requester cannot authorize"
+      ],
+      "receipts": [
+        "ac83fdafd72a6be2f298bfa6dc34b1a1a08ebcd42aa8fd0862ad7e2ad4f52670"
+      ]
+    },
+    "G03": {
+      "status": "PASS",
+      "assertions": [
+        "clinician cannot reserve Research",
+        "role-purpose rechecked"
+      ],
+      "receipts": [
+        "26650fde655b89e2ab58d8ffc8866be8be2f4b8c431a723adbb27699ba885014",
+        "fdb9473a8b9c3ec602739fd0d45e3d74eca0eec4f849fb808c0206976858b606",
+        "42a152eef6777402e63a88db1bfe6673ac72cb264695fbb892096bd4e83445d4",
+        "072a97eaeaf6009e6e813bfa5c9695d1638bf33ed4468b98ec80715aa0c9ce83",
+        "aad2e51c7c8d36dc2c7c9579d69fe2240518c96d64ff63a7a405149057d0b301"
+      ]
+    },
+    "G04": {
+      "status": "PASS",
+      "assertions": [
+        "missing patient",
+        "missing policy"
+      ],
+      "receipts": [
+        "95c3e3e3c35f3ebed485fd63df8f0e8e193632e00bdcd291bb7a818d0690450a",
+        "38f6d75485fc56189d2ff9e03aa667c85aa8c35b7ea852fb9dd940c5fc9fe0d3",
+        "5cd2a60b28773b0173982c58cabdfb682d375db206864d527bd1e28e9fdea124"
+      ]
+    },
+    "G05": {
+      "status": "PASS",
+      "assertions": [
+        "unregistered query",
+        "immutable query cannot be replaced",
+        "purpose mismatch"
+      ],
+      "receipts": [
+        "79d52a7e1018c367cba63d17fd641f7eb2e4f08fa7a3479266b98dc96f6ed239",
+        "7dbff2a744f2d4f40b547b8ed7ef554b6f942fb374da81f4e7d26aa27e9d2fb2",
+        "ddd9515d5e8759329c5b0b3ef18ff1886129f27b6532b376daff68b86ba942b3"
+      ]
+    },
+    "G06": {
+      "status": "PASS",
+      "assertions": [
+        "None below minimum scope",
+        "Full exceeds Partial consent"
+      ],
+      "receipts": [
+        "b599af2437adaf080a128a112e0538337b5517fbefd0c3d351fda18b8976e05d",
+        "9262377cd9e2739e8764b6037a797f339d2f684badee64643e0ebda359ec5d59"
+      ]
+    },
+    "G07": {
+      "status": "PASS",
+      "assertions": [
+        "revoked before authorization",
+        "withdrawn before authorization"
+      ],
+      "receipts": [
+        "c9648d05c6b45df256cc13044f7aef6b4138c6a35206ff9e3e4655a3b9509064",
+        "04fa896ff9c87f04de9e8cc265c98e08f7b0f29459e1da97ee6d2ff9f5421060",
+        "7e87e815b59e74470f76cbc2450ad1331d4115c6f47ad03ab5a99c834304da94",
+        "c596af5351413b128dbabf2012ba98e6164eb147a115d1c922c3a70aedd8b2af"
+      ]
+    },
+    "G08": {
+      "status": "PASS",
+      "assertions": [
+        "revocation between reserve and commit",
+        "no disclosure after revocation",
+        "abort retains charges"
+      ],
+      "receipts": [
+        "34e9ab156429d68cdf49dbee239600f6f6a0329c732b7d2404520dfcdaab1b28",
+        "fd25af9c9c81fc87cd52763763d103b1052a6ec780314f720e3245fe5e8d05a4",
+        "784570f84e86ccbd1a2b683cfe19476f5cf33683ce42163199d6a0e686dfa01a",
+        "5467f5d7319e2540f427d336339d9024633047ca2dad5bc9af82786b90412579",
+        "7ee580f548b6113966c194e7623c66e45db60d35997be15dd1921a94e9ce75a0"
+      ]
+    },
+    "G09": {
+      "status": "PASS",
+      "assertions": [
+        "equality and after expired; before valid",
+        "expired consent rejects authorization",
+        "effective expiry blocks finalize before cleanup",
+        "effective Expired"
+      ],
+      "receipts": [
+        "25bca4085d6e9b09f6a9bc20b0ca0692b6da3c6cabb76b3de81e7904df02dd14",
+        "9af10b487ea5b4464147cce3ef75a618fa95bb366bb2d6afb72f90678b2f7b54",
+        "44e367b40f1fde6faf2af2eab4aaaedc0235e04aef4a13bca45380792b7361c7",
+        "c57cf36425cf3bd909832df2f7d0e58983fd2d51d64601110c381ea9fce48486",
+        "30c05cdbb7f86c67063ea9edf0d5e211f5cb75fb583e24a3895e015a9c4e7fa9",
+        "304ff830d0591bb79b19de1fa7e3421c275009c16dfd638d7e69553cc3ae905e",
+        "b3caa64ee9fda26f9b8cbddbb9814c978a79b7a16da299ef995ca6981e2de175"
+      ]
+    },
+    "G10": {
+      "status": "PASS",
+      "assertions": [
+        "off-on cycle invalidates original request version",
+        "version strictly advances"
+      ],
+      "receipts": [
+        "623e27effb21628aee4f9c016d86632aaa5f6181ec2fd3b49743c0e1a48500ea",
+        "c005f704b638f624b7101a529e0e7b4156a23a478e23eb0d20bf14e07a43ad04",
+        "5e716cf3e0a6324c4e895a9178361e0c589815a388c26e1633d6cfad8563a065",
+        "14cb65d523c2de4d910e98c86e0b3d39b50d044fb4d1efb5b2af70b07ebd1869"
+      ]
+    },
+    "G11": {
+      "status": "PASS",
+      "assertions": [
+        "live requester deregistration"
+      ],
+      "receipts": [
+        "1f32faeeb0a5d5e4d805955cff7c134f529617c1c32a3375a3139e478b9f2e24",
+        "c8226942abf2b1e5ac73ddaf753e82f6c4fde37a1c4625c13139494cfdf8bc97",
+        "606e5da0281d2612029d54234d71ecb47a9b8f3c41c3fb2c6319097d8d41e584"
+      ]
+    },
+    "G12": {
+      "status": "PASS",
+      "assertions": [
+        "getter and source contain only explicit allowlisted accounting metadata",
+        "deployed request metadata matches fixture",
+        "no original raw-record access functions or events",
+        "regression: ABI raw CID rejected",
+        "regression: source raw CID rejected"
+      ],
+      "receipts": []
+    },
+    "G13": {
+      "status": "PASS",
+      "assertions": [
+        "duplicates",
+        "unsorted",
+        "length mismatch"
+      ],
+      "receipts": [
+        "461310f59cac3935ea0a826696b3f8a32d64ee0d69f1f88e52fc0b0b6c0ca16c",
+        "f3d43a20de9e33cad64d4a24fc7e947458bef639bbc871aed6c0d17c7532ecba",
+        "4e01121da66e35990adefe65a434a5230693bd89030435043f9b20e757015a14",
+        "cd52ce243f5b59c25f38bf8f50fe2acbeab14fa436bcc7304debc2d49b0adfeb",
+        "67aa8822985cd11e6d53f4bb76f159b484adc8ac7799971f629bb2a4450ed22b",
+        "1fdb7ce39d1e1d1ae9b6f7c5c50061a7b3e7cfabe580859b83e60a6a3bffbe08"
+      ]
+    },
+    "G14": {
+      "status": "PASS",
+      "assertions": [
+        "undersized 0",
+        "undersized 24"
+      ],
+      "receipts": [
+        "8d97376c805c7a88ffae2576e3acc5cc90440a7b34c407bbb23945f810734af5",
+        "4deb5c33b4bb98573c76df873353a67e77a64024a80ef52cc3b432439097d546",
+        "788e570580234e88f16e595a95cb734761ec53fa2e213cfb4c40f081fd4df769",
+        "1d6c19f01e462f663019b6ee74c9a446eae8dc4d5d6b50897fa71f770078b8ee"
+      ]
+    },
+    "G15": {
+      "status": "PASS",
+      "assertions": [
+        "forged member-request alignment",
+        "mutation changes canonical ticket"
+      ],
+      "receipts": [
+        "5ea36cfabd5cc9d08bb4bbee0e21a072a89f07c65f7bf283b386cc4a8486a1c2",
+        "33b08551610a2d28d3a6bc39fe01e9e61098a2769edc07ae43844d922c14398d"
+      ]
+    },
+    "G16": {
+      "status": "PASS",
+      "assertions": [
+        "exact min epsilon 447439"
+      ],
+      "receipts": [
+        "c1a7343ae68a933ccfeba191428f558efe59ef47fffa8c2d6dae491d16a8c6a0",
+        "fcb426f9a0f7b860e1674b0ada9c10250accb2d9509b52ef441cb11380278d19"
+      ]
+    },
+    "G17": {
+      "status": "PASS",
+      "assertions": [
+        "exact min epsilon 447437"
+      ],
+      "receipts": [
+        "fe7ed2bc12bad8041d4fc9cac381a7b21618c5ebe7bed66a36dd606074d4cf0c",
+        "46aae5c8adc8dd71469109921e3d6a2b66504cd7f6dadcf93645f8b6befa1302"
+      ]
+    },
+    "G18": {
+      "status": "PASS",
+      "assertions": [
+        "180day exact score boundary",
+        "tier crossing rejects old calibration"
+      ],
+      "receipts": [
+        "4e754137f49dbeaa059a8ec4384ddf3d5873524459d83051cceb61cf89464d0d",
+        "dc7caf72e617947876aca2ebca61bc8431e84a7bee4d4949ce4237c185fa5776",
+        "02b9dd490ffa5c53b22d1b717b40a656abe71264468f566db6297454f30ca50a",
+        "1cf4afe704ff4b0042284f65013e031539ac27443a4ab02c9f75c1f58467f7f1",
+        "d3ab9aaa70bfd01b62e13a0a856874bdde00416609841475ab39d11217767b1a",
+        "2354d779cf241ef925c46d85016972f1f20f8b1d4987c8cbce8ee63df787a69e"
+      ]
+    },
+    "G19": {
+      "status": "PASS",
+      "assertions": [
+        "actual47-member bounded sensitivity",
+        "engine uses exact recorded conservative sensitivity"
+      ],
+      "receipts": [
+        "508b943598749ac433d75e522fe3ec8f6528676e88eb44dcd006973b0ff8512b",
+        "7d1c90f9bd8cf39394cd0cb063ddbd848a8d394253a63bb0805a588dd6dd780d"
+      ]
+    },
+    "G20": {
+      "status": "PASS",
+      "assertions": [
+        "unauthorized epoch",
+        "unauthorized query",
+        "unauthorized ticket",
+        "unauthorized reserve",
+        "unauthorized policy"
+      ],
+      "receipts": [
+        "6d1f39801fb24d90f046251f9c23a5493dd9eb683fed9329b7832277e352e463",
+        "3ae8b39ce6a5ffba784359ba4e6e7307e88f8fa4cf05cc1245995867761528ba",
+        "8beee786038e5b69a2bf2472afd685a4db7fe10c2bec852adb61a1196c6bfd53",
+        "f7297cc18405837f4d6688ded73153bd571d40b5d1236f0bb4d5a96cf474af2e",
+        "9d25dcc2768f147659d311bb1d94d2803f52f80d071b034bafcf69d09128bfd5"
+      ]
+    },
+    "G21": {
+      "status": "PASS",
+      "assertions": [
+        "last member insolvent",
+        "all earlier member charges zero"
+      ],
+      "receipts": [
+        "df3f8ebf1eafee90193989842524bc0430bc5654483009e1902f08ff2511024d",
+        "3fb34d1a59939329d1e9a34af2115be970b533c6e40212b2ebc75b80911d8bc6",
+        "602d74a5ddade6f449caed0f54bd6b99107f29107b430442569a208f251cc594"
+      ]
+    },
+    "G22": {
+      "status": "PASS",
+      "assertions": [
+        "three reservations exactly reach immutable delta cap",
+        "independent accountant refuses fourth delta even zero epsilon",
+        "fourth epoch impossible"
+      ],
+      "receipts": [
+        "77a2c186853db2538522bf4d575105558029477aa133bda8f383402e47f3196c"
+      ]
+    },
+    "G23": {
+      "status": "PASS",
+      "assertions": [
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch",
+        "mechanism/delta mismatch"
+      ],
+      "receipts": [
+        "598457e9f36f7b51a6086fa22df17f0cad9a3f60db56324d76ccde6e82d0221c",
+        "98d99d1f767727e640719561501ec0c7f2fab6af7ed5704f49085074c51d81b7",
+        "40a18317d8c26367a1067f410fc7f39b9b551fb22e8f8c6126757487a4523e35",
+        "3055398375d0fbb63f9292c9dfd244132f9a1c8c971443a6df24310d23a53628",
+        "8f90ef2adc7dfdbd9ed9653d848f906ab79b15935e0ba92ffbf6677094341586",
+        "580141c42050fc8a230275b81caf92c349c58f9c771ee7b36a561ca6045a8563",
+        "2b5a58377de13d588dc161602f248c391918b3fe0dc2733904d856cb01379927",
+        "9bfb910e104bd2d82a1021f8589bef60fbdec116012d7ddb62af95f6f16c3bc9"
+      ]
+    },
+    "G24": {
+      "status": "PASS",
+      "assertions": [
+        "no allowance topup",
+        "increase allowance forbidden",
+        "three epsilon deductions persist",
+        "three delta deductions persist"
+      ],
+      "receipts": [
+        "fe2614141fe99950a4b6c0abe9c39ad097fca41272c5af97d2744d01afd3f8f5",
+        "05320de7eefca582cf76d94afbf78a7f06c645333c815b97cf8fbbd17adfdb3a",
+        "faeaf3c50439686c2ea1c23aafed6f5b46a583e249910b0cb0a5b2220f9506fd",
+        "feb67cb1ddab2f6dd4227379af8de2e3dd4182f862c07382cd072244808c6853",
+        "fe26607ab37af73f68fbb9c1e7ac001ae0ba24d5b3a44ad7738cf649707cc4ad",
+        "f01d509951f4cf63c72ad57cda49d4064ae163944319df5758e909e1a1289dc1",
+        "25529a3859fe6d8736aad7ee49c9c605407f1740ced4be64ace9af44ba0de314",
+        "ef553d8e2704a3560bcdd2a6c4395c2ba2a871ff75543a57bc27fb3c620ebe79",
+        "9a37d76135e337f3229d43da3a924bccae8fabfd0eb19dc0cbfb859b2ade64c3",
+        "ab355353ac985df0b7be992a4fcc11a7a0050e7c73200e62d0b255ea04008e6f",
+        "c5014c15bceb53e66f6b8448f7122f19fe401109fab4530d326138640619a5f9",
+        "bceb127a2fbad6134290789f963a237ea84bde1b194bdc35c915762402756421",
+        "43c18f8f83a06b06323ecc25a1992f8a6e8cb16cc79d878012db714a19742dfc",
+        "a5f34a36bb6d2b5268a61ad5746a6086d0973a9a89c7ed7543ad834832ab429f",
+        "d1516bc4e0831eb65c6e65cfd8f394d1676ae9410a740dd4ff2766425ff1298d",
+        "10f30ccb266a8a285507965689f549738609d0b193f8055d36c2dd6258546cc0",
+        "f9e4963212ec7fbca3a0f8edfb9d23833f50ed62c7019750bba3a99888b8ff40",
+        "22a633f36cd19c1906fc2f7d25f8460fe3c3eae0c6f75c390bb6c78c1c57fd03",
+        "fdc745672462dd30afbf4f303d317a4c9acfe77c46490f70863eddb1dcf82c91",
+        "201d40cda9ae0ea811f7f0f6533ece47d3a8f84d624c752c95f53ae14f1b6045",
+        "9cb4fe55a1f0f0a6137e8fdb18b3825f0b0e85ecc3c49aa817073ab8c8ac8bd8",
+        "6a2f4a5d9ffce4589f4addf3ef5b13afda9c7ead7c58e5804a243f71f04335f9",
+        "faaaeadfbff09d08cf8e78f7b8e3aa19a3cdbad0ebbe2f2ef5efc20045b3dd5f",
+        "672c08b19ed52cb10459cd5a59f28d09ef2b1342e4e75607fdd460f416e235ec",
+        "9e4192a94b11ff3647026c7deb3f74ca17643ebd628177a129933ee771564ec6",
+        "9ce741667d47724d023db7c7f2a403684c942557703fbaf17329311212a92e3d",
+        "47436b918aedbc9e1cdb1fcf630556dfa47307bb6f9f2fd2c4a2ea2718e8dbaf",
+        "6675f45507fdcda64dd233bf7716cb97f9f21730429320770dd3caf3c1e44df4",
+        "86587544a165e25805e54dfb46a14d44af630b744698fe9a75f91b400876bb7c",
+        "c9ac6cc0059ecabd2836b1b502b1269c39de340432756cb31c43c0f75fae855f",
+        "7d64438e7dcfb6e76fdb89332e2bc221c819cb6f7ca6ffd574ad3fd22c5a470f",
+        "70682788db93fd7d07b7d63b7e87189769185f6602bdf1c0c8b7c31b2c659bdf",
+        "0e4237585c551959e693a0b984b3b34fcca32086f450cfc989223a34af1251b9",
+        "11d8c33fe7e2386dd20df1fc7015c02efe05d533e2b34184c33968765a71c2ab",
+        "f1e06ec0ef973c9c416d444ad881c16590bc3ef99fd792f6daa2efc2dc3788db",
+        "98203f3a6c4dd7bbda9ebc70a514827e56b664e65c038814583f8a894104a25e",
+        "1a64a18da372c2a7954ecbe627896b046990061a6f2d6a517278f1ec3aa4d722",
+        "88aac50fdb2ca99fad80b5f2e340077a6527b16c98468b41fe5085adf6f19c7d",
+        "1b2998ebac8a5e4ef5bdfbfb2e01752acced3ef7d4dd2f25855dd77464106a90",
+        "87ef2f2a2a580c13ee1873c8772bd3c7626aa58f12d8557833a8c752989ea8d5",
+        "29042a0aeb845304e75bfcc9e72d147ed9d51ac960d00170fe24c47815be20dc",
+        "f8b060c57457b3d262a83691f27636130642777259b7a38b1ca7eb34bd43c932",
+        "1803b73374c213e5b76f726a1f018ba8a2a86b4d926bd6dcfaa3f316b3ce582f",
+        "d386b178b7855e9050224ca372ddd77bdee90fccc135f3f06f0be03cc32e4a86",
+        "e1dbc285ca6e8e122f891b343fe8dde32ae0e04b75b064865c48e1d2704c3805",
+        "65068013090a3044b63d7ad7dfb8eec54153b1327fbf23662ae4517f60784125",
+        "159165dce86ad91a8557acfd65afd5dc9b729f2a5b01e0bc7b93ec631f57a5a8",
+        "77051cd83786e81530e1bbcab1e5cd6762e3749da0ab4cf4ca25a4cfca10d36f",
+        "8b4d702543ba9b28fefdba324951699516835de69d9d20fef2b45559604e98af",
+        "6a43647b87d22a3b5f7ac3bb1a4a0d04fc9ad587002b5df75101c11a5b4a1500",
+        "473445c04958caae5865909b092e73070aa3615c50611ec4f68bd98e22e61df4",
+        "bbf774718828705ed89f8a32a625686c2d273290a4e8473fe4b92d4593f1975d",
+        "c21fa9ace6ad84694f1211cf0354a59bd8610a3c375e3663e08a7e636e0bdbff",
+        "2c972532ce6c059bc73ce169fe062325d0c228737f93efad43758d009e771019",
+        "e5a2cd962ee7e32403af8bff4803b35dc50c4b48ad2090191bc0c13d6691b8fc",
+        "712f92bdab6e639ba95c24de3dc249fd20f64a0551f3a983c6476b0b793493ba",
+        "3ca4b169bc504c2d58a410f5a3be5b48efb8dc389b14d9ffcc268d35c41b7354",
+        "f67f872a13d1b0613d7cf49c4c8369a7c0aecf716de0fbfd4c83661aeb340888",
+        "99e3a06e43343d04bf7471dffc447dcda100b01be4c0bfc1c9022cad88fd5989"
+      ]
+    },
+    "G25": {
+      "status": "PASS",
+      "assertions": [
+        "duplicate reserve",
+        "new requests cannot reuse epoch",
+        "duplicate finalize"
+      ],
+      "receipts": [
+        "9d9a7d210c4d124d5afabc48638d51c2f0c9c41cb0f18ba72c8d8f6c9430a02b",
+        "c89f38e16ba983a23c262066a306ee216081997954c93c7e464b4c64fabab96b",
+        "6324f029901c0a4852ecd72f3f46efb7301ef99bec5028210dd887debee2d2c4",
+        "19642d11ac6bdb7d87052c65c2796a6ca6ff9c85931bb03973eff76c658a8bdd",
+        "7e495f8f16d2ae5e6a4f6cc1e6584a832be6268bbbf416d5edae2e69c07953a5",
+        "6f25dc9504efc488c4627cde19e0150b0028505d5e0ea1deee6288945141dd2c",
+        "aa1dc8e1ee040d5dad87b0dbe190bef264830bc60654af2f3f5aad6d956eeec3",
+        "5562fc6c87cfc604b1fcae3e740cf237b7fde655122477ce60d17655a66348ee",
+        "aecc2eb428c794ce5a29192e1d62c1d55b33c5b11ec1db5a3a6078e5b5ffbb4a",
+        "23b7455ba0b8604ff7084a336548f1d3d6543abc61add69bdece97624b4b53da",
+        "1770fb3099fa658a47fbafc6e494e617c26c52a03a0bc407243fc886749fd665",
+        "bc90c75442a70e6cd8bd4323e2c21ef8a3a7208180ffbc33802c0930cf8b2698",
+        "865c18e321801ecef6b96aa4fe96e8476bdbcea6599b3c506c4f2fabb6b8e9b8",
+        "7f728147428b4322e0b3dfd9c8b144cd59175369f1697c217d8bc1bcef298d37",
+        "a16dbdf3ee0306ba2137aa85d84a9b35e4d67f65f0b88d88bf7c65deb59a2d27",
+        "02714dbf09f31267fefc5d16d95cd28512bde1696e9aec8be314991fc6996bba",
+        "a26cc59a3c8782787abdec11753be69031eef55aa63cafeb85fbd67ffec79b6b",
+        "aba4f4211c51c47872f581745b7839dacf559c7228f6723f70ba57672ce66b31",
+        "b75b4bf24a36bbc85611adfa35ebd92cb5f7fe4b1525d44cb5edd8a5b86fb528",
+        "a85117c1615bc9aeb6a67360425892f9394f6b5a095475caf35fa681a30b4114",
+        "031b9e514501cb9303301284104b73e3627ca9877373f8e3b80171c14fa843d9",
+        "5a374cf177d04c638b511440f9f9068413c9451045c5a8a0cf41811ec871803d",
+        "60f7358d4543c4b3922f9965a885cdd89afa72a85633873e1c113c2c08e6c86e",
+        "7bb39279af84a67a623ad4d6dc67aba4715ba3ee18ad4c74c5b9ff97fe48adec",
+        "d5b59b24bf8996486174b1e1e0583855c091051ef517dde596a9dbdf9ce8d15c",
+        "59b973cbd26534661f2fa44dbc07728d46bf2f0b032203c88ab287d37444cad4",
+        "cd8bc69001896115392ffa0035db2bbc4c8e3c711b3b68b1e55d4da9c47c2503",
+        "cec48f747af6dd5bd9403544666e0d720e106097929c0f966909767edf544336",
+        "877b46dc8a534d2730cb722578b2292ebc955a4654ae609097908d92f165aae8"
+      ]
+    },
+    "G26": {
+      "status": "PASS",
+      "assertions": [
+        "concurrent broadcasts included in same block",
+        "loser nonshared members uncharged",
+        "failed/aborted spend retained"
+      ],
+      "receipts": [
+        "44f68c83d661408d313da464d82b19acb4f5de3e2b965c87cc5d2caafb76d74e",
+        "565d57ad7b89fe16c4b6f4e753c6304056918cfc7e95946998fe93099966f585",
+        "d435e548ab06f1a1fce6ae21fa18cfcf4cd6814141d9edfc18d96508ac4389b2",
+        "287686086b94acdeb23950669329c38a72e7b5eb2b18c88dc71c96424710eb9a",
+        "b87664efe2a918884ae4d127945848fd7fcd04697503ecd6d0b10fda724bb10b"
+      ]
+    },
+    "G27": {
+      "status": "PASS",
+      "assertions": [
+        "legacy selector actually reverts"
+      ],
+      "receipts": [
+        "2ad04ac4260e2e230a8d5435b19158336af4edca27ddb30ceb1ae72a038e2da6"
+      ]
+    },
+    "G28": {
+      "status": "PASS",
+      "assertions": [
+        "cached delivery same key",
+        "no redraw/no new deduction"
+      ],
+      "receipts": []
+    },
+    "G29": {
+      "status": "PASS",
+      "assertions": [
+        "receipt reconciliation confirms stored commit",
+        "unknown transaction holds",
+        "failed ciphertext finalization recorded",
+        "failed finalize preserves reservation"
+      ],
+      "receipts": [
+        "1e1ea72bb48ca47dca7c95f1ed8d3e383f4df8a139b417d59e2cfb9dae33c8e6"
+      ]
+    },
+    "G30": {
+      "status": "PASS",
+      "assertions": [
+        "independent canonical context ABI matches",
+        "ciphertext hash and CID bound to context"
+      ],
+      "receipts": []
+    },
+    "G31": {
+      "status": "PASS",
+      "assertions": [
+        "key/plaintext not in transaction input",
+        "real IPFS holds ciphertext not plaintext",
+        "aborted reservation disclosure denied",
+        "aborted key unavailable"
+      ],
+      "receipts": []
+    },
+    "G32": {
+      "status": "PASS",
+      "assertions": [
+        "protected-value invariant E1",
+        "unique full coverage E1",
+        "protected-value invariant E2",
+        "unique full coverage E2",
+        "protected-value invariant E3",
+        "unique full coverage E3",
+        "benchmark counts match36/40/39",
+        "undersized strata explicit no phantom accounting"
+      ],
+      "receipts": []
+    },
+    "G33": {
+      "status": "PASS",
+      "assertions": [
+        "all original files byte-identical",
+        "runtime under EIP170",
+        "actual gas captured for every receipt"
+      ],
+      "receipts": []
+    },
+    "G34": {
+      "status": "PASS",
+      "assertions": [
+        "old epoch requests rejected after advancement",
+        "unspent patients old requests cannot migrate",
+        "old committed disclosure unavailable",
+        "epoch exactly E3"
+      ],
+      "receipts": [
+        "dab82e3794bc9e80f7f2b3d2783aa8c51c62e7ee273b32df5a4571159b4f9ba2",
+        "5784babc9b7c8c87a089066e0fd738c9172574eb816273215e5b91de0bf10fd1",
+        "66a001c788ebc5680b7e289c68f4db2f7f86829c276bdec868550f7711d3b9b8"
+      ]
+    },
+    "G35": {
+      "status": "PASS",
+      "assertions": [
+        "no controller ticket no budget consumption",
+        "no charges"
+      ],
+      "receipts": [
+        "9c3e882914f2711320d86aa0df8850811809a99e8dc9ba305e61497a805409e7"
+      ]
+    },
+    "G36": {
+      "status": "PASS",
+      "assertions": [
+        "global/per-requester active cap",
+        "pause blocks reserve"
+      ],
+      "receipts": [
+        "d0bfd60c04d9e5580aef1020c0377d7c383495b3290792c1760e3db32bee45d4",
+        "aadd8450e8cc97b05f5b1e49566afe2737c4becb44cf0f62fec1190d9c4f2c3a",
+        "7bbfe9ba78250b57dc585d287e983ba5df67f584e540edf09f8c9ce070372613",
+        "ee18ac728c39848712d1b1fcf5e788f3dacf9c96a7000668bece43d7cd67e528",
+        "a4a14d40c39f9e72cce29f4d2b18fc1e732053b614d9ff6bfd1c8bcabddcd34d",
+        "e690f2a010cabc345924ff6f1f5f25789e7b2f901f866e2f1e690467d63459c1"
+      ]
+    },
+    "G37": {
+      "status": "PASS",
+      "assertions": [
+        "deadline beyond consent",
+        "deadline in past",
+        "controls event available"
+      ],
+      "receipts": [
+        "2d91919133b98cef0b4e2f8612c8640dc41866de779ffe9fd25d4b95c849626b",
+        "b29f7f324c897e9ec1846c2c22a0c122644d412ad30f6382bfca082469ca7ae0",
+        "6c101b191e06b3a329ab839f612b894245caaa1c4200e155cecdf8939af8fd6a",
+        "dd38b4c7f44210cbf73281401dd7b000027e8d69fc7e3fc6c65bdb667150c38a"
+      ]
+    },
+    "G38": {
+      "status": "PASS",
+      "assertions": [
+        "injected generator crash",
+        "uncertain sample aborts rather than redraw",
+        "generator called only once",
+        "unknown reservation tx prevents preparation"
+      ],
+      "receipts": []
+    },
+    "G39": {
+      "status": "PASS",
+      "assertions": [
+        "corrupt journal abort",
+        "concurrent owner blocked",
+        "exact recovery retains same ciphertext"
+      ],
+      "receipts": []
+    },
+    "G40": {
+      "status": "PASS",
+      "assertions": [
+        "policy/access version changed at finalize",
+        "recipient permissions evaluated live at delivery"
+      ],
+      "receipts": [
+        "63b7076a1fd305f0b9d761cf9d65bf3cfdba2a5d92f87b3a33c626fead805821",
+        "7d9aeb198b23db77a792852a9e8127873e6eed9a58b7e33efcb01a468380d0e6",
+        "22d007910a89472b775e028a1e11d145655a15b7c560a2da4eb99b47a1419207",
+        "a171661eab0bc043c989e21cbbab6b536764dd1a51696395aef989af0cab3920",
+        "4fbe451c80c0205fef80a516d2587e6680e8261229bc2aa84e99eaf758fbe1e0",
+        "a4b39100f57de2eea123f73bcc2430f046b8b06d6ac74bf7235b9512dd8ff24b"
+      ]
+    },
+    "G41": {
+      "status": "PASS",
+      "assertions": [
+        "AAD field tamper 0",
+        "AAD field tamper 1",
+        "AAD field tamper 2",
+        "AAD field tamper 3",
+        "AAD field tamper 4",
+        "AAD field tamper 5",
+        "AAD field tamper 6",
+        "AAD field tamper 7",
+        "AAD field tamper 8",
+        "AAD field tamper 9",
+        "AAD field tamper 10",
+        "AAD field tamper 11",
+        "ciphertext/tag tamper",
+        "key/nonce reuse is rejected"
+      ],
+      "receipts": []
+    },
+    "G42": {
+      "status": "PASS",
+      "assertions": [
+        "wrong recipient denied over TLS",
+        "live deregistration denies key after commit",
+        "authenticated authorized TLS delivery",
+        "signed challenge replay rejected"
+      ],
+      "receipts": [
+        "4778121ff48c0374b2b132bfcf05b2d836be1812d74d2bad92f820e3391e82fb",
+        "2a0ba8f2d27935b21f33325947da022a086e92d145cff663eed41305a33b6df8"
+      ]
+    },
+    "G43": {
+      "status": "PASS",
+      "assertions": [
+        "delta cap independent of mechanism/query identities",
+        "pure delta remains permitted by accountant if epsilon available",
+        "aborts did not reset lifetime spend",
+        "epsilon exhaustion exact boundary"
+      ],
+      "receipts": [
+        "992c1b9d342bb13dea21bd54229375982b148f123135c1d045e2190dc417a310"
+      ]
+    },
+    "G44": {
+      "status": "PASS",
+      "assertions": [
+        "cannot abort already-attested delivery",
+        "aborted finalization terminal",
+        "expired cannot reactivate",
+        "expired cannot disclose"
+      ],
+      "receipts": [
+        "20d357c5e23d135b394253e995c31f2b5d191e8df649d4e3a309542b282ad923",
+        "09592128ea816013109447094bae0163dc7a6ec0c87d8e8d88dec2e8e05c7092",
+        "8933c6a3846c4f09b6291a8a96927e44f1ab98c104218fe19bb050f83fc32f3c"
+      ]
+    },
+    "G45": {
+      "status": "PASS",
+      "assertions": [
+        "one delivery attestation event",
+        "cannot double attest",
+        "counter increments once",
+        "transport log never asserts viewing",
+        "transition counters match receipts"
+      ],
+      "receipts": [
+        "763e7cb50d6cce02e9dbfa6c69d48caaedd7111a463e16c09143eb0e4dd337fe",
+        "ea857e7e01843d2f187334326834d0ef87abc9b0e01ad0e4acd0c951e11810cc"
+      ]
+    },
+    "G46": {
+      "status": "PASS",
+      "assertions": [
+        "Research role forbidden Treatment",
+        "fully compatible clinician Treatment cohort reserved",
+        "Commercial role forbidden Treatment",
+        "role change blocks reserved Treatment finalize",
+        "one incompatible member invalidates entire Treatment cohort"
+      ],
+      "receipts": [
+        "24e0ef533f8db2557a1b590e7ae1362e6a1cddcf8a577db780723bbee2920065",
+        "084525f329304acf348630cdd9192e797509bf56612a24d317a31fc02405354e",
+        "ee737d4a5e5434c4433000907b09550f26861967d655020cb1fe5568fe851454",
+        "cba0f45b869cb333c9c971e8016e2937647a7e31872245c18393d78a9bf7afe6",
+        "31a259186661ccc03a17040c02761efba691d7d6e5fb3903d8a852d7304c0984",
+        "54ec1a1cabd0b96df316efa295a04fea382a917e87f0e81013bf54fc3e3a1c11",
+        "c16a361f9a519a20aa14bf181d84afac131b4adae289dd08d3ca92026b224ffc",
+        "092e809b04c9764c1f0cb6ad17e461570d42c38d3efc7ee9467d48b2ceabf4c2",
+        "ce90681fff9ae56006a68e84d397f7ac335ceaf72609d4a1fc33a94c6718a72f",
+        "3b4df02a17fe190ac0d30442e45cdc8836be40b5619f798f645acf9b3320f936",
+        "656201f977bdf83af4cdae3dc0794f3cb702786b947cdbfca9e35c0826b058b8",
+        "f81881ab3d27263c052b8121d645e4afe7fc698b3ab8332d76033cc250a95ac6",
+        "1c4708eccea868a670ab9384545d3af2c9727b715e6698f4032c8616e5dd551e",
+        "628d699753d2bc6b84d739759adfab604a7d3fef45eb489b1ec91e26476afc12",
+        "eaf971654429fbcd4d135446cb2f313116fdc86c8784bb8743a9d08ce432ac13",
+        "41758dc37f0c298765a4935fdbfe21ec6269ec17ad41f33f9f175ca3521cf04b",
+        "57ea02af93d666119e5fd9c66c4fc50fdb1f1d7fba7aac11a25ce88cec07729a",
+        "c6ea5b5223f53df7af574b8ec23a3965d2ef3c15f72ee61e407fbc7fe0031bf2",
+        "7ab1e4c8e95bb7ed893dad8b5a47a37d195e1626bad6d185e7ff12eba5bcddc6",
+        "bc87aca96957a8de8533a82bdec684a54d5ce5ee806880bba051a3092452350b",
+        "dc2b64a1f1d4526ecfb0851110f30296bcc1e883f7daa77a5589011d7e5c73b8",
+        "a32b71b11d90769d2cef68912293719eae06112845fbe4c18fcfcac53738043b",
+        "0f5562cc52366e485e3370afe2035df70de199771b6455ff7c1f03ed8b37fa33",
+        "2e584347657e0b03ce6dd75f80ffc7d1f206a9fe7e1e18fa8e6c36a0a772fd8b",
+        "c0bdc30e41ceaef530263e19ecfa9240002a693e4be592b1780654769fef797f",
+        "2572dc07c80a1a3ebd27bdc148532579a293b48175d32f8fa4e9d36c383f5460",
+        "6d3f1a286fb7e701227b54d9bbeee618f45dfa4544bdf3ca72a4ba5f42043b4f",
+        "56af274b6390c21ff0f91efc7fdf985504077b9c8e0242299508047d6e4bc104",
+        "2b57dfcf67140380373094850b4bba1fb06c591c8b3435be304f1d77e5e7f196",
+        "f0158b2c77477f431ace18ef27dd76400ed9c4d57fb1276577d611287b1f3db8",
+        "535451b745e1e5ff7aab7dd562ffd0f75e554a0eda11eeb2cf7a09e964c1a585",
+        "8c44f8b4e1be640dcbc596d54f94098c366a147957ddadf78ef55664e3a1bc8e",
+        "9ef0e7af8210200687f2ef03164d7501a2cc0ab52685b454c84f79445957d23a",
+        "9a802f9b1ff688efd25886dfb8647482579d5e4ac9ffde2226d4824ef5c6ca7f",
+        "018fad621cfe299d9d7d4ed9fc295bd2ddfc0baa626b03671df0119740eef454",
+        "24698099d335f67c584972c6cdf30cefea1457066259a51c7fcb404dcb3634f9",
+        "19ecf44f53d9f4bc75be8db485669a0653aa494e55917dbf03109e233b9b9cd6",
+        "32a5a2ee632ca8a3f9fe44f5324d0cbe7c5537553bd30ed3dfa3cc843e3d4a3f",
+        "6776311c97bfa33841e8d87a7ed8238f6325ab0a1225dbdda735a21c0111ff2e",
+        "c632cc719cb032f5e9f46be54615025c16f6d3bbea142751cdbbf6f0690a3841",
+        "8a42d68dd823d1174ad7060e0f2241f408c594f40dafead6c6457ddc610f8713",
+        "449c047c8155322a4f22ce6540d4b3f54f4e49c3af6e0fef66b98272101c7969",
+        "9d1e7382f84ff4172d8dddd92c1fe41b11c41f02d070bf596abae69f9731e079",
+        "ebc6c745b7c01f18fbf5a5f589fa063b8594a6e4bb94b9eb7612211180192e01",
+        "91f552df0382a012596c215e04d9d3f822c5a20eabef6c84f2a43e405ce84ed6",
+        "ef466eb26789f684ac5da5ad2ed90b333cf7a2249a7391ab71c6f660e880327f",
+        "e3da4e36d019b7c3a154b87dd115acc91b6c27ef9dca98778ee04724684e10e8",
+        "8c3e56e697c7e1282d06073284fd0feb3dbfcde3935b30e14c3fa49dc597cee5",
+        "524888efb53dddc67ca59d427cb1ded814752f7f262ddb44de026cb20965dce3",
+        "10582381ab0921b88f5ffce926006e0cb0b8ce8ec562cd24d8e47213a54015fe",
+        "06e4e12e6f3dceaa0136d172ce9a8f05dc6bcd4aa4f63207781f856d6d8ecc7f",
+        "737968e52c024b503a4356f793b380680113bac82e50091280cb59018b5a6680",
+        "15504c9278f58c77c42a9afa981db014871337670978750ec9a1d0c382f6d981",
+        "0e9de2587d663fca0da1075edeb9f4e56cbf1d81c14b94bcba13e2042a6486aa",
+        "df7d23ea4a926c94f002d4e7d96187a3a40772441a621185889456b651d62151",
+        "b8bca986a9a563f335102bbc7d8546c3e0c38cfcc3cd969d0f47738f6f63927a",
+        "b39f963db81c3944f1b1d8ab1d64fd0fbbf07c2f2da20aca7f77a290b53d9097",
+        "0bf0b0fda82a37c5b9456084d5e63aef6fa4b13b15448d1e2d5026809e102c40",
+        "9db53175945d8313c6bf1178ecd6e5172fcaa4e1610b3d7094309ec837e29b25",
+        "c792be5715b1f54bee40280bce83db641e51cf47626fab8007cc067500f0d250",
+        "45f1d27f3353fe30de5ef7c82b689029d3525b5e73be102e6776e94099951d91",
+        "704e8ed60956ef8f97a0019d1f22b2be0f3eaf5ac2a97f8e69fbe7d18565f4f8"
+      ]
+    }
+  },
+  "complete": true,
+  "source_sha256": "3e797b694eeb22f8f59fb703fb32e9ed23c9d45d7f2986ca13bcc5620925bb8d",
+  "contract": "0x8537456160827000D3BcbbCE78dB64Fd14a31948",
+  "client": "besu/v25.10.0/linux-x86_64/openjdk-java-21",
+  "rpc": "127.0.0.1:18545",
+  "note": "Only cases with all listed assertions executed are PASS."
+}

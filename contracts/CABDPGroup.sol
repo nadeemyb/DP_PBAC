@@ -69,6 +69,7 @@ contract CABDPGroup {
         string cid;
         bool capacityReleased;
         bool deliveryAttested;
+        bool computationStarted;
         bytes32 publicationCommitment;
         uint256[] members;
         uint256[] requests;
@@ -91,6 +92,7 @@ contract CABDPGroup {
     event DeliveryAttested(bytes32 indexed id, address indexed recipient);
     event ControlsChanged(bool paused, uint256 globalLimit, uint256 requesterLimit);
     event TicketApproved(bytes32 indexed id, address indexed requester);
+    event ComputationStarted(bytes32 indexed id);
     modifier onlyController() { require(msg.sender == controller, "CONTROLLER"); _; }
     constructor() { controller = msg.sender; }
 
@@ -233,12 +235,22 @@ contract CABDPGroup {
     function commitmentFor(bytes32 id, bytes32 ciphertextHash, string calldata cid) public view returns (bytes32) {
         return keccak256(abi.encode(reservations[id].context, ciphertextHash, keccak256(bytes(cid))));
     }
+    /// Irreversible one-time engine opportunity; local loss after this burns the sample opportunity.
+    function beginComputation(bytes32 id) external onlyController {
+        Reservation storage z = reservations[id];
+        require(effectiveStatus(id) == Status.Reserved && !z.computationStarted, "COMPUTATION_STATE");
+        _live(z); z.computationStarted = true; emit ComputationStarted(id);
+    }
+    function computationState(bytes32 id) external view returns (bool) {
+        return reservations[id].computationStarted;
+    }
     function finalize(bytes32 id, bytes32 ciphertextHash, string calldata cid, bytes32 claimedCommitment) external onlyController {
         Reservation storage z = reservations[id]; require(effectiveStatus(id) == Status.Reserved, "NOT_RESERVED");
         require(ciphertextHash != 0 && bytes(cid).length > 0 && bytes(cid).length <= 128, "CIPHERTEXT");
         require(claimedCommitment == commitmentFor(id, ciphertextHash, cid), "PUBLICATION_BINDING");
         z.publicationCommitment = claimedCommitment;
-        _live(z); z.ciphertextHash = ciphertextHash; z.cid = cid; z.status = Status.Committed; committedCount++;
+        _live(z); require(z.computationStarted, "NO_COMPUTATION");
+        z.ciphertextHash = ciphertextHash; z.cid = cid; z.status = Status.Committed; committedCount++;
         emit Transition(id, Status.Reserved, Status.Committed, msg.sender, bytes32(0));
     }
     function canDisclose(bytes32 id, address recipient) external view returns (bool) {

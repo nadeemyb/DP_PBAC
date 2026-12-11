@@ -1,0 +1,52 @@
+START G02
+PASS G02 1
+START G03
+PASS G03 2
+START G04
+PASS G04 2
+START G05
+PASS G05 3
+START G06
+PASS G06 2
+START G07
+PASS G07 2
+START G10
+PASS G10 2
+START G11
+PASS G11 1
+START G12
+PASS G12 5
+START G13
+PASS G13 3
+START G14
+PASS G14 2
+START G15
+PASS G15 2
+START G16
+PASS G16 1
+START G17
+PASS G17 1
+START G20
+PASS G20 5
+START G23
+PASS G23 4
+START G35
+PASS G35 2
+START G01
+Traceback (most recent call last):
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 145, in <module>
+    cid,digest=pipe.prepare(ridA,sample);check('one prepared sample',draws[0]==1);rcFinal=finish(ridA,digest,cid);finalTx=receipts[-1]['hash'];check('committed reservation',c.functions.record(ridA).call()[0]==2);done()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\integration.py", line 47, in prepare
+    self.begin(rid)
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 143, in <lambda>
+    pipe=Pipeline(c,PRIVATE/'release',begin=lambda rid:tx(c.functions.beginComputation(rid)));pipe.bind_query(q,c.functions.queries(q).call());draws=[0]
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 47, in tx
+    def tx(fn,actor=a):return wait(submit(fn,actor))
+                              ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\acceptance46.py", line 45, in wait
+    persist();assert rc.status==expect,(current,row,expect)
+                     ^^^^^^^^^^^^^^^^^
+AssertionError: ('G01', {'hash': '70340f1ccc7035626cc168625670831ec885556f8bbcbfa8b5cb51acab995f83', 'block': 18968, 'status': 0, 'gas': 1000000, 'case': 'G01'}, 1)
+

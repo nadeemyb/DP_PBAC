@@ -1,0 +1,15 @@
+{
+  "contract": "0x13dB36b22907BB405d0FC5993ee926F4a53E14f3",
+  "transaction": {
+    "hash": "7430be175c82bc9244781560d1fa73410ba091151815546a397ec74a4c229d13",
+    "block": 19182,
+    "status": 1,
+    "gas": 3082896,
+    "phase": "setup"
+  },
+  "client": "besu/v25.10.0/linux-x86_64/openjdk-java-21",
+  "genesis": "4460ee36a2ef6af16989bd3249fa296d9ee1a5b04579b0f8baf04cb55e5c127f",
+  "runtime_sha256": "ffbfe66159fb8b4422ae6404f84f2bc0a5a9723f8fa71633d37ea2fb5cb5af27",
+  "kind": "CABDPGroup",
+  "runtime_bytes": 13735
+}

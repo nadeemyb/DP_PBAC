@@ -1,0 +1,13 @@
+{
+  "nonce": 4981,
+  "original": "2dfd0bd866a049a475683ff2f19a9589c3243c845539f3004b4c13690fda37e6",
+  "replacement": "e431b0409acdec1a2578921c81efab83ad34402f25f82b6613229637e4924b62",
+  "reservation": "c23fa0e8b9256e3bb50ca70f292b23da52b89f239c958932558a10a9c28c64f4",
+  "replacement_receipt": {
+    "hash": "e431b0409acdec1a2578921c81efab83ad34402f25f82b6613229637e4924b62",
+    "block": 19249,
+    "status": 1,
+    "gas": 4247791,
+    "phase": "G29"
+  }
+}

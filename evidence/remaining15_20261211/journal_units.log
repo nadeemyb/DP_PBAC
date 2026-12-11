@@ -1,0 +1,12 @@
+test_authenticated_context_and_tamper (test_disclosure_journal.Recovery.test_authenticated_context_and_tamper) ... ok
+test_cached_exact_ciphertext (test_disclosure_journal.Recovery.test_cached_exact_ciphertext) ... ok
+test_concurrent_owner_fails_closed (test_disclosure_journal.Recovery.test_concurrent_owner_fails_closed) ... ok
+test_context_cannot_change (test_disclosure_journal.Recovery.test_context_cannot_change) ... ok
+test_corrupt_journal_no_redraw (test_disclosure_journal.Recovery.test_corrupt_journal_no_redraw) ... ok
+test_crashed_sample_does_not_redraw (test_disclosure_journal.Recovery.test_crashed_sample_does_not_redraw) ... ok
+test_no_key_for_failed_commit (test_disclosure_journal.Recovery.test_no_key_for_failed_commit) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.283s
+
+OK

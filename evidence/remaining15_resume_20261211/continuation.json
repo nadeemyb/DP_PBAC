@@ -1,0 +1,8 @@
+{
+  "parent": "remaining15_20261211",
+  "failed_begin_tx": "70340f1ccc7035626cc168625670831ec885556f8bbcbfa8b5cb51acab995f83",
+  "accepted_reserve_tx": "917e8a9c0a1ea1bdf717035a197d2da0b6d24506b00b54154ddbab06f75010bf",
+  "computation_started_on_chain": false,
+  "sample_journal_existed": false,
+  "action": "Retry only known reverted computation marker, never reservation/sample; preserve original intent and evidence"
+}

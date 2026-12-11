@@ -1,0 +1,40 @@
+START G05
+PASS G05
+START G36
+PASS G36
+START G30
+START G31
+PASS G31
+START G42
+PASS G42
+START G30
+PASS G30
+START G41
+Traceback (most recent call last):
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\revision\implementation_20261211\tests\close_partial15.py", line 80, in <module>
+    versions=[c.functions.requests(i).call()[2] for i in A]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\.venv\Lib\site-packages\web3\contract\contract.py", line 291, in call
+    return call_contract_function(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\.venv\Lib\site-packages\web3\contract\utils.py", line 153, in call_contract_function
+    return_data = w3.eth.call(
+                  ^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\.venv\Lib\site-packages\web3\eth\eth.py", line 247, in call
+    return self._durin_call(transaction, block_identifier, state_override)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\.venv\Lib\site-packages\web3\eth\eth.py", line 266, in _durin_call
+    return self._call(transaction, block_identifier, state_override)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\.venv\Lib\site-packages\web3\module.py", line 112, in caller
+    result = w3.manager.request_blocking(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\.venv\Lib\site-packages\web3\manager.py", line 233, in request_blocking
+    return self.formatted_response(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\.venv\Lib\site-packages\web3\manager.py", line 199, in formatted_response
+    validate_rpc_response_and_raise_if_error(
+  File "D:\DP paper working\PBAC_DP_Besu_Experiment_READY_v6\.venv\Lib\site-packages\web3\_utils\validation.py", line 401, in validate_rpc_response_and_raise_if_error
+    raise web3_rpc_error
+web3.exceptions.Web3RPCError: {'code': -32603, 'message': 'Internal error'}
+

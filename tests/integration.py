@@ -17,9 +17,17 @@ from eth_account.messages import encode_defunct
 from disclosure_journal import Journal,Aborted
 
 class Pipeline:
-    def __init__(self,contract,folder,ipfs='http://127.0.0.1:15001'):
+    def __init__(self,contract,folder,ipfs='http://127.0.0.1:15001',begin=None):
         self.c=contract;self.folder=Path(folder);self.journal=Journal(folder);self.ipfs=ipfs
         self.cache={};self.attempts=[];self.lock=threading.Lock();self.challenges={}
+        self.begin=begin;self.expected_queries={}
+    def bind_query(self,query,expected):
+        if list(self.c.functions.queries(query).call())!=list(expected):raise PermissionError('query attribute/dataset/scope mismatch')
+        self.expected_queries[bytes(query).hex()]=list(expected)
+    def scope(self,rid):
+        query=self.c.functions.details(rid).call()[2]
+        expected=self.expected_queries.get(bytes(query).hex())
+        if expected is None or list(self.c.functions.queries(query).call())!=expected:raise PermissionError('unbound query')
     def audit(self,event):
         self.attempts.append(event)
         with (self.folder/'delivery_audit.jsonl').open('a',encoding='utf-8') as f:
@@ -27,6 +35,18 @@ class Pipeline:
     def prepare(self,rid,sample):
         rec=self.c.functions.record(rid).call()
         if rec[0]!=1:raise PermissionError('not a live reservation')
+        self.scope(rid)
+        started=self.c.functions.computationState(rid).call()
+        journal=self.folder/(rid.hex()+'.json')
+        intent=self.folder/(rid.hex()+'.begin_intent')
+        if not started:
+            if self.begin is None or intent.exists():raise Aborted('begin receipt unknown; hold rather than retry')
+            fd=os.open(intent,os.O_CREAT|os.O_EXCL|os.O_WRONLY,0o600)
+            try:os.write(fd,bytes(rec[3]));os.fsync(fd)
+            finally:os.close(fd)
+            self.begin(rid)
+            if not self.c.functions.computationState(rid).call():raise Aborted('computation receipt not confirmed')
+        elif not journal.exists():raise Aborted('chain computation started but local journal lost')
         state=self.journal.prepare(rid.hex(),bytes(rec[3]),sample)
         ciphertext=base64.b64decode(state['ciphertext'])
         response=requests.post(self.ipfs+'/api/v0/add',files={'file':('release.enc',ciphertext)},timeout=30)
@@ -36,9 +56,18 @@ class Pipeline:
         digest=hashlib.sha256(ciphertext).digest()
         self.cache[rid.hex()]=(state,cid,digest)
         return cid,digest
+    def prepare_confirmed(self,txhash,rid,sample):
+        if self.receipt_state(txhash,rid)!='CONFIRMED_1':raise Aborted('reservation receipt uncertain; hold')
+        receipt=self.c.w3.eth.get_transaction_receipt(txhash)
+        from web3.logs import DISCARD
+        events=self.c.events.Transition().process_receipt(receipt,errors=DISCARD)
+        if not any(bytes(x['args']['id'])==rid and x['args']['previous']==0 and x['args']['current']==1 for x in events):
+            raise Aborted('receipt does not prove this reservation')
+        return self.prepare(rid,sample)
     def recover(self,rid):
         rec=self.c.functions.record(rid).call()
         if rec[0]!=2:raise PermissionError('not a committed live release')
+        self.scope(rid)
         state=self.journal.prepare(rid.hex(),bytes(rec[3]),lambda:(_ for _ in ()).throw(Aborted('no regeneration')))
         ciphertext=base64.b64decode(state['ciphertext'])
         if hashlib.sha256(ciphertext).digest()!=bytes(rec[4]):raise ValueError('chain hash mismatch')
